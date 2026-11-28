@@ -3,6 +3,158 @@
 
 These are the latest 250 modules published to the [PowerShell Gallery](https://powershellgallery.org). Azure and AWS modules published by Microsoft and Amazon have been __excluded__ from this report. The newest modules are listed first. Use `Import-Module` to install them or check the online repository for more information.
 
+## [psfdx](https://www.powershellgallery.com/Packages/psfdx/0.8.64) | 0.8.64
+
+### Published: 11/28/2026 17:26:21 by Tony Ward
+
+PowerShell module that wraps Salesforce SFDX command line interface
+
+__Downloads__: 0 | __Repository__: https://github.com/tonygward/psfdx
+
+## [WindmillClient](https://www.powershellgallery.com/Packages/WindmillClient/1.888.0) | 1.888.0
+
+### Published: 11/28/2026 16:20:18 by Windmill Labs
+
+Client for the Windmill platform.
+
+__Downloads__: 17,324 | __Repository__: https://github.com/windmill-labs/windmill/tree/main/powershell-client
+
+## [PdfLexer](https://www.powershellgallery.com/Packages/PdfLexer/0.1.28) | 0.1.28
+
+### Published: 11/28/2026 15:41:12 by PdfLexer Authors
+
+PdfLexer is a powershell pdf manipulation library for Powershell 7+.
+ https://github.com/pdflexer/pdflexer
+
+__Downloads__: 6,447 | __Repository__: https://github.com/pdflexer/pdflexer
+
+## [PDS](https://www.powershellgallery.com/Packages/PDS/0.26.5) | 0.26.5
+
+### Published: 11/28/2026 15:37:15 by itmvha
+
+Personal Deploy Script
+
+__Downloads__: 932 | __Repository__: 
+
+## [pslrm](https://www.powershellgallery.com/Packages/pslrm/0.0.2) | 0.0.2
+
+### Published: 11/28/2026 13:56:48 by Takatoshi Kuriyama
+
+A PowerShell module for managing project-based PowerShell resources with lockfile, inspired by package managers like npm and Cargo.
+
+__Downloads__: 1,180 | __Repository__: https://github.com/krymtkts/pslrm
+
+## [MSCKite.Azure.Platform](https://www.powershellgallery.com/Packages/MSCKite.Azure.Platform/4.0.0) | 4.0.0
+
+### Published: 11/28/2026 13:42:29 by Martin Swinkels
+
+Lightweight automation for Azure platform engineering, developer enablement, and cloud operations.
+
+__Downloads__: 0 | __Repository__: https://github.com/msckite/az-platform-kite
+
+## [TerritorySplit](https://www.powershellgallery.com/Packages/TerritorySplit/1.0.0) | 1.0.0
+
+### Published: 11/28/2026 13:38:32 by OneGTMLab
+
+Split an account list into balanced sales territories by account count or by a weight such as ARR, optionally keeping a region together, and measure how even the split is. Offline and deterministic.
+
+__Downloads__: 0 | __Repository__: https://www.onegtmlab.dev/glossary/revops
+
+## [PersonaTitleNormalizer](https://www.powershellgallery.com/Packages/PersonaTitleNormalizer/1.0.0) | 1.0.0
+
+### Published: 11/28/2026 13:38:23 by OneGTMLab
+
+Normalise messy job titles into a seniority level and a function with fixed lookup tables: VP, Sr Mgr, SDR and similar abbreviations expanded, offline and deterministic. For building persona lists in B2B outbound.
+
+__Downloads__: 0 | __Repository__: https://www.onegtmlab.dev/glossary/buyer-persona
+
+## [UtmLink](https://www.powershellgallery.com/Packages/UtmLink/1.0.0) | 1.0.0
+
+### Published: 11/28/2026 12:48:47 by OneGTMLab
+
+Build and check campaign links with UTM parameters: lowercase, hyphenated values, existing query kept, and a checker for missing, duplicate or upper-case utm tags.
+
+__Downloads__: 0 | __Repository__: https://www.onegtmlab.dev/glossary/utm-parameters
+
+## [SpfLookupCount](https://www.powershellgallery.com/Packages/SpfLookupCount/1.0.0) | 1.0.0
+
+### Published: 11/28/2026 12:48:37 by OneGTMLab
+
+Count the DNS lookups an SPF record needs (limit 10, RFC 7208) offline, including nested includes you pass in. For email deliverability checks before a cold email launch.
+
+__Downloads__: 0 | __Repository__: https://www.onegtmlab.dev/glossary/spf-record
+
+## [businessdev.ALbuild](https://www.powershellgallery.com/Packages/businessdev.ALbuild/2.76.30099) | 2.76.30099
+
+### Published: 11/28/2026 11:26:10 by 365 business development GmbH
+
+ALbuild: a self-contained toolchain for Microsoft Dynamics 365 Business Central AL development. A single module composed of use-case nested modules (Core, Containers, Apps, Feeds, RuntimePackages, Marketplace, OnPrem, Environments).
+
+__Downloads__: 118 | __Repository__: https://github.com/365businessdev/ALbuild
+
+## [Rnwood.Dataverse.Data.PowerShell](https://www.powershellgallery.com/Packages/Rnwood.Dataverse.Data.PowerShell/3.5.4) | 3.5.4
+
+### Published: 11/28/2026 09:44:42 by Rob Wood <rob@rnwood.co.uk>
+
+Dataverse data manipulation cmdlets
+
+__Downloads__: 25,295 | __Repository__: https://github.com/rnwood/Rnwood.Dataverse.Data.PowerShell
+
+## [DrawManagement](https://www.powershellgallery.com/Packages/DrawManagement/1.3.1) | 1.3.1
+
+### Published: 11/28/2026 08:39:28 by DrawManagement Contributors
+
+DrawManagement — A native PowerShell module for creating, editing and managing
+draw.io (.drawio / mxGraph) diagram files programmatically.
+
+Features:
+  • Create and manage multi-page draw.io files entirely in memory
+  • Add shapes from 50+ built-in presets (General, Flowchart, Network,
+    AWS, Azure, Active Directory, VMware VVD)
+  • Add containers (swimlanes), connectors with arrow/style control
+  • Embed Visio stencils (.vssx/.vss) so output files are fully
+    self-contained and portable across machines
+  • Import SVG and PNG/JPEG assets as embedded stencils
+  • UserObject metadata on every shape (owner, version, SLA, repo, etc.)
+  • Tooltip and hyperlink support per shape
+  • File-level placeholder variables (%env%, %version% etc.)
+  • Auto-generate a formatted Legend/Reference page
+  • Full round-trip: Open existing .drawio → modify → Save
+    (geometry, nesting, metadata, tooltips, links and background preserved)
+  • Layout engine: grid pack, layered tier lanes, hub-and-spoke — you
+    supply the grouping, the module supplies the coordinates
+  • Azure catalogue: 49 ARM resource types mapped to draw.io's built-in
+    azure2/mscae icons, tier classification and noise filtering.
+    Pure reference data — never calls Azure, no Az.* dependency.
+  • Built-in shape index: search all ~11,600 shapes draw.io can render
+    without any embedded asset — ~9,100 vector stencils, ~800 JS-registered
+    shapes and ~1,750 SVG icons — with Find-DrawShape. Referencing one
+    costs ~40 bytes of style and keeps the file small and recolourable.
+    Shapes get the colours draw.io's own sidebar gives them.
+  • User icon packs: install a vendor icon set (VMware's official icons,
+    any draw.io library, or one of ~1,000 extra sets on icons.diagrams.net
+    such as Fortinet or Commvault) into your profile and place icons by
+    name — the artwork is never shipped with the module.
+  • Pester 5 test suite included (332 tests)
+
+__Downloads__: 0 | __Repository__: https://github.com/nicola-vi/DrawManagement
+
+## [GtmToolFinder](https://www.powershellgallery.com/Packages/GtmToolFinder/1.0.0) | 1.0.0
+
+### Published: 11/28/2026 08:26:41 by OneGTMLab
+
+Search the free OneGTMLab GTM tool directory (tool API reviews, comparisons, glossary terms) from PowerShell. Uses the public read-only GTM Tool Finder API; no API key.
+
+__Downloads__: 0 | __Repository__: https://www.onegtmlab.dev/tool-directory
+
+## [configmap](https://www.powershellgallery.com/Packages/configmap/1.4.25.0) | 1.4.25.0
+
+### Published: 11/28/2026 08:18:43 by jakub.pawlowski
+
+ConfigMap is a PowerShell module that extends publishmap functionality to provide build and configuration management capabilities through declarative map files.
+
+__Downloads__: 216 | __Repository__: https://github.com/qbikez/ps-publishmap/tree/master/configmap
+
 ## [TaffarelJr.FileText](https://www.powershellgallery.com/Packages/TaffarelJr.FileText/0.1.0) | 0.1.0
 
 ### Published: 11/28/2026 01:56:04 by RJ Hollberg
@@ -58,14 +210,6 @@ __Downloads__: 90 | __Repository__: https://www.powershellgallery.com/packages/P
 Module containing PowerShell commands to manage data via Omada web and OData endpoints in the cloud or on-prem. This module adds support for additional authentication types like OAuth2 based on client credentials and browser based login.
 
 __Downloads__: 844 | __Repository__: https://github.com/Fortigi/OmadaWeb.PS
-
-## [Dflat](https://www.powershellgallery.com/Packages/Dflat/1.7.2.99) | 1.7.2.99
-
-### Published: 11/27/2026 22:25:53 by Dflat
-
-Outils en ligne de commande du socle Dflat : compilation, mise a jour des bases de donnees, tests unitaires, generation des clients, creation de modules, d'hotes web et d'applications mobiles. Une seule commande : dflat.
-
-__Downloads__: 0 | __Repository__: https://github.com/dflatmaj7/dflat
 
 ## [EntraAccessAudit](https://www.powershellgallery.com/Packages/EntraAccessAudit/1.0.2) | 1.0.2
 
@@ -179,14 +323,6 @@ Diagnostics for Windows Delivery Optimization that change no Delivery Optimizati
 
 __Downloads__: 0 | __Repository__: https://www.doctor-do.com/get-started/
 
-## [WindmillClient](https://www.powershellgallery.com/Packages/WindmillClient/1.887.0) | 1.887.0
-
-### Published: 11/27/2026 15:41:46 by Windmill Labs
-
-Client for the Windmill platform.
-
-__Downloads__: 17,324 | __Repository__: https://github.com/windmill-labs/windmill/tree/main/powershell-client
-
 ## [OctopusDeploy](https://www.powershellgallery.com/Packages/OctopusDeploy/2.4.1) | 2.4.1
 
 ### Published: 11/27/2026 15:15:56 by Emrys MacInally
@@ -274,14 +410,6 @@ __Downloads__: 39 | __Repository__: https://github.com/damdavidprieto/ArgosCCF
 Audit and harden Windows with JSON policies. Ships a Windows 10/11 workstation baseline (L1-L3: UAC, credentials, SMB, RDP, printing, Kerberos, Credential Guard, audit policy, password and lockout policy, user rights, Defender and attack surface reduction, firewall, services) and 19 rule types (registry, services, features, audit and security policy, user rights, firewall profiles and rules, Defender settings, DNS over HTTPS, AppLocker, scheduled tasks, root certificates, event logs, local groups, protected folders, file signatures, processes and checks). Reads facts about the machine itself (Secure Boot, BitLocker, memory integrity, antivirus, updates) for conditions and checks. Audit or Enforce (-WhatIf), single rules or batches for tools that keep their own history, backups to undo Enforce, exceptions, severities, and JSON, CSV or HTML reports with weighted scores.
 
 __Downloads__: 40 | __Repository__: https://github.com/damdavidprieto/ThemisRules
-
-## [configmap](https://www.powershellgallery.com/Packages/configmap/1.4.24.0) | 1.4.24.0
-
-### Published: 11/27/2026 08:45:05 by jakub.pawlowski
-
-ConfigMap is a PowerShell module that extends publishmap functionality to provide build and configuration management capabilities through declarative map files.
-
-__Downloads__: 216 | __Repository__: https://github.com/qbikez/ps-publishmap/tree/master/configmap
 
 ## [PSSailpoint](https://www.powershellgallery.com/Packages/PSSailpoint/2.1.90) | 2.1.90
 
@@ -763,22 +891,6 @@ PSSailpoint.MachineIdentitiesLifecycleActions - the PowerShell module for SailPo
 
 __Downloads__: 0 | __Repository__: 
 
-## [PSSailpoint.MachineIdentities](https://www.powershellgallery.com/Packages/PSSailpoint.MachineIdentities/2.1.90) | 2.1.90
-
-### Published: 11/27/2026 08:14:46 by OpenAPI Generator Team
-
-PSSailpoint.MachineIdentities - the PowerShell module for SailPoint Identity Security API - Machine Identities
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.MachineClassificationConfig](https://www.powershellgallery.com/Packages/PSSailpoint.MachineClassificationConfig/2.1.90) | 2.1.90
-
-### Published: 11/27/2026 08:14:43 by OpenAPI Generator Team
-
-PSSailpoint.MachineClassificationConfig - the PowerShell module for SailPoint Identity Security API - Machine Classification Config
-
-__Downloads__: 9 | __Repository__: 
-
 ## [PSSailpoint.MachineAccounts](https://www.powershellgallery.com/Packages/PSSailpoint.MachineAccounts/2.1.90) | 2.1.90
 
 ### Published: 11/27/2026 08:14:39 by OpenAPI Generator Team
@@ -802,14 +914,6 @@ __Downloads__: 9 | __Repository__:
 PSSailpoint.MachineAccountRecommendation - the PowerShell module for SailPoint Identity Security API - Machine Account Recommendation
 
 __Downloads__: 0 | __Repository__: 
-
-## [PSSailpoint.MachineAccountMappings](https://www.powershellgallery.com/Packages/PSSailpoint.MachineAccountMappings/2.1.90) | 2.1.90
-
-### Published: 11/27/2026 08:14:30 by OpenAPI Generator Team
-
-PSSailpoint.MachineAccountMappings - the PowerShell module for SailPoint Identity Security API - Machine Account Mappings
-
-__Downloads__: 9 | __Repository__: 
 
 ## [PSSailpoint.MachineAccountCreationRequest](https://www.powershellgallery.com/Packages/PSSailpoint.MachineAccountCreationRequest/2.1.90) | 2.1.90
 
@@ -875,22 +979,6 @@ PSSailpoint.Intelligence - the PowerShell module for SailPoint Identity Security
 
 __Downloads__: 0 | __Repository__: 
 
-## [PSSailpoint.IdentityProfiles](https://www.powershellgallery.com/Packages/PSSailpoint.IdentityProfiles/2.1.90) | 2.1.90
-
-### Published: 11/27/2026 08:13:58 by OpenAPI Generator Team
-
-PSSailpoint.IdentityProfiles - the PowerShell module for SailPoint Identity Security API - Identity Profiles
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.IdentityHistory](https://www.powershellgallery.com/Packages/PSSailpoint.IdentityHistory/2.1.90) | 2.1.90
-
-### Published: 11/27/2026 08:13:53 by OpenAPI Generator Team
-
-PSSailpoint.IdentityHistory - the PowerShell module for SailPoint Identity Security API - Identity History
-
-__Downloads__: 9 | __Repository__: 
-
 ## [PSSailpoint.IdentityAttributes](https://www.powershellgallery.com/Packages/PSSailpoint.IdentityAttributes/2.1.90) | 2.1.90
 
 ### Published: 11/27/2026 08:13:48 by OpenAPI Generator Team
@@ -899,27 +987,11 @@ PSSailpoint.IdentityAttributes - the PowerShell module for SailPoint Identity Se
 
 __Downloads__: 9 | __Repository__: 
 
-## [PSSailpoint.Identities](https://www.powershellgallery.com/Packages/PSSailpoint.Identities/2.1.90) | 2.1.90
-
-### Published: 11/27/2026 08:13:44 by OpenAPI Generator Team
-
-PSSailpoint.Identities - the PowerShell module for SailPoint Identity Security API - Identities
-
-__Downloads__: 9 | __Repository__: 
-
 ## [PSSailpoint.Icons](https://www.powershellgallery.com/Packages/PSSailpoint.Icons/2.1.90) | 2.1.90
 
 ### Published: 11/27/2026 08:13:41 by OpenAPI Generator Team
 
 PSSailpoint.Icons - the PowerShell module for SailPoint Identity Security API - Icons
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.IaiRoleMining](https://www.powershellgallery.com/Packages/PSSailpoint.IaiRoleMining/2.1.90) | 2.1.90
-
-### Published: 11/27/2026 08:13:38 by OpenAPI Generator Team
-
-PSSailpoint.IaiRoleMining - the PowerShell module for SailPoint Identity Security API - IAI Role Mining
 
 __Downloads__: 9 | __Repository__: 
 
@@ -947,14 +1019,6 @@ PSSailpoint.IaiOutliers - the PowerShell module for SailPoint Identity Security 
 
 __Downloads__: 9 | __Repository__: 
 
-## [PSSailpoint.IaiCommonAccess](https://www.powershellgallery.com/Packages/PSSailpoint.IaiCommonAccess/2.1.90) | 2.1.90
-
-### Published: 11/27/2026 08:13:25 by OpenAPI Generator Team
-
-PSSailpoint.IaiCommonAccess - the PowerShell module for SailPoint Identity Security API - IAI Common Access
-
-__Downloads__: 9 | __Repository__: 
-
 ## [PSSailpoint.IaiAccessRequestRecommendations](https://www.powershellgallery.com/Packages/PSSailpoint.IaiAccessRequestRecommendations/2.1.90) | 2.1.90
 
 ### Published: 11/27/2026 08:13:21 by OpenAPI Generator Team
@@ -971,14 +1035,6 @@ PSSailpoint.HumanAccountSubtypes - the PowerShell module for SailPoint Identity 
 
 __Downloads__: 0 | __Repository__: 
 
-## [PSSailpoint.GovernanceGroups](https://www.powershellgallery.com/Packages/PSSailpoint.GovernanceGroups/2.1.90) | 2.1.90
-
-### Published: 11/27/2026 08:13:15 by OpenAPI Generator Team
-
-PSSailpoint.GovernanceGroups - the PowerShell module for SailPoint Identity Security API - Governance Groups
-
-__Downloads__: 9 | __Repository__: 
-
 ## [PSSailpoint.GovCertification](https://www.powershellgallery.com/Packages/PSSailpoint.GovCertification/2.1.90) | 2.1.90
 
 ### Published: 11/27/2026 08:13:12 by OpenAPI Generator Team
@@ -986,14 +1042,6 @@ __Downloads__: 9 | __Repository__:
 PSSailpoint.GovCertification - the PowerShell module for SailPoint Identity Security API - Next Generation Certification Campaigns
 
 __Downloads__: 0 | __Repository__: 
-
-## [PSSailpoint.GlobalTenantSecuritySettings](https://www.powershellgallery.com/Packages/PSSailpoint.GlobalTenantSecuritySettings/2.1.90) | 2.1.90
-
-### Published: 11/27/2026 08:13:08 by OpenAPI Generator Team
-
-PSSailpoint.GlobalTenantSecuritySettings - the PowerShell module for SailPoint Identity Security API - Global Tenant Security Settings
-
-__Downloads__: 9 | __Repository__: 
 
 ## [PSSailpoint.GenericRequestApprovalConfig](https://www.powershellgallery.com/Packages/PSSailpoint.GenericRequestApprovalConfig/2.1.90) | 2.1.90
 
@@ -1010,46 +1058,6 @@ __Downloads__: 0 | __Repository__:
 PSSailpoint.Generic - the PowerShell module for SailPoint Identity Security API - Generic
 
 __Downloads__: 0 | __Repository__: 
-
-## [PSSailpoint.Entitlements](https://www.powershellgallery.com/Packages/PSSailpoint.Entitlements/2.1.90) | 2.1.90
-
-### Published: 11/27/2026 08:12:59 by OpenAPI Generator Team
-
-PSSailpoint.Entitlements - the PowerShell module for SailPoint Identity Security API - Entitlements
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.EntitlementConnections](https://www.powershellgallery.com/Packages/PSSailpoint.EntitlementConnections/2.1.90) | 2.1.90
-
-### Published: 11/27/2026 08:12:56 by OpenAPI Generator Team
-
-PSSailpoint.EntitlementConnections - the PowerShell module for SailPoint Identity Security API - Entitlement Connections
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.Dimensions](https://www.powershellgallery.com/Packages/PSSailpoint.Dimensions/2.1.90) | 2.1.90
-
-### Published: 11/27/2026 08:12:52 by OpenAPI Generator Team
-
-PSSailpoint.Dimensions - the PowerShell module for SailPoint Identity Security API - Dimensions
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.Devices](https://www.powershellgallery.com/Packages/PSSailpoint.Devices/2.1.90) | 2.1.90
-
-### Published: 11/27/2026 08:12:47 by OpenAPI Generator Team
-
-PSSailpoint.Devices - the PowerShell module for SailPoint Identity Security API - Devices
-
-__Downloads__: 0 | __Repository__: 
-
-## [PSSailpoint.DeclassifySource](https://www.powershellgallery.com/Packages/PSSailpoint.DeclassifySource/2.1.90) | 2.1.90
-
-### Published: 11/27/2026 08:12:44 by OpenAPI Generator Team
-
-PSSailpoint.DeclassifySource - the PowerShell module for SailPoint Identity Security API - Declassify Source
-
-__Downloads__: 9 | __Repository__: 
 
 ## [PSSailpoint.DataSegmentation](https://www.powershellgallery.com/Packages/PSSailpoint.DataSegmentation/2.1.90) | 2.1.90
 
@@ -1107,59 +1115,11 @@ PSSailpoint.Connectors - the PowerShell module for SailPoint Identity Security A
 
 __Downloads__: 9 | __Repository__: 
 
-## [PSSailpoint.ConnectorRuleManagement](https://www.powershellgallery.com/Packages/PSSailpoint.ConnectorRuleManagement/2.1.90) | 2.1.90
-
-### Published: 11/27/2026 08:12:17 by OpenAPI Generator Team
-
-PSSailpoint.ConnectorRuleManagement - the PowerShell module for SailPoint Identity Security API - Connector Rule Management
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.ConnectorCustomizers](https://www.powershellgallery.com/Packages/PSSailpoint.ConnectorCustomizers/2.1.90) | 2.1.90
-
-### Published: 11/27/2026 08:12:14 by OpenAPI Generator Team
-
-PSSailpoint.ConnectorCustomizers - the PowerShell module for SailPoint Identity Security API - Connector Customizers
-
-__Downloads__: 9 | __Repository__: 
-
 ## [PSSailpoint.ConfigurationHub](https://www.powershellgallery.com/Packages/PSSailpoint.ConfigurationHub/2.1.90) | 2.1.90
 
 ### Published: 11/27/2026 08:12:10 by OpenAPI Generator Team
 
 PSSailpoint.ConfigurationHub - the PowerShell module for SailPoint Identity Security API - Configuration Hub
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.ClassifySource](https://www.powershellgallery.com/Packages/PSSailpoint.ClassifySource/2.1.90) | 2.1.90
-
-### Published: 11/27/2026 08:12:06 by OpenAPI Generator Team
-
-PSSailpoint.ClassifySource - the PowerShell module for SailPoint Identity Security API - Classify Source
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.Certifications](https://www.powershellgallery.com/Packages/PSSailpoint.Certifications/2.1.90) | 2.1.90
-
-### Published: 11/27/2026 08:12:01 by OpenAPI Generator Team
-
-PSSailpoint.Certifications - the PowerShell module for SailPoint Identity Security API - Certifications
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.CertificationSummaries](https://www.powershellgallery.com/Packages/PSSailpoint.CertificationSummaries/2.1.90) | 2.1.90
-
-### Published: 11/27/2026 08:11:58 by OpenAPI Generator Team
-
-PSSailpoint.CertificationSummaries - the PowerShell module for SailPoint Identity Security API - Certification Summaries
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.CertificationCampaigns](https://www.powershellgallery.com/Packages/PSSailpoint.CertificationCampaigns/2.1.90) | 2.1.90
-
-### Published: 11/27/2026 08:11:54 by OpenAPI Generator Team
-
-PSSailpoint.CertificationCampaigns - the PowerShell module for SailPoint Identity Security API - Certification Campaigns
 
 __Downloads__: 9 | __Repository__: 
 
@@ -1170,6 +1130,22 @@ __Downloads__: 9 | __Repository__:
 PSSailpoint.CertificationCampaignFilters - the PowerShell module for SailPoint Identity Security API - Certification Campaign Filters
 
 __Downloads__: 9 | __Repository__: 
+
+## [PSSailpoint.Capabilities](https://www.powershellgallery.com/Packages/PSSailpoint.Capabilities/2.1.90) | 2.1.90
+
+### Published: 11/27/2026 08:11:46 by OpenAPI Generator Team
+
+PSSailpoint.Capabilities - the PowerShell module for SailPoint Identity Security API - Capabilities
+
+__Downloads__: 0 | __Repository__: 
+
+## [PSSailpoint.BusinessApplications](https://www.powershellgallery.com/Packages/PSSailpoint.BusinessApplications/2.1.90) | 2.1.90
+
+### Published: 11/27/2026 08:11:42 by OpenAPI Generator Team
+
+PSSailpoint.BusinessApplications - the PowerShell module for SailPoint Identity Security API - Business Applications
+
+__Downloads__: 0 | __Repository__: 
 
 ## [PSSailpoint.Branding](https://www.powershellgallery.com/Packages/PSSailpoint.Branding/2.1.90) | 2.1.90
 
@@ -1355,14 +1331,6 @@ Delete bin, obj folders recursively.
 
 __Downloads__: 0 | __Repository__: https://github.com/pmahend1/PowershellScripts
 
-## [Remove-GitOrphanBranches](https://www.powershellgallery.com/Packages/Remove-GitOrphanBranches/2.0.0) | 2.0.0
-
-### Published: 11/27/2026 03:54:37 by Prateek Mahendrakar
-
-Deletes orphan branches deleted from remote but present in local
-
-__Downloads__: 0 | __Repository__: https://github.com/pmahend1/PowershellScripts
-
 ## [Ghost](https://www.powershellgallery.com/Packages/Ghost/0.8.1) | 0.8.1
 
 ### Published: 11/27/2026 01:49:27 by Gijs Reijn
@@ -1456,14 +1424,6 @@ A PowerShell client for reading public Substack posts from RSS and the publicati
 
 __Downloads__: 0 | __Repository__: 
 
-## [xDlabs.SubStackReader](https://www.powershellgallery.com/Packages/xDlabs.SubStackReader/1.0.2) | 1.0.2
-
-### Published: 11/27/2026 00:57:53 by xDlabs
-
-A PSTui Powered terminal SubStack reader for your fav substack.
-
-__Downloads__: 0 | __Repository__: https://github.com/qlikq/xDPsSubstackReader
-
 ## [OSD](https://www.powershellgallery.com/Packages/OSD/26.11.26.1) | 26.11.26.1
 
 ### Published: 11/26/2026 23:34:08 by David Segura
@@ -1475,14 +1435,6 @@ Windows 11 26H2 GA Release
 
 __Downloads__: 7,586,305 | __Repository__: https://github.com/OSDeploy/OSD
 
-## [PowerShellUniversal.Component.Pivot](https://www.powershellgallery.com/Packages/PowerShellUniversal.Component.Pivot/0.11.0) | 0.11.0
-
-### Published: 11/26/2026 23:07:53 by eizedev
-
-Pivot report builder for PowerShell Universal apps: readers drag fields into rows, columns, values and filters and get a table or a chart, with date grouping, drill-down to the source rows, templates, undo, Excel, CSV, PNG, SVG and HTML export and the reader's own CSV, JSON and Excel files read in the browser; light and dark theme, English and German, fed straight from SQL DataTables, REST results and PowerShell objects.
-
-__Downloads__: 0 | __Repository__: https://github.com/eizedev/powershell-universal-components
-
 ## [PSModuleQuantityAnalyzer](https://www.powershellgallery.com/Packages/PSModuleQuantityAnalyzer/2026.11.26.1366) | 2026.11.26.1366
 
 ### Published: 11/26/2026 21:57:24 by Holger Zimmermann | zimmermann.holger@live.de
@@ -1491,21 +1443,13 @@ PSModuleQuantityAnalyzer performs static analysis of PowerShell modules, includi
 
 __Downloads__: 39 | __Repository__: https://github.com/HerrHozi/PSModuleQuantityAnalyzer
 
-## [Aldia](https://www.powershellgallery.com/Packages/Aldia/1.1.0) | 1.1.0
+## [AzureScout](https://www.powershellgallery.com/Packages/AzureScout/3.18.21) | 3.18.21
 
-### Published: 11/26/2026 21:43:18 by Bryan Valenzuela
+### Published: 11/26/2026 20:25:08 by Kristopher Turner
 
-Al Día mantiene Windows al día: actualiza programas (winget, Microsoft Store, npm), Windows Update y drivers, avisa de programas con fallos de seguridad conocidos y revisa la salud del PC (discos, batería, memoria y pantallazos azules). Ventana gráfica en español. Escribe «aldia» para abrirla.
+AzureScout — discover, inventory, and assess everything in your Azure environment from one command. Run Invoke-AzureScout with no parameters for a guided wizard, or drive it with switches: by default it inventories tenant-wide Azure ARM resources and produces the live React, Json, and JsonEvidence outputs; opt into Entra ID collection with -Scope All; add -Assessment to run a read-only CAF/WAF assessment. Detailed run logs capture debug and verbose diagnostics without adding console noise. See everything. Own your cloud. (Requires PowerShell 7 on PowerShell Core.)
 
-__Downloads__: 0 | __Repository__: https://github.com/BV-cs0/aldia
-
-## [PDS](https://www.powershellgallery.com/Packages/PDS/0.26.4) | 0.26.4
-
-### Published: 11/26/2026 20:59:14 by itmvha
-
-Personal Deploy Script
-
-__Downloads__: 932 | __Repository__: 
+__Downloads__: 34 | __Repository__: https://labs.hybridsolutions.cloud/azure-scout/
 
 ## [msix](https://www.powershellgallery.com/Packages/msix/0.75.4) | 0.75.4
 
@@ -1643,14 +1587,6 @@ DSC composite resource for configuring Microsoft 365
 
 __Downloads__: 19,906 | __Repository__: https://github.com/ykuijs/M365DSC.CompositeResources
 
-## [TerminalRess](https://www.powershellgallery.com/Packages/TerminalRess/1.0.1) | 1.0.1
-
-### Published: 11/26/2026 07:03:13 by Mars-Wave
-
-Windows only. Brings Windows Terminal tabs back after a crash, kill, logoff or reboot: same directory, environment and foreground command (Claude Code sessions are resumed).
-
-__Downloads__: 0 | __Repository__: https://github.com/Mars-Wave/TerminalRess
-
 ## [Rename-GitBranch](https://www.powershellgallery.com/Packages/Rename-GitBranch/1.3.0) | 1.3.0
 
 ### Published: 11/26/2026 05:10:34 by Prateek Mahendrakar
@@ -1674,14 +1610,6 @@ __Downloads__: 105 | __Repository__: https://github.com/pmahend1/PowershellScrip
 Deletes orphan branches deleted from remote but present in local
 
 __Downloads__: 338 | __Repository__: https://github.com/pmahend1/PowershellScripts
-
-## [GetLockingProcess](https://www.powershellgallery.com/Packages/GetLockingProcess/1.1.0) | 1.1.0
-
-### Published: 11/26/2026 05:10:28 by Prateek Mahendrakar
-
-Gets locking processes blocking given file or folder.
-
-__Downloads__: 0 | __Repository__: https://github.com/pmahend1/PowershellScripts
 
 ## [DeleteBinObjFolders](https://www.powershellgallery.com/Packages/DeleteBinObjFolders/2.3.0) | 2.3.0
 
@@ -1747,14 +1675,6 @@ Silk iSCSI Services Connection Module (SISCM)
 
 __Downloads__: 1,760 | __Repository__: https://github.com/silk-us/silkiscsi
 
-## [psfdx](https://www.powershellgallery.com/Packages/psfdx/0.8.62) | 0.8.62
-
-### Published: 11/25/2026 16:37:37 by Tony Ward
-
-PowerShell module that wraps Salesforce SFDX command line interface
-
-__Downloads__: 0 | __Repository__: https://github.com/tonygward/psfdx
-
 ## [Prism](https://www.powershellgallery.com/Packages/Prism/0.12.0) | 0.12.0
 
 ### Published: 11/25/2026 16:29:15 by WebMD Health Services
@@ -1803,6 +1723,30 @@ PowerShell Module to interact with Juriba DPC.
 
 __Downloads__: 19,901 | __Repository__: https://github.com/juribalimited/powershell-module-dpc
 
+## [GliderUI.Server.linux-arm64](https://www.powershellgallery.com/Packages/GliderUI.Server.linux-arm64/0.6.0) | 0.6.0
+
+### Published: 11/25/2026 12:52:31 by mdgrs-mei
+
+Server binaries for GliderUI module
+
+__Downloads__: 0 | __Repository__: https://github.com/mdgrs-mei/GliderUI
+
+## [GliderUI.Server.linux-x64](https://www.powershellgallery.com/Packages/GliderUI.Server.linux-x64/0.6.0) | 0.6.0
+
+### Published: 11/25/2026 12:52:23 by mdgrs-mei
+
+Server binaries for GliderUI module
+
+__Downloads__: 0 | __Repository__: https://github.com/mdgrs-mei/GliderUI
+
+## [Nexthink-Nutanix-Connector](https://www.powershellgallery.com/Packages/Nexthink-Nutanix-Connector/1.1.0) | 1.1.0
+
+### Published: 11/25/2026 12:52:12 by Nexthink
+
+Nexthink Nutanix AHV Hypervisor Connector Module for PowerShell
+
+__Downloads__: 0 | __Repository__: 
+
 ## [GliderUI.Server.win-x64](https://www.powershellgallery.com/Packages/GliderUI.Server.win-x64/0.6.0) | 0.6.0
 
 ### Published: 11/25/2026 12:51:41 by mdgrs-mei
@@ -1819,13 +1763,13 @@ Cross-platform Desktop GUI framework for PowerShell powered by Avalonia
 
 __Downloads__: 414 | __Repository__: https://github.com/mdgrs-mei/GliderUI
 
-## [HostBadger](https://www.powershellgallery.com/Packages/HostBadger/3.4) | 3.4
+## [Winnow](https://www.powershellgallery.com/Packages/Winnow/0.1.0) | 0.1.0
 
-### Published: 11/25/2026 11:23:22 by Gabriele Piccini
+### Published: 11/25/2026 12:32:45 by Winnow contributors
 
-Windows host hardening auditor. Collect once on each host with a read-only snapshot (as SYSTEM through an EDR, an RMM, Intune, a startup script or PowerShell remoting), then analyze anywhere: 236 checks plus about 500 DISA STIG registry rules, mapped to MITRE ATT&CK, the CIS Windows benchmarks, the ASD Essential Eight and NIS2 / ACN. One HTML report for the whole fleet, a findings CSV, JSON Lines for a SIEM, and a generated reversible remediation script. Pure PowerShell, Windows PowerShell 5.1 and PowerShell 7, no agent, and no network unless you ask for a catalog download or the optional AI summary. A check whose data could not be collected is listed as not evaluated, never as clean.
+Shows where the space on your Windows system drive went and gets it back safely: a read-only map of the drive, a verdict and a cost for every large item, guarded removal of only what you approve, and moves of caches and WSL distributions to another drive that undo reverses. Offline, no admin rights.
 
-__Downloads__: 0 | __Repository__: https://github.com/g4bri-3l3/HostBadger
+__Downloads__: 0 | __Repository__: https://github.com/nebadesmondc/winnow
 
 ## [IDWolf](https://www.powershellgallery.com/Packages/IDWolf/1.16) | 1.16
 
@@ -1890,16 +1834,6 @@ Easily generate a repository populated with Docker image variants.
 
 __Downloads__: 25,046 | __Repository__: https://github.com/theohbrothers/Generate-DockerImageVariants
 
-## [PSZebraSGD](https://www.powershellgallery.com/Packages/PSZebraSGD/0.9.0) | 0.9.0
-
-### Published: 11/25/2026 05:07:02 by Mad Crab Cyder
-
-A PowerShell module for managing and automating Zebra printers using SGD (Set-Get-Do) commands over TCP port 9100.
-Query printer information and device status, retrieve and modify configuration settings, execute printer commands, and streamline
-printer administration, monitoring, and inventory management.
-
-__Downloads__: 0 | __Repository__: https://github.com/MadCrabCyder/PSZebraSGD
-
 ## [Invoke-NativeApplication](https://www.powershellgallery.com/Packages/Invoke-NativeApplication/1.3.0) | 1.3.0
 
 ### Published: 11/25/2026 03:38:32 by Michael Naumov
@@ -1922,6 +1856,14 @@ __Downloads__: 19 | __Repository__: https://github.com/tstager/CompleterActions
 ### Published: 11/25/2026 01:55:18 by Trent Stager
 
 Argument completers for native commands, as a CompleterActions completer set.
+
+__Downloads__: 0 | __Repository__: 
+
+## [ManageExoSoa](https://www.powershellgallery.com/Packages/ManageExoSoa/1.0.3) | 1.0.3
+
+### Published: 11/24/2026 23:26:37 by timmcmic
+
+Provides bulk functionality for setting the exo soa bit on mailboxes.
 
 __Downloads__: 0 | __Repository__: 
 
@@ -2110,4 +2052,92 @@ This modules provides Cmdlets for OCI Securityattribute Service
 
 __Downloads__: 4,235 | __Repository__: https://github.com/oracle/oci-powershell-modules/
 
-*Updated: Saturday, 28 November 2026 03:33:18 UTC*
+## [OCI.PSModules.Secrets](https://www.powershellgallery.com/Packages/OCI.PSModules.Secrets/150.0.0) | 150.0.0
+
+### Published: 11/24/2026 19:00:48 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Secrets Service
+
+__Downloads__: 17,148 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Sch](https://www.powershellgallery.com/Packages/OCI.PSModules.Sch/150.0.0) | 150.0.0
+
+### Published: 11/24/2026 19:00:42 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Sch Service
+
+__Downloads__: 14,695 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Rover](https://www.powershellgallery.com/Packages/OCI.PSModules.Rover/150.0.0) | 150.0.0
+
+### Published: 11/24/2026 19:00:36 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Rover Service
+
+__Downloads__: 14,378 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Resourcesearch](https://www.powershellgallery.com/Packages/OCI.PSModules.Resourcesearch/150.0.0) | 150.0.0
+
+### Published: 11/24/2026 19:00:31 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Resourcesearch Service
+
+__Downloads__: 15,545 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Resourcescheduler](https://www.powershellgallery.com/Packages/OCI.PSModules.Resourcescheduler/150.0.0) | 150.0.0
+
+### Published: 11/24/2026 19:00:25 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Resourcescheduler Service
+
+__Downloads__: 7,198 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Resourcemanager](https://www.powershellgallery.com/Packages/OCI.PSModules.Resourcemanager/150.0.0) | 150.0.0
+
+### Published: 11/24/2026 19:00:18 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Resourcemanager Service
+
+__Downloads__: 14,749 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Resourceanalytics](https://www.powershellgallery.com/Packages/OCI.PSModules.Resourceanalytics/150.0.0) | 150.0.0
+
+### Published: 11/24/2026 19:00:13 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Resourceanalytics Service
+
+__Downloads__: 2,012 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Redis](https://www.powershellgallery.com/Packages/OCI.PSModules.Redis/150.0.0) | 150.0.0
+
+### Published: 11/24/2026 19:00:07 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Redis Service
+
+__Downloads__: 9,602 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Recovery](https://www.powershellgallery.com/Packages/OCI.PSModules.Recovery/150.0.0) | 150.0.0
+
+### Published: 11/24/2026 19:00:02 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Recovery Service
+
+__Downloads__: 11,099 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Queue](https://www.powershellgallery.com/Packages/OCI.PSModules.Queue/150.0.0) | 150.0.0
+
+### Published: 11/24/2026 18:59:56 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Queue Service
+
+__Downloads__: 11,188 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Pss](https://www.powershellgallery.com/Packages/OCI.PSModules.Pss/150.0.0) | 150.0.0
+
+### Published: 11/24/2026 18:59:51 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Pss Service
+
+__Downloads__: 0 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+*Updated: Saturday, 28 November 2026 17:49:40 UTC*
