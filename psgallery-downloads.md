@@ -67,9 +67,9 @@ PowerShell module with commands for discovering, installing, updating and publis
 
 __Downloads__: 433,841,145 | __Repository__: https://go.microsoft.com/fwlink/?LinkId=828955
 
-## [AWS.Tools.Common](https://www.powershellgallery.com/Packages/AWS.Tools.Common/5.0.348) | 5.0.348
+## [AWS.Tools.Common](https://www.powershellgallery.com/Packages/AWS.Tools.Common/5.0.350) | 5.0.350
 
-### Published: 11/30/2026 07:48:56 by Amazon.com Inc
+### Published: 12/01/2026 17:30:55 by Amazon.com Inc
 
 The AWS Tools for PowerShell lets developers and administrators manage their AWS services from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).
 The module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.
@@ -109,9 +109,9 @@ For more information on Key Vault, please visit the following: https://learn.mic
 
 __Downloads__: 287,103,559 | __Repository__: https://github.com/Azure/azure-powershell
 
-## [Az.Network](https://www.powershellgallery.com/Packages/Az.Network/8.4.1) | 8.4.1
+## [Az.Network](https://www.powershellgallery.com/Packages/Az.Network/8.5.0) | 8.5.0
 
-### Published: 11/15/2026 23:24:21 by Microsoft Corporation
+### Published: 11/30/2026 23:11:42 by Microsoft Corporation
 
 Microsoft Azure PowerShell - Networking service cmdlets for Azure Resource Manager in Windows PowerShell and PowerShell Core.
 
@@ -168,9 +168,9 @@ For more information on Automation, please visit the following: https://learn.mi
 
 __Downloads__: 222,572,881 | __Repository__: https://github.com/Azure/azure-powershell
 
-## [Az.Aks](https://www.powershellgallery.com/Packages/Az.Aks/7.2.1) | 7.2.1
+## [Az.Aks](https://www.powershellgallery.com/Packages/Az.Aks/7.2.2) | 7.2.2
 
-### Published: 07/07/2026 03:27:29 by Microsoft Corporation
+### Published: 11/30/2026 23:09:09 by Microsoft Corporation
 
 Microsoft Azure PowerShell - Azure managed Kubernetes cmdlets for Windows PowerShell and PowerShell Core.
 
@@ -188,9 +188,9 @@ For information on Billing, please visit the following: https://learn.microsoft.
 
 __Downloads__: 221,653,727 | __Repository__: https://github.com/Azure/azure-powershell
 
-## [AWS.Tools.CloudWatch](https://www.powershellgallery.com/Packages/AWS.Tools.CloudWatch/5.0.348) | 5.0.348
+## [AWS.Tools.CloudWatch](https://www.powershellgallery.com/Packages/AWS.Tools.CloudWatch/5.0.350) | 5.0.350
 
-### Published: 11/30/2026 07:49:13 by Amazon.com Inc
+### Published: 12/01/2026 17:33:03 by Amazon.com Inc
 
 The CloudWatch module of AWS Tools for PowerShell lets developers and administrators manage Amazon CloudWatch from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).
 The module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.
@@ -198,9 +198,9 @@ This version of AWS Tools for PowerShell is compatible with Windows PowerShell 5
 
 __Downloads__: 221,576,951 | __Repository__: https://github.com/aws/aws-tools-for-powershell
 
-## [Az.Batch](https://www.powershellgallery.com/Packages/Az.Batch/4.1.2) | 4.1.2
+## [Az.Batch](https://www.powershellgallery.com/Packages/Az.Batch/4.1.3) | 4.1.3
 
-### Published: 11/15/2026 23:21:58 by Microsoft Corporation
+### Published: 11/30/2026 23:09:31 by Microsoft Corporation
 
 Microsoft Azure PowerShell - Batch service cmdlets for Azure Resource Manager in Windows PowerShell and PowerShell Core.
 
@@ -354,9 +354,9 @@ Microsoft Azure PowerShell: EventGrid cmdlets
 
 __Downloads__: 215,757,693 | __Repository__: https://github.com/Azure/azure-powershell
 
-## [Az.RecoveryServices](https://www.powershellgallery.com/Packages/Az.RecoveryServices/7.16.0) | 7.16.0
+## [Az.RecoveryServices](https://www.powershellgallery.com/Packages/Az.RecoveryServices/7.17.0) | 7.17.0
 
-### Published: 11/03/2026 01:10:52 by Microsoft Corporation
+### Published: 11/30/2026 23:12:07 by Microsoft Corporation
 
 Microsoft Azure PowerShell - Recovery Services cmdlets for Azure Resource Manager in Windows PowerShell and PowerShell Core.
 
@@ -463,9 +463,9 @@ Microsoft Azure PowerShell: MarketplaceOrdering cmdlets
 
 __Downloads__: 213,897,038 | __Repository__: https://github.com/Azure/azure-powershell
 
-## [Az.Websites](https://www.powershellgallery.com/Packages/Az.Websites/4.3.0) | 4.3.0
+## [Az.Websites](https://www.powershellgallery.com/Packages/Az.Websites/4.3.1) | 4.3.1
 
-### Published: 11/03/2026 01:12:30 by Microsoft Corporation
+### Published: 11/30/2026 23:12:53 by Microsoft Corporation
 
 Microsoft Azure PowerShell - App Service (Web Apps) service cmdlets for Azure Resource Manager in Windows PowerShell and PowerShell Core.
 
@@ -617,9 +617,9 @@ Microsoft Azure PowerShell - DataShare service cmdlets for Azure Resource Manage
 
 __Downloads__: 206,382,021 | __Repository__: https://github.com/Azure/azure-powershell
 
-## [Az](https://www.powershellgallery.com/Packages/Az/17.0.0) | 17.0.0
+## [Az](https://www.powershellgallery.com/Packages/Az/17.1.0) | 17.1.0
 
-### Published: 11/15/2026 23:25:53 by Microsoft Corporation
+### Published: 11/30/2026 23:13:08 by Microsoft Corporation
 
 Microsoft Azure PowerShell - Cmdlets to manage resources in Azure. This module is compatible with PowerShell and Windows PowerShell.
 For more information about the Az module, please visit the following: https://learn.microsoft.com/powershell/azure/
@@ -1806,9 +1806,9 @@ Windows PowerShell Module for managing devices
 
 __Downloads__: 30,353,515 | __Repository__: https://github.com/TobiasPSP/Modules.DeviceManagement
 
-## [AWSPowerShell](https://www.powershellgallery.com/Packages/AWSPowerShell/5.0.348) | 5.0.348
+## [AWSPowerShell](https://www.powershellgallery.com/Packages/AWSPowerShell/5.0.350) | 5.0.350
 
-### Published: 11/30/2026 07:49:07 by Amazon.com Inc
+### Published: 12/01/2026 17:31:18 by Amazon.com Inc
 
 The AWS Tools for Windows PowerShell lets developers and administrators manage their AWS services from the Windows PowerShell scripting environment.
 This version of AWS Tools for Windows PowerShell is compatible with Windows PowerShell 2-5.1. An alternative module, AWSPowerShell.NetCore, provides support for Windows PowerShell 3+ and PowerShell Core 6+ on Windows, Linux and macOS.
@@ -2145,4 +2145,4 @@ Commands and DSC resource for modifying Administrative Templates settings in loc
 
 __Downloads__: 23,377,883 | __Repository__: https://github.com/dlwyatt/PolicyFileEditor
 
-*Updated: Monday, 30 November 2026 22:56:05 UTC*
+*Updated: Wednesday, 02 December 2026 07:16:53 UTC*
