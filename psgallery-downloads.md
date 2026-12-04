@@ -2145,4 +2145,4 @@ Commands and DSC resource for modifying Administrative Templates settings in loc
 
 __Downloads__: 23,377,883 | __Repository__: https://github.com/dlwyatt/PolicyFileEditor
 
-*Updated: Thursday, 03 December 2026 12:03:05 UTC*
+*Updated: Friday, 04 December 2026 10:50:24 UTC*
