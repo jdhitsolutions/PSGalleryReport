@@ -1273,9 +1273,9 @@ Microsoft Graph PowerShell Cmdlets
 
 __Downloads__: 43,098,842 | __Repository__: https://github.com/microsoftgraph/msgraph-sdk-powershell
 
-## [Pester](https://www.powershellgallery.com/Packages/Pester/6.2.0) | 6.2.0
+## [Pester](https://www.powershellgallery.com/Packages/Pester/6.3.0) | 6.3.0
 
-### Published: 09/09/2026 19:41:50 by Pester Team
+### Published: 12/05/2026 09:42:41 by Pester Team
 
 Pester provides a framework for running BDD style Tests to execute and validate PowerShell commands inside of PowerShell and offers a powerful set of Mocking Functions that allow tests to mimic and mock the functionality of any command inside of a piece of PowerShell code being tested. Pester tests can execute any command or script that is accessible to a pester test file. This can include functions, Cmdlets, Modules and scripts. Pester can be run in ad hoc style in a console or it can be integrated into the Build scripts of a Continuous Integration system.
 
@@ -2145,4 +2145,4 @@ Commands and DSC resource for modifying Administrative Templates settings in loc
 
 __Downloads__: 23,377,883 | __Repository__: https://github.com/dlwyatt/PolicyFileEditor
 
-*Updated: Saturday, 05 December 2026 03:07:19 UTC*
+*Updated: Saturday, 05 December 2026 18:27:12 UTC*
