@@ -1732,9 +1732,9 @@ https://docs.microsoft.com/en-us/azure/log-analytics/log-analytics-data-collecto
 
 __Downloads__: 33,759,243 | __Repository__: 
 
-## [Az.NetAppFiles](https://www.powershellgallery.com/Packages/Az.NetAppFiles/2.0.0) | 2.0.0
+## [Az.NetAppFiles](https://www.powershellgallery.com/Packages/Az.NetAppFiles/2.1.0) | 2.1.0
 
-### Published: 11/15/2026 23:24:19 by Microsoft Corporation
+### Published: 12/06/2026 23:37:01 by Microsoft Corporation
 
 Microsoft Azure PowerShell - Azure NetApp Files (ANF) service cmdlets for Azure Resource Manager in Windows PowerShell and PowerShell Core.
 
@@ -2145,4 +2145,4 @@ Commands and DSC resource for modifying Administrative Templates settings in loc
 
 __Downloads__: 23,377,883 | __Repository__: https://github.com/dlwyatt/PolicyFileEditor
 
-*Updated: Sunday, 06 December 2026 18:17:02 UTC*
+*Updated: Monday, 07 December 2026 02:54:35 UTC*
