@@ -534,9 +534,9 @@ The module includes three functions:
 
 __Downloads__: 13,846,436 | __Repository__: https://github.com/loxia01/PSInternetConnectionSharing
 
-## [Strapper](https://www.powershellgallery.com/Packages/Strapper/1.7.2.3) | 1.7.2.3
+## [Strapper](https://www.powershellgallery.com/Packages/Strapper/1.8.0) | 1.8.0
 
-### Published: 08/04/2026 13:36:43 by Stephen Nix
+### Published: 12/07/2026 15:44:22 by Stephen Nix
 
 A cross-platform helper module for PowerShell.
 
@@ -2144,4 +2144,4 @@ PowerShell cmdlets for the Google Cloud Platform.
 
 __Downloads__: 1,338,600 | __Repository__: https://github.com/GoogleCloudPlatform/google-cloud-powershell
 
-*Updated: Monday, 07 December 2026 02:54:37 UTC*
+*Updated: Monday, 07 December 2026 23:19:15 UTC*
