@@ -512,9 +512,9 @@ Serialize/Deserialize Json using Newtonsoft.json
 
 __Downloads__: 14,428,142 | __Repository__: https://github.com/qbikez/ps-entropy/tree/master/src/newtonsoft.json
 
-## [Transferetto](https://www.powershellgallery.com/Packages/Transferetto/2.0.4) | 2.0.4
+## [Transferetto](https://www.powershellgallery.com/Packages/Transferetto/2.0.5) | 2.0.5
 
-### Published: 10/24/2026 08:02:15 by Przemyslaw Klys
+### Published: 12/10/2026 17:32:30 by Przemyslaw Klys
 
 Transferetto provides reusable .NET and PowerShell data transfer across filesystems, FTP, FTPS, SFTP, SCP, FXP, Amazon S3 and S3-compatible storage, Azure Blob Storage, and SSH operations.
 
@@ -1130,9 +1130,9 @@ PowerShell module for managing file and folder security on NTFS volumes. NTFSSec
 
 __Downloads__: 7,796,945 | __Repository__: https://github.com/raandree/NTFSSecurity
 
-## [SqlChangeAutomation](https://www.powershellgallery.com/Packages/SqlChangeAutomation/5.1.26279.9571) | 5.1.26279.9571
+## [SqlChangeAutomation](https://www.powershellgallery.com/Packages/SqlChangeAutomation/5.1.26344.10259) | 5.1.26344.10259
 
-### Published: 10/07/2026 07:18:44 by Red Gate Software Ltd.
+### Published: 12/10/2026 10:25:19 by Red Gate Software Ltd.
 
 Automation tools for production quality database deployment
 
@@ -1625,9 +1625,9 @@ Build and test automation in PowerShell
 
 __Downloads__: 2,999,721 | __Repository__: https://github.com/nightroman/Invoke-Build
 
-## [DSCParser](https://www.powershellgallery.com/Packages/DSCParser/3.1.0.8) | 3.1.0.8
+## [DSCParser](https://www.powershellgallery.com/Packages/DSCParser/3.1.0.9) | 3.1.0.9
 
-### Published: 11/18/2026 18:46:33 by Microsoft365DSC Team
+### Published: 12/10/2026 17:25:20 by Microsoft365DSC Team
 
 This module allows for the parsing of a DSC Configuration script into PSObject for analysis
 
@@ -2144,4 +2144,4 @@ PowerShell cmdlets for the Google Cloud Platform.
 
 __Downloads__: 1,338,600 | __Repository__: https://github.com/GoogleCloudPlatform/google-cloud-powershell
 
-*Updated: Thursday, 10 December 2026 00:22:57 UTC*
+*Updated: Friday, 11 December 2026 02:55:37 UTC*
