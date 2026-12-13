@@ -488,9 +488,9 @@ Query SQLite databases
 
 __Downloads__: 15,495,497 | __Repository__: https://github.com/RamblingCookieMonster/PSSQLite
 
-## [Evergreen](https://www.powershellgallery.com/Packages/Evergreen/2611.2880.0) | 2611.2880.0
+## [Evergreen](https://www.powershellgallery.com/Packages/Evergreen/2612.2883.0) | 2612.2883.0
 
-### Published: 11/20/2026 22:59:39 by Aaron Parker
+### Published: 12/12/2026 23:58:01 by Aaron Parker
 
 Create evergreen Windows image builds with the latest versions of applications. Evergreen is a PowerShell module that retrieves the latest version numbers and download URLs for various software products directly from the vendor source.
 
@@ -640,9 +640,9 @@ This PowerShell module contains PowerShell Advanced functions for VMware.Sdk.vSp
 
 __Downloads__: 9,284,178 | __Repository__: https://developer.vmware.com/powercli
 
-## [dbatools](https://www.powershellgallery.com/Packages/dbatools/2.9.2) | 2.9.2
+## [dbatools](https://www.powershellgallery.com/Packages/dbatools/2.9.3) | 2.9.3
 
-### Published: 11/22/2026 01:24:20 by the dbatools team
+### Published: 12/12/2026 18:04:27 by the dbatools team
 
 The community module that enables SQL Server Pros to automate database development and server administration
 
@@ -2144,4 +2144,4 @@ PowerShell cmdlets for the Google Cloud Platform.
 
 __Downloads__: 1,338,600 | __Repository__: https://github.com/GoogleCloudPlatform/google-cloud-powershell
 
-*Updated: Saturday, 12 December 2026 02:52:42 UTC*
+*Updated: Sunday, 13 December 2026 01:35:39 UTC*
