@@ -1148,9 +1148,9 @@ DISCLAIMER: Features exposed through this module are not supported by Microsoft 
 
 __Downloads__: 7,667,728 | __Repository__: https://github.com/MichaelGrafnetter/DSInternals
 
-## [OSD](https://www.powershellgallery.com/Packages/OSD/26.11.26.1) | 26.11.26.1
+## [OSD](https://www.powershellgallery.com/Packages/OSD/26.12.14.1) | 26.12.14.1
 
-### Published: 11/26/2026 23:34:08 by David Segura
+### Published: 12/14/2026 08:00:36 by David Segura
 
 Recast OSD PowerShell Module.
 PowerShell module for OSD and OSDCloud v1 deployment automation from recastsoftware.com.
@@ -2144,4 +2144,4 @@ PowerShell cmdlets for the Google Cloud Platform.
 
 __Downloads__: 1,338,600 | __Repository__: https://github.com/GoogleCloudPlatform/google-cloud-powershell
 
-*Updated: Monday, 14 December 2026 01:22:39 UTC*
+*Updated: Tuesday, 15 December 2026 07:05:35 UTC*
