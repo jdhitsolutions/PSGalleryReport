@@ -1824,9 +1824,9 @@ This PowerShell module contains PowerCLI Vim.
 
 __Downloads__: 28,964,886 | __Repository__: https://developer.broadcom.com/powercli
 
-## [VcRedist](https://www.powershellgallery.com/Packages/VcRedist/5.0.10) | 5.0.10
+## [VcRedist](https://www.powershellgallery.com/Packages/VcRedist/5.0.11) | 5.0.11
 
-### Published: 11/20/2026 08:23:16 by Aaron Parker
+### Published: 12/16/2026 12:58:19 by Aaron Parker
 
 A module for lifecycle management of the Microsoft Visual C++ Redistributables. VcRedist downloads, installs and uninstalls the supported (and unsupported) Redistributables. Use for local install, gold image creation and update, or importing as applications into the Microsoft Deployment Toolkit, Microsoft Configuration Manager or Microsoft Intune. Supports passive and silent installs, and uninstalls of the Visual C++ Redistributables.
 
@@ -2145,4 +2145,4 @@ Commands and DSC resource for modifying Administrative Templates settings in loc
 
 __Downloads__: 23,377,883 | __Repository__: https://github.com/dlwyatt/PolicyFileEditor
 
-*Updated: Wednesday, 16 December 2026 04:33:02 UTC*
+*Updated: Wednesday, 16 December 2026 19:40:48 UTC*
