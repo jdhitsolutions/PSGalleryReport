@@ -640,9 +640,9 @@ This PowerShell module contains PowerShell Advanced functions for VMware.Sdk.vSp
 
 __Downloads__: 9,284,178 | __Repository__: https://developer.vmware.com/powercli
 
-## [dbatools](https://www.powershellgallery.com/Packages/dbatools/2.9.3) | 2.9.3
+## [dbatools](https://www.powershellgallery.com/Packages/dbatools/2.9.4) | 2.9.4
 
-### Published: 12/12/2026 18:04:27 by the dbatools team
+### Published: 12/18/2026 21:26:02 by the dbatools team
 
 The community module that enables SQL Server Pros to automate database development and server administration
 
@@ -2144,4 +2144,4 @@ PowerShell cmdlets for the Google Cloud Platform.
 
 __Downloads__: 1,338,600 | __Repository__: https://github.com/GoogleCloudPlatform/google-cloud-powershell
 
-*Updated: Friday, 18 December 2026 15:57:52 UTC*
+*Updated: Saturday, 19 December 2026 00:55:15 UTC*
