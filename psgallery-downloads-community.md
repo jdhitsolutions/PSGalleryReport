@@ -1159,9 +1159,9 @@ Windows 11 26H2 GA Release
 
 __Downloads__: 7,586,305 | __Repository__: https://github.com/OSDeploy/OSD
 
-## [PSWriteHTML](https://www.powershellgallery.com/Packages/PSWriteHTML/1.45.0) | 1.45.0
+## [PSWriteHTML](https://www.powershellgallery.com/Packages/PSWriteHTML/1.46.0) | 1.46.0
 
-### Published: 11/03/2026 08:46:00 by Przemyslaw Klys
+### Published: 12/20/2026 21:18:58 by Przemyslaw Klys
 
 PSWriteHTML is PowerShell Module to generate beautiful HTML reports, pages, emails without any knowledge of HTML, CSS or JavaScript. To get started basics PowerShell knowledge is required.
 
@@ -2144,4 +2144,4 @@ PowerShell cmdlets for the Google Cloud Platform.
 
 __Downloads__: 1,338,600 | __Repository__: https://github.com/GoogleCloudPlatform/google-cloud-powershell
 
-*Updated: Sunday, 20 December 2026 15:28:39 UTC*
+*Updated: Monday, 21 December 2026 00:45:19 UTC*
