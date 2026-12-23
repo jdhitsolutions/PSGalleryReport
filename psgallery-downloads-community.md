@@ -2144,4 +2144,4 @@ PowerShell cmdlets for the Google Cloud Platform.
 
 __Downloads__: 1,338,600 | __Repository__: https://github.com/GoogleCloudPlatform/google-cloud-powershell
 
-*Updated: Tuesday, 22 December 2026 17:16:25 UTC*
+*Updated: Wednesday, 23 December 2026 01:46:56 UTC*

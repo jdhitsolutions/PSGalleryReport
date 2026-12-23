@@ -3,6 +3,1695 @@
 
 These are the latest 250 modules published to the [PowerShell Gallery](https://powershellgallery.org). Azure and AWS modules published by Microsoft and Amazon have been __excluded__ from this report. The newest modules are listed first. Use `Import-Module` to install them or check the online repository for more information.
 
+## [PSJobCanAttendance](https://www.powershellgallery.com/Packages/PSJobCanAttendance/1.3.0) | 1.3.0
+
+### Published: 12/23/2026 00:53:37 by Takatoshi Kuriyama
+
+Simple automation for JobCan Attendance.
+
+__Downloads__: 136 | __Repository__: https://github.com/krymtkts/PSJobCanAttendance
+
+## [XProtectAssistant](https://www.powershellgallery.com/Packages/XProtectAssistant/2.1.0) | 2.1.0
+
+### Published: 12/22/2026 23:55:16 by nerdy-rob
+
+Installs, updates and starts XProtect Assistant: a local app that turns plain-English Milestone XProtect admin tasks into MilestonePSTools PowerShell, with a built-in AI model. Downloads the installer from the project's GitHub release and checks its SHA-256 before installing.
+
+__Downloads__: 0 | __Repository__: https://github.com/nerdy-rob/xprotect-assistant
+
+## [PS5-Core](https://www.powershellgallery.com/Packages/PS5-Core/1.2.1) | 1.2.1
+
+### Published: 12/22/2026 23:51:32 by Neuraaak
+
+PS5-Core - PowerShell utilities for Windows PowerShell 5.1: runtime guard, console UI, cryptographic hashing. Cmdlet-first, no external dependency.
+
+__Downloads__: 0 | __Repository__: https://github.com/neuraaak/PS5-Core
+
+## [EDCA](https://www.powershellgallery.com/Packages/EDCA/1.0.4.1) | 1.0.4.1
+
+### Published: 12/22/2026 23:48:17 by Michel de Rooij
+
+Exchange Deployment & Compliance Assessment — collects configuration data from Exchange 2016, Exchange 2019, and Exchange SE, evaluates against best-practice and compliance controls, and produces an interactive HTML report.
+
+__Downloads__: 80 | __Repository__: https://github.com/michelderooij/EDCA
+
+## [PS7-Core](https://www.powershellgallery.com/Packages/PS7-Core/1.4.1) | 1.4.1
+
+### Published: 12/22/2026 23:44:58 by Neuraaak
+
+PS7-Core - Complete suite of PowerShell utilities including runtime management, enhanced UI, and cryptographic functions. PS7+ only.
+
+__Downloads__: 0 | __Repository__: https://github.com/neuraaak/PS7-Core
+
+## [Deskline](https://www.powershellgallery.com/Packages/Deskline/0.1.0) | 0.1.0
+
+### Published: 12/22/2026 23:30:22 by Deskline LLC
+
+PowerShell SDK for the Deskline unified API: connectors, Vault, REST dispatch, normalized records, custom fields, reports, webhooks, and change feed, with typed errors, auto-pagination, and default idempotency.
+
+__Downloads__: 0 | __Repository__: https://deskline.dev/docs/sdk
+
+## [OCI.PSModules](https://www.powershellgallery.com/Packages/OCI.PSModules/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:26:08 by Oracle Cloud Infrastructure
+
+Oracle Cloud Infrastructure (OCI) PowerShell Modules - Cmdlets to manage resources in OCI.
+For more information, please visit: https://docs.oracle.com/en-us/iaas/Content/API/SDKDocs/powershell.htm
+
+__Downloads__: 12,201 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [Nutanix.Volumes](https://www.powershellgallery.com/Packages/Nutanix.Volumes/1.0.1) | 1.0.1
+
+### Published: 12/22/2026 23:15:42 by Nutanix
+
+Configure volumes.
+
+__Downloads__: 0 | __Repository__: 
+
+## [Nutanix.Vmm](https://www.powershellgallery.com/Packages/Nutanix.Vmm/1.1.0) | 1.1.0
+
+### Published: 12/22/2026 23:15:36 by Nutanix
+
+Manage the life-cycle of virtual machines hosted on Nutanix
+
+__Downloads__: 0 | __Repository__: 
+
+## [Nutanix.Security](https://www.powershellgallery.com/Packages/Nutanix.Security/1.0.1) | 1.0.1
+
+### Published: 12/22/2026 23:15:24 by Nutanix
+
+Manage security features, such as encryption, certificates, or platform hardening.
+
+__Downloads__: 0 | __Repository__: 
+
+## [Nutanix.Prism](https://www.powershellgallery.com/Packages/Nutanix.Prism/1.0.1) | 1.0.1
+
+### Published: 12/22/2026 23:15:18 by Nutanix
+
+Manage Tasks, Category Associations and Submit Batch Operations.
+
+__Downloads__: 0 | __Repository__: 
+
+## [Nutanix.Objects](https://www.powershellgallery.com/Packages/Nutanix.Objects/1.0.1) | 1.0.1
+
+### Published: 12/22/2026 23:15:06 by Nutanix
+
+Manage Petabytes of Unstructured and Machine-generated data using a software-defined Object Store Service
+
+__Downloads__: 0 | __Repository__: 
+
+## [Nutanix.Networking](https://www.powershellgallery.com/Packages/Nutanix.Networking/1.0.1) | 1.0.1
+
+### Published: 12/22/2026 23:15:00 by Nutanix
+
+Manage networking configuration on Nutanix clusters, including AHV and advanced networking.
+
+__Downloads__: 0 | __Repository__: 
+
+## [Nutanix.Monitoring](https://www.powershellgallery.com/Packages/Nutanix.Monitoring/1.0.1) | 1.0.1
+
+### Published: 12/22/2026 23:14:48 by Nutanix
+
+Manage Alerts, Alert policies, Events and Audits
+
+__Downloads__: 0 | __Repository__: 
+
+## [Nutanix.Microseg](https://www.powershellgallery.com/Packages/Nutanix.Microseg/1.0.1) | 1.0.1
+
+### Published: 12/22/2026 23:14:42 by Nutanix
+
+Manage Network Security Policy configuration of Nutanix clusters.
+
+__Downloads__: 0 | __Repository__: 
+
+## [Nutanix.Lifecycle](https://www.powershellgallery.com/Packages/Nutanix.Lifecycle/1.1.0) | 1.1.0
+
+### Published: 12/22/2026 23:14:36 by Nutanix
+
+Manage Infrastructure, Software and Firmware Upgrades.
+
+__Downloads__: 0 | __Repository__: 
+
+## [Nutanix.Licensing](https://www.powershellgallery.com/Packages/Nutanix.Licensing/1.0.1) | 1.0.1
+
+### Published: 12/22/2026 23:14:30 by Nutanix
+
+Manage licenses for your clusters and Prism Central, get information on applied licenses, license compliance details and feature entitlements.
+
+__Downloads__: 0 | __Repository__: 
+
+## [Nutanix.Dataprotection](https://www.powershellgallery.com/Packages/Nutanix.Dataprotection/1.0.1) | 1.0.1
+
+### Published: 12/22/2026 23:14:17 by Nutanix
+
+Business Continuity with full spectrum of Disaster Recovery and Backup solution. Spanning across Single PC, Cross AZ, MultiSite. Configuration of Recovery points, Protection policies, Recovery Plans. Execution and monitoring of back up and recovery orchestrations on OnPrem as well as Cloud.
+
+__Downloads__: 0 | __Repository__: 
+
+## [Nutanix.Datapolicies](https://www.powershellgallery.com/Packages/Nutanix.Datapolicies/1.0.1) | 1.0.1
+
+### Published: 12/22/2026 23:14:11 by Nutanix
+
+Manage Policies for Disaster Recovery and Storage.
+
+__Downloads__: 0 | __Repository__: 
+
+## [Nutanix.Clustermgmt](https://www.powershellgallery.com/Packages/Nutanix.Clustermgmt/1.1.1) | 1.1.1
+
+### Published: 12/22/2026 23:14:05 by Nutanix
+
+Manage Hosts, Clusters and other Infrastructure.
+
+__Downloads__: 0 | __Repository__: 
+
+## [OCI.PSModules.Zpr](https://www.powershellgallery.com/Packages/OCI.PSModules.Zpr/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:12:14 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Zpr Service
+
+__Downloads__: 4,212 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Workrequests](https://www.powershellgallery.com/Packages/OCI.PSModules.Workrequests/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:12:09 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Workrequests Service
+
+__Downloads__: 14,831 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Wlms](https://www.powershellgallery.com/Packages/OCI.PSModules.Wlms/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:12:04 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Wlms Service
+
+__Downloads__: 2,604 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Waf](https://www.powershellgallery.com/Packages/OCI.PSModules.Waf/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:11:59 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Waf Service
+
+__Downloads__: 13,371 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Waas](https://www.powershellgallery.com/Packages/OCI.PSModules.Waas/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:11:54 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Waas Service
+
+__Downloads__: 15,498 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Waa](https://www.powershellgallery.com/Packages/OCI.PSModules.Waa/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:11:48 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Waa Service
+
+__Downloads__: 12,150 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Vulnerabilityscanning](https://www.powershellgallery.com/Packages/OCI.PSModules.Vulnerabilityscanning/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:11:43 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Vulnerabilityscanning Service
+
+__Downloads__: 14,256 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Vnmonitoring](https://www.powershellgallery.com/Packages/OCI.PSModules.Vnmonitoring/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:11:37 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Vnmonitoring Service
+
+__Downloads__: 12,159 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Visualbuilder](https://www.powershellgallery.com/Packages/OCI.PSModules.Visualbuilder/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:11:32 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Visualbuilder Service
+
+__Downloads__: 12,923 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Vbsinst](https://www.powershellgallery.com/Packages/OCI.PSModules.Vbsinst/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:11:27 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Vbsinst Service
+
+__Downloads__: 11,026 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Vault](https://www.powershellgallery.com/Packages/OCI.PSModules.Vault/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:11:22 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Vault Service
+
+__Downloads__: 16,857 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Usageapi](https://www.powershellgallery.com/Packages/OCI.PSModules.Usageapi/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:11:17 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Usageapi Service
+
+__Downloads__: 21,800 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Usage](https://www.powershellgallery.com/Packages/OCI.PSModules.Usage/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:11:12 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Usage Service
+
+__Downloads__: 13,271 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Threatintelligence](https://www.powershellgallery.com/Packages/OCI.PSModules.Threatintelligence/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:11:07 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Threatintelligence Service
+
+__Downloads__: 13,122 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Tenantmanagercontrolplane](https://www.powershellgallery.com/Packages/OCI.PSModules.Tenantmanagercontrolplane/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:11:01 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Tenantmanagercontrolplane Service
+
+__Downloads__: 14,484 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Streaming](https://www.powershellgallery.com/Packages/OCI.PSModules.Streaming/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:10:56 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Streaming Service
+
+__Downloads__: 14,673 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Stackmonitoring](https://www.powershellgallery.com/Packages/OCI.PSModules.Stackmonitoring/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:10:51 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Stackmonitoring Service
+
+__Downloads__: 12,510 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Servicemanagerproxy](https://www.powershellgallery.com/Packages/OCI.PSModules.Servicemanagerproxy/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:10:45 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Servicemanagerproxy Service
+
+__Downloads__: 14,509 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Servicecatalog](https://www.powershellgallery.com/Packages/OCI.PSModules.Servicecatalog/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:10:40 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Servicecatalog Service
+
+__Downloads__: 13,870 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Self](https://www.powershellgallery.com/Packages/OCI.PSModules.Self/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:10:35 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Self Service
+
+__Downloads__: 680 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Securityattribute](https://www.powershellgallery.com/Packages/OCI.PSModules.Securityattribute/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:10:30 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Securityattribute Service
+
+__Downloads__: 4,235 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Secrets](https://www.powershellgallery.com/Packages/OCI.PSModules.Secrets/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:10:25 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Secrets Service
+
+__Downloads__: 17,148 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Sch](https://www.powershellgallery.com/Packages/OCI.PSModules.Sch/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:10:20 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Sch Service
+
+__Downloads__: 14,695 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Rover](https://www.powershellgallery.com/Packages/OCI.PSModules.Rover/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:10:14 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Rover Service
+
+__Downloads__: 14,378 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Resourcesearch](https://www.powershellgallery.com/Packages/OCI.PSModules.Resourcesearch/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:10:09 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Resourcesearch Service
+
+__Downloads__: 15,545 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Resourcescheduler](https://www.powershellgallery.com/Packages/OCI.PSModules.Resourcescheduler/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:10:04 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Resourcescheduler Service
+
+__Downloads__: 7,198 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Resourcemanager](https://www.powershellgallery.com/Packages/OCI.PSModules.Resourcemanager/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:09:59 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Resourcemanager Service
+
+__Downloads__: 14,749 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Resourceanalytics](https://www.powershellgallery.com/Packages/OCI.PSModules.Resourceanalytics/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:09:54 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Resourceanalytics Service
+
+__Downloads__: 2,012 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Redis](https://www.powershellgallery.com/Packages/OCI.PSModules.Redis/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:09:49 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Redis Service
+
+__Downloads__: 9,602 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Recovery](https://www.powershellgallery.com/Packages/OCI.PSModules.Recovery/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:09:44 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Recovery Service
+
+__Downloads__: 11,099 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Queue](https://www.powershellgallery.com/Packages/OCI.PSModules.Queue/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:09:40 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Queue Service
+
+__Downloads__: 11,188 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Pss](https://www.powershellgallery.com/Packages/OCI.PSModules.Pss/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:09:35 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Pss Service
+
+__Downloads__: 0 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Psql](https://www.powershellgallery.com/Packages/OCI.PSModules.Psql/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:09:30 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Psql Service
+
+__Downloads__: 9,458 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Psa](https://www.powershellgallery.com/Packages/OCI.PSModules.Psa/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:09:26 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Psa Service
+
+__Downloads__: 1,759 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Osubusage](https://www.powershellgallery.com/Packages/OCI.PSModules.Osubusage/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:09:21 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Osubusage Service
+
+__Downloads__: 12,886 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Osubsubscription](https://www.powershellgallery.com/Packages/OCI.PSModules.Osubsubscription/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:09:15 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Osubsubscription Service
+
+__Downloads__: 12,901 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Osuborganizationsubscription](https://www.powershellgallery.com/Packages/OCI.PSModules.Osuborganizationsubscription/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:09:10 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Osuborganizationsubscription Service
+
+__Downloads__: 14,719 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Osubbillingschedule](https://www.powershellgallery.com/Packages/OCI.PSModules.Osubbillingschedule/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:09:05 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Osubbillingschedule Service
+
+__Downloads__: 13,038 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Ospgateway](https://www.powershellgallery.com/Packages/OCI.PSModules.Ospgateway/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:09:00 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Ospgateway Service
+
+__Downloads__: 13,007 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Osmanagementhub](https://www.powershellgallery.com/Packages/OCI.PSModules.Osmanagementhub/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:08:55 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Osmanagementhub Service
+
+__Downloads__: 10,391 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Optimizer](https://www.powershellgallery.com/Packages/OCI.PSModules.Optimizer/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:08:50 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Optimizer Service
+
+__Downloads__: 14,837 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Opsi](https://www.powershellgallery.com/Packages/OCI.PSModules.Opsi/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:08:45 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Opsi Service
+
+__Downloads__: 14,768 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Operatoraccesscontrol](https://www.powershellgallery.com/Packages/OCI.PSModules.Operatoraccesscontrol/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:08:39 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Operatoraccesscontrol Service
+
+__Downloads__: 14,323 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Opensearch](https://www.powershellgallery.com/Packages/OCI.PSModules.Opensearch/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:08:34 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Opensearch Service
+
+__Downloads__: 12,114 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Opa](https://www.powershellgallery.com/Packages/OCI.PSModules.Opa/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:08:29 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Opa Service
+
+__Downloads__: 12,033 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Ons](https://www.powershellgallery.com/Packages/OCI.PSModules.Ons/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:08:24 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Ons Service
+
+__Downloads__: 14,897 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Onesubscription](https://www.powershellgallery.com/Packages/OCI.PSModules.Onesubscription/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:08:18 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Onesubscription Service
+
+__Downloads__: 12,245 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Oda](https://www.powershellgallery.com/Packages/OCI.PSModules.Oda/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:08:13 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Oda Service
+
+__Downloads__: 14,807 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Ocvp](https://www.powershellgallery.com/Packages/OCI.PSModules.Ocvp/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:08:08 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Ocvp Service
+
+__Downloads__: 16,927 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Ociproductcatalog](https://www.powershellgallery.com/Packages/OCI.PSModules.Ociproductcatalog/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:08:03 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Ociproductcatalog Service
+
+__Downloads__: 0 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Ocicontrolcenter](https://www.powershellgallery.com/Packages/OCI.PSModules.Ocicontrolcenter/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:07:58 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Ocicontrolcenter Service
+
+__Downloads__: 10,486 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Oce](https://www.powershellgallery.com/Packages/OCI.PSModules.Oce/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:07:53 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Oce Service
+
+__Downloads__: 14,811 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Objectstorage](https://www.powershellgallery.com/Packages/OCI.PSModules.Objectstorage/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:07:48 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Objectstorage Service
+
+__Downloads__: 29,801 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Nosql](https://www.powershellgallery.com/Packages/OCI.PSModules.Nosql/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:07:42 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Nosql Service
+
+__Downloads__: 17,170 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Networkloadbalancer](https://www.powershellgallery.com/Packages/OCI.PSModules.Networkloadbalancer/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:07:36 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Networkloadbalancer Service
+
+__Downloads__: 14,549 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Networkfirewall](https://www.powershellgallery.com/Packages/OCI.PSModules.Networkfirewall/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:07:31 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Networkfirewall Service
+
+__Downloads__: 12,285 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Mysql](https://www.powershellgallery.com/Packages/OCI.PSModules.Mysql/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:07:26 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Mysql Service
+
+__Downloads__: 27,868 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Multicloud](https://www.powershellgallery.com/Packages/OCI.PSModules.Multicloud/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:07:21 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Multicloud Service
+
+__Downloads__: 2,385 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Monitoring](https://www.powershellgallery.com/Packages/OCI.PSModules.Monitoring/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:07:16 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Monitoring Service
+
+__Downloads__: 15,097 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Modeldeployment](https://www.powershellgallery.com/Packages/OCI.PSModules.Modeldeployment/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:07:11 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Modeldeployment Service
+
+__Downloads__: 2,864 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Mngdmac](https://www.powershellgallery.com/Packages/OCI.PSModules.Mngdmac/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:07:06 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Mngdmac Service
+
+__Downloads__: 3,280 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Mediaservices](https://www.powershellgallery.com/Packages/OCI.PSModules.Mediaservices/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:07:01 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Mediaservices Service
+
+__Downloads__: 13,150 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Marketplacepublisher](https://www.powershellgallery.com/Packages/OCI.PSModules.Marketplacepublisher/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:06:56 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Marketplacepublisher Service
+
+__Downloads__: 9,724 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Marketplaceprivateoffer](https://www.powershellgallery.com/Packages/OCI.PSModules.Marketplaceprivateoffer/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:06:51 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Marketplaceprivateoffer Service
+
+__Downloads__: 7,378 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Marketplace](https://www.powershellgallery.com/Packages/OCI.PSModules.Marketplace/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:06:45 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Marketplace Service
+
+__Downloads__: 14,855 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Managementdashboard](https://www.powershellgallery.com/Packages/OCI.PSModules.Managementdashboard/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:06:39 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Managementdashboard Service
+
+__Downloads__: 17,252 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Managementagent](https://www.powershellgallery.com/Packages/OCI.PSModules.Managementagent/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:06:34 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Managementagent Service
+
+__Downloads__: 14,760 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Managedkafka](https://www.powershellgallery.com/Packages/OCI.PSModules.Managedkafka/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:06:29 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Managedkafka Service
+
+__Downloads__: 2,295 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Lustrefilestorage](https://www.powershellgallery.com/Packages/OCI.PSModules.Lustrefilestorage/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:06:24 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Lustrefilestorage Service
+
+__Downloads__: 3,168 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Loggingsearch](https://www.powershellgallery.com/Packages/OCI.PSModules.Loggingsearch/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:06:19 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Loggingsearch Service
+
+__Downloads__: 14,798 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Loggingingestion](https://www.powershellgallery.com/Packages/OCI.PSModules.Loggingingestion/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:06:14 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Loggingingestion Service
+
+__Downloads__: 15,062 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Logging](https://www.powershellgallery.com/Packages/OCI.PSModules.Logging/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:06:08 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Logging Service
+
+__Downloads__: 15,290 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Loganalytics](https://www.powershellgallery.com/Packages/OCI.PSModules.Loganalytics/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:06:02 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Loganalytics Service
+
+__Downloads__: 17,153 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Lockbox](https://www.powershellgallery.com/Packages/OCI.PSModules.Lockbox/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:05:57 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Lockbox Service
+
+__Downloads__: 12,168 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Loadbalancer](https://www.powershellgallery.com/Packages/OCI.PSModules.Loadbalancer/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:05:52 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Loadbalancer Service
+
+__Downloads__: 15,175 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Limitsincrease](https://www.powershellgallery.com/Packages/OCI.PSModules.Limitsincrease/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:05:46 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Limitsincrease Service
+
+__Downloads__: 860 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Limits](https://www.powershellgallery.com/Packages/OCI.PSModules.Limits/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:05:42 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Limits Service
+
+__Downloads__: 15,364 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Licensemanager](https://www.powershellgallery.com/Packages/OCI.PSModules.Licensemanager/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:05:36 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Licensemanager Service
+
+__Downloads__: 12,408 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Keymanagement](https://www.powershellgallery.com/Packages/OCI.PSModules.Keymanagement/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:05:31 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Keymanagement Service
+
+__Downloads__: 15,057 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Jmsutils](https://www.powershellgallery.com/Packages/OCI.PSModules.Jmsutils/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:05:24 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Jmsutils Service
+
+__Downloads__: 2,058 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Jmsjavadownloads](https://www.powershellgallery.com/Packages/OCI.PSModules.Jmsjavadownloads/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:05:19 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Jmsjavadownloads Service
+
+__Downloads__: 9,687 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Jms](https://www.powershellgallery.com/Packages/OCI.PSModules.Jms/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:05:14 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Jms Service
+
+__Downloads__: 14,043 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Iot](https://www.powershellgallery.com/Packages/OCI.PSModules.Iot/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:05:08 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Iot Service
+
+__Downloads__: 1,948 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Integration](https://www.powershellgallery.com/Packages/OCI.PSModules.Integration/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:05:03 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Integration Service
+
+__Downloads__: 14,962 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Identitydomains](https://www.powershellgallery.com/Packages/OCI.PSModules.Identitydomains/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:04:58 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Identitydomains Service
+
+__Downloads__: 11,074 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Identitydataplane](https://www.powershellgallery.com/Packages/OCI.PSModules.Identitydataplane/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:04:52 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Identitydataplane Service
+
+__Downloads__: 13,169 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Identity](https://www.powershellgallery.com/Packages/OCI.PSModules.Identity/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:04:47 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Identity Service
+
+__Downloads__: 32,011 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Healthchecks](https://www.powershellgallery.com/Packages/OCI.PSModules.Healthchecks/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:04:41 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Healthchecks Service
+
+__Downloads__: 29,488 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Governancerulescontrolplane](https://www.powershellgallery.com/Packages/OCI.PSModules.Governancerulescontrolplane/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:04:36 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Governancerulescontrolplane Service
+
+__Downloads__: 12,472 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Goldengate](https://www.powershellgallery.com/Packages/OCI.PSModules.Goldengate/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:04:30 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Goldengate Service
+
+__Downloads__: 14,568 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Genericartifactscontent](https://www.powershellgallery.com/Packages/OCI.PSModules.Genericartifactscontent/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:04:24 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Genericartifactscontent Service
+
+__Downloads__: 14,140 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Generativeaisandbox](https://www.powershellgallery.com/Packages/OCI.PSModules.Generativeaisandbox/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:04:19 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Generativeaisandbox Service
+
+__Downloads__: 0 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Generativeaiinference](https://www.powershellgallery.com/Packages/OCI.PSModules.Generativeaiinference/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:04:14 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Generativeaiinference Service
+
+__Downloads__: 9,119 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Generativeaidata](https://www.powershellgallery.com/Packages/OCI.PSModules.Generativeaidata/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:04:10 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Generativeaidata Service
+
+__Downloads__: 733 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Generativeaiagentruntime](https://www.powershellgallery.com/Packages/OCI.PSModules.Generativeaiagentruntime/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:04:06 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Generativeaiagentruntime Service
+
+__Downloads__: 4,338 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Generativeaiagent](https://www.powershellgallery.com/Packages/OCI.PSModules.Generativeaiagent/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:04:01 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Generativeaiagent Service
+
+__Downloads__: 4,343 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Generativeai](https://www.powershellgallery.com/Packages/OCI.PSModules.Generativeai/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:03:56 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Generativeai Service
+
+__Downloads__: 9,114 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Gdp](https://www.powershellgallery.com/Packages/OCI.PSModules.Gdp/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:03:51 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Gdp Service
+
+__Downloads__: 859 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Fusionapps](https://www.powershellgallery.com/Packages/OCI.PSModules.Fusionapps/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:03:46 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Fusionapps Service
+
+__Downloads__: 12,248 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Functions](https://www.powershellgallery.com/Packages/OCI.PSModules.Functions/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:03:41 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Functions Service
+
+__Downloads__: 14,968 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Fleetsoftwareupdate](https://www.powershellgallery.com/Packages/OCI.PSModules.Fleetsoftwareupdate/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:03:36 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Fleetsoftwareupdate Service
+
+__Downloads__: 10,359 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Fleetappsmanagement](https://www.powershellgallery.com/Packages/OCI.PSModules.Fleetappsmanagement/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:03:31 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Fleetappsmanagement Service
+
+__Downloads__: 5,034 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Filestorage](https://www.powershellgallery.com/Packages/OCI.PSModules.Filestorage/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:03:25 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Filestorage Service
+
+__Downloads__: 17,754 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Events](https://www.powershellgallery.com/Packages/OCI.PSModules.Events/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:03:18 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Events Service
+
+__Downloads__: 15,008 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Emwarehouse](https://www.powershellgallery.com/Packages/OCI.PSModules.Emwarehouse/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:03:12 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Emwarehouse Service
+
+__Downloads__: 12,435 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Emaildataplane](https://www.powershellgallery.com/Packages/OCI.PSModules.Emaildataplane/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:03:07 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Emaildataplane Service
+
+__Downloads__: 7,900 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Email](https://www.powershellgallery.com/Packages/OCI.PSModules.Email/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:03:01 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Email Service
+
+__Downloads__: 14,942 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Dns](https://www.powershellgallery.com/Packages/OCI.PSModules.Dns/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:02:56 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Dns Service
+
+__Downloads__: 15,004 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Distributeddatabase](https://www.powershellgallery.com/Packages/OCI.PSModules.Distributeddatabase/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:02:50 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Distributeddatabase Service
+
+__Downloads__: 2,813 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Disasterrecovery](https://www.powershellgallery.com/Packages/OCI.PSModules.Disasterrecovery/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:02:44 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Disasterrecovery Service
+
+__Downloads__: 11,845 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Dif](https://www.powershellgallery.com/Packages/OCI.PSModules.Dif/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:02:39 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Dif Service
+
+__Downloads__: 1,814 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Devops](https://www.powershellgallery.com/Packages/OCI.PSModules.Devops/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:02:34 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Devops Service
+
+__Downloads__: 13,915 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Desktops](https://www.powershellgallery.com/Packages/OCI.PSModules.Desktops/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:02:28 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Desktops Service
+
+__Downloads__: 8,667 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Demandsignal](https://www.powershellgallery.com/Packages/OCI.PSModules.Demandsignal/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:02:21 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Demandsignal Service
+
+__Downloads__: 7,273 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Delegateaccesscontrol](https://www.powershellgallery.com/Packages/OCI.PSModules.Delegateaccesscontrol/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:02:16 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Delegateaccesscontrol Service
+
+__Downloads__: 4,863 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Ddfs](https://www.powershellgallery.com/Packages/OCI.PSModules.Ddfs/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:02:10 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Ddfs Service
+
+__Downloads__: 0 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Dbmulticloud](https://www.powershellgallery.com/Packages/OCI.PSModules.Dbmulticloud/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:02:06 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Dbmulticloud Service
+
+__Downloads__: 2,630 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Dblm](https://www.powershellgallery.com/Packages/OCI.PSModules.Dblm/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:02:00 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Dblm Service
+
+__Downloads__: 3,448 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Datascience](https://www.powershellgallery.com/Packages/OCI.PSModules.Datascience/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:01:55 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Datascience Service
+
+__Downloads__: 16,358 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Datasafe](https://www.powershellgallery.com/Packages/OCI.PSModules.Datasafe/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:01:49 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Datasafe Service
+
+__Downloads__: 20,165 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Datalabelingservicedataplane](https://www.powershellgallery.com/Packages/OCI.PSModules.Datalabelingservicedataplane/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:01:42 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Datalabelingservicedataplane Service
+
+__Downloads__: 13,633 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Datalabelingservice](https://www.powershellgallery.com/Packages/OCI.PSModules.Datalabelingservice/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:01:37 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Datalabelingservice Service
+
+__Downloads__: 13,621 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Dataintegration](https://www.powershellgallery.com/Packages/OCI.PSModules.Dataintegration/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:01:32 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Dataintegration Service
+
+__Downloads__: 15,248 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Dataflow](https://www.powershellgallery.com/Packages/OCI.PSModules.Dataflow/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:01:26 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Dataflow Service
+
+__Downloads__: 19,642 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Datacc](https://www.powershellgallery.com/Packages/OCI.PSModules.Datacc/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:01:18 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Datacc Service
+
+__Downloads__: 0 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Datacatalog](https://www.powershellgallery.com/Packages/OCI.PSModules.Datacatalog/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:01:13 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Datacatalog Service
+
+__Downloads__: 15,306 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Databasetoolsruntime](https://www.powershellgallery.com/Packages/OCI.PSModules.Databasetoolsruntime/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:01:07 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Databasetoolsruntime Service
+
+__Downloads__: 347 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Databasetools](https://www.powershellgallery.com/Packages/OCI.PSModules.Databasetools/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:00:59 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Databasetools Service
+
+__Downloads__: 13,649 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Databasemigration](https://www.powershellgallery.com/Packages/OCI.PSModules.Databasemigration/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:00:54 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Databasemigration Service
+
+__Downloads__: 14,280 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Databasemanagement](https://www.powershellgallery.com/Packages/OCI.PSModules.Databasemanagement/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:00:48 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Databasemanagement Service
+
+__Downloads__: 14,697 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Database](https://www.powershellgallery.com/Packages/OCI.PSModules.Database/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:00:43 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Database Service
+
+__Downloads__: 74,171 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Dashboardservice](https://www.powershellgallery.com/Packages/OCI.PSModules.Dashboardservice/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:00:37 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Dashboardservice Service
+
+__Downloads__: 13,610 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Costad](https://www.powershellgallery.com/Packages/OCI.PSModules.Costad/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:00:31 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Costad Service
+
+__Downloads__: 307 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Core](https://www.powershellgallery.com/Packages/OCI.PSModules.Core/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:00:26 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Core Service
+
+__Downloads__: 29,761 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Containerregistry](https://www.powershellgallery.com/Packages/OCI.PSModules.Containerregistry/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:00:20 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Containerregistry Service
+
+__Downloads__: 694 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Containerinstances](https://www.powershellgallery.com/Packages/OCI.PSModules.Containerinstances/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:00:15 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Containerinstances Service
+
+__Downloads__: 11,438 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Containerengine](https://www.powershellgallery.com/Packages/OCI.PSModules.Containerengine/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:00:10 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Containerengine Service
+
+__Downloads__: 14,993 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Computeinstanceagent](https://www.powershellgallery.com/Packages/OCI.PSModules.Computeinstanceagent/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 23:00:03 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Computeinstanceagent Service
+
+__Downloads__: 15,287 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Computecloudatcustomer](https://www.powershellgallery.com/Packages/OCI.PSModules.Computecloudatcustomer/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 22:59:58 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Computecloudatcustomer Service
+
+__Downloads__: 10,254 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Clusterplacementgroups](https://www.powershellgallery.com/Packages/OCI.PSModules.Clusterplacementgroups/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 22:59:53 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Clusterplacementgroups Service
+
+__Downloads__: 7,765 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Clusterhealth](https://www.powershellgallery.com/Packages/OCI.PSModules.Clusterhealth/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 22:59:48 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Clusterhealth Service
+
+__Downloads__: 0 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Cloudmigrations](https://www.powershellgallery.com/Packages/OCI.PSModules.Cloudmigrations/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 22:59:43 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Cloudmigrations Service
+
+__Downloads__: 11,942 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Cloudguard](https://www.powershellgallery.com/Packages/OCI.PSModules.Cloudguard/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 22:59:38 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Cloudguard Service
+
+__Downloads__: 14,954 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Cloudbridge](https://www.powershellgallery.com/Packages/OCI.PSModules.Cloudbridge/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 22:59:32 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Cloudbridge Service
+
+__Downloads__: 12,005 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Cims](https://www.powershellgallery.com/Packages/OCI.PSModules.Cims/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 22:59:27 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Cims Service
+
+__Downloads__: 15,178 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Certificatesmanagement](https://www.powershellgallery.com/Packages/OCI.PSModules.Certificatesmanagement/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 22:59:22 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Certificatesmanagement Service
+
+__Downloads__: 13,986 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Certificates](https://www.powershellgallery.com/Packages/OCI.PSModules.Certificates/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 22:59:17 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Certificates Service
+
+__Downloads__: 13,887 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Ccdoffers](https://www.powershellgallery.com/Packages/OCI.PSModules.Ccdoffers/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 22:59:12 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Ccdoffers Service
+
+__Downloads__: 0 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Capacitymanagement](https://www.powershellgallery.com/Packages/OCI.PSModules.Capacitymanagement/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 22:59:07 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Capacitymanagement Service
+
+__Downloads__: 9,378 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Budget](https://www.powershellgallery.com/Packages/OCI.PSModules.Budget/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 22:59:01 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Budget Service
+
+__Downloads__: 15,312 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Blockchain](https://www.powershellgallery.com/Packages/OCI.PSModules.Blockchain/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 22:58:55 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Blockchain Service
+
+__Downloads__: 15,253 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Bds](https://www.powershellgallery.com/Packages/OCI.PSModules.Bds/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 22:58:49 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Bds Service
+
+__Downloads__: 15,282 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Batch](https://www.powershellgallery.com/Packages/OCI.PSModules.Batch/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 22:58:44 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Batch Service
+
+__Downloads__: 1,538 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Bastion](https://www.powershellgallery.com/Packages/OCI.PSModules.Bastion/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 22:58:39 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Bastion Service
+
+__Downloads__: 14,417 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Autoscaling](https://www.powershellgallery.com/Packages/OCI.PSModules.Autoscaling/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 22:58:33 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Autoscaling Service
+
+__Downloads__: 15,329 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Audit](https://www.powershellgallery.com/Packages/OCI.PSModules.Audit/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 22:58:27 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Audit Service
+
+__Downloads__: 16,242 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Artifacts](https://www.powershellgallery.com/Packages/OCI.PSModules.Artifacts/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 22:58:22 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Artifacts Service
+
+__Downloads__: 14,743 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Appmgmtcontrol](https://www.powershellgallery.com/Packages/OCI.PSModules.Appmgmtcontrol/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 22:58:16 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Appmgmtcontrol Service
+
+__Downloads__: 13,813 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Apmtraces](https://www.powershellgallery.com/Packages/OCI.PSModules.Apmtraces/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 22:58:11 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Apmtraces Service
+
+__Downloads__: 17,060 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Apmsynthetics](https://www.powershellgallery.com/Packages/OCI.PSModules.Apmsynthetics/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 22:58:06 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Apmsynthetics Service
+
+__Downloads__: 14,713 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Apmcontrolplane](https://www.powershellgallery.com/Packages/OCI.PSModules.Apmcontrolplane/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 22:58:01 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Apmcontrolplane Service
+
+__Downloads__: 16,133 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Apmconfig](https://www.powershellgallery.com/Packages/OCI.PSModules.Apmconfig/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 22:57:54 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Apmconfig Service
+
+__Downloads__: 14,437 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Apiplatform](https://www.powershellgallery.com/Packages/OCI.PSModules.Apiplatform/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 22:57:50 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Apiplatform Service
+
+__Downloads__: 2,511 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Apigateway](https://www.powershellgallery.com/Packages/OCI.PSModules.Apigateway/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 22:57:44 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Apigateway Service
+
+__Downloads__: 15,524 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Apiaccesscontrol](https://www.powershellgallery.com/Packages/OCI.PSModules.Apiaccesscontrol/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 22:57:38 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Apiaccesscontrol Service
+
+__Downloads__: 2,741 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Announcementsservice](https://www.powershellgallery.com/Packages/OCI.PSModules.Announcementsservice/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 22:57:33 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Announcementsservice Service
+
+__Downloads__: 17,957 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Analytics](https://www.powershellgallery.com/Packages/OCI.PSModules.Analytics/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 22:57:27 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Analytics Service
+
+__Downloads__: 15,339 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Aivision](https://www.powershellgallery.com/Packages/OCI.PSModules.Aivision/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 22:57:22 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Aivision Service
+
+__Downloads__: 13,382 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Aispeech](https://www.powershellgallery.com/Packages/OCI.PSModules.Aispeech/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 22:57:16 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Aispeech Service
+
+__Downloads__: 13,699 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Ailanguage](https://www.powershellgallery.com/Packages/OCI.PSModules.Ailanguage/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 22:57:10 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Ailanguage Service
+
+__Downloads__: 17,331 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Aidocument](https://www.powershellgallery.com/Packages/OCI.PSModules.Aidocument/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 22:57:05 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Aidocument Service
+
+__Downloads__: 11,767 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Aidataplatform](https://www.powershellgallery.com/Packages/OCI.PSModules.Aidataplatform/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 22:56:59 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Aidataplatform Service
+
+__Downloads__: 2,200 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Adm](https://www.powershellgallery.com/Packages/OCI.PSModules.Adm/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 22:56:54 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Adm Service
+
+__Downloads__: 12,845 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Accessgovernancecp](https://www.powershellgallery.com/Packages/OCI.PSModules.Accessgovernancecp/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 22:56:48 by Oracle Cloud Infrastructure
+
+This modules provides Cmdlets for OCI Accessgovernancecp Service
+
+__Downloads__: 11,039 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [OCI.PSModules.Common](https://www.powershellgallery.com/Packages/OCI.PSModules.Common/153.0.0) | 153.0.0
+
+### Published: 12/22/2026 22:56:11 by Oracle Cloud Infrastructure
+
+OCI Common module exports Cmdlets that manages features offered by OCI Modules for Powershell like History Store, OCI Configuration file setup and Per-Session Region/Config/Profile preferences. Common module also contains some functionalties that are common to all OCI Service modules, therefore all OCI Service modules depends on Common module.
+
+__Downloads__: 385,628 | __Repository__: https://github.com/oracle/oci-powershell-modules/
+
+## [macss-devops](https://www.powershellgallery.com/Packages/macss-devops/10.2.0) | 10.2.0
+
+### Published: 12/22/2026 22:27:02 by ccisne.dev
+
+Automation and deployment toolkit for DevOps workflows across Flutter, Node.js, Dart, SQL Server, PostgreSQL, Cloud Run, and repository governance.
+
+__Downloads__: 74 | __Repository__: https://github.com/ccisnedev/PSDevOps
+
+## [ScriptPreflight.EntraExport](https://www.powershellgallery.com/Packages/ScriptPreflight.EntraExport/1.0.0) | 1.0.0
+
+### Published: 12/22/2026 21:52:43 by ScriptPreflight
+
+Read-only export of what the apps, managed identities and AI agents in your Microsoft Entra tenant can do, for review in ScriptPreflight. It signs in as you, only sends GET requests to Microsoft Graph, and writes a JSON file on your machine. It sends nothing to ScriptPreflight. Not yet code-signed: compare the SHA-256 of Export-EntraAccess.ps1 with the value on https://scriptpreflight.com/entra-review.
+
+__Downloads__: 0 | __Repository__: https://scriptpreflight.com/
+
+## [CliScrollMenu](https://www.powershellgallery.com/Packages/CliScrollMenu/2.1.0) | 2.1.0
+
+### Published: 12/22/2026 21:45:14 by Thomas Southcott - @hotdog.studio
+
+Easily build and edit CLI menus in Powershell
+
+__Downloads__: 27 | __Repository__: https://github.com/hotdog-Studio/cliScrollMenu
+
+## [Influx](https://www.powershellgallery.com/Packages/Influx/2.0.3) | 2.0.3
+
+### Published: 12/22/2026 21:37:08 by Mark Wragg
+
+A PowerShell module for interacting with the time-series database platform Influx: https://www.influxdata.com/
+
+__Downloads__: 649,186 | __Repository__: https://github.com/markwragg/Powershell-Influx
+
+## [VSAT](https://www.powershellgallery.com/Packages/VSAT/3.2.0) | 3.2.0
+
+### Published: 12/22/2026 21:26:55 by Efi Jeremiah
+
+Read-only security audit for VMware vSphere, NSX, Hyper-V and KVM. Run: vsat -Demo
+
+__Downloads__: 0 | __Repository__: https://github.com/NextSecurity/VSAT
+
+## [PSTcpIp](https://www.powershellgallery.com/Packages/PSTcpIp/9.3.0) | 9.3.0
+
+### Published: 12/22/2026 21:16:22 by Anthony Guimelli
+
+Provides cmdlets to perform various TCPIP and TLS/SSL related tasks.
+
+__Downloads__: 19,192 | __Repository__: https://github.com/anthonyg-1/PSTcpIp
+
+## [PSLoom.Heddle](https://www.powershellgallery.com/Packages/PSLoom.Heddle/1.0.0) | 1.0.0
+
+### Published: 12/22/2026 20:53:21 by Bruno Sales
+
+zsh-style lifecycle hooks for PowerShell
+
+__Downloads__: 0 | __Repository__: https://github.com/psloom/heddle
+
+## [CurrencyConverter](https://www.powershellgallery.com/Packages/CurrencyConverter/1.2.0) | 1.2.0
+
+### Published: 12/22/2026 20:28:42 by Mark Wragg
+
+A PowerShell wrapper for the open currency conversion APIs provided by ExchangeRate-API https://www.exchangerate-api.com/ and (for Crypto currencies) CoinBase https://api.coinbase.com/v2.
+
+__Downloads__: 6,081 | __Repository__: https://github.com/markwragg/PowerShell-CurrencyConverter
+
+## [DA.Library](https://www.powershellgallery.com/Packages/DA.Library/0.0.14) | 0.0.14
+
+### Published: 12/22/2026 19:23:09 by Michael S. Clark
+
+Wrapper and utility library for app and API endpoints for Dundee and Angus College Azure App Services
+
+__Downloads__: 0 | __Repository__: 
+
+## [DscResource.Common](https://www.powershellgallery.com/Packages/DscResource.Common/0.24.6) | 0.24.6
+
+### Published: 12/22/2026 18:49:17 by DSC Community
+
+Common functions used in DSC Resources
+
+__Downloads__: 56,139 | __Repository__: https://github.com/dsccommunity/DscResource.Common
+
+## [Lumos](https://www.powershellgallery.com/Packages/Lumos/4.4.0) | 4.4.0
+
+### Published: 12/22/2026 18:19:43 by Mark Wragg
+
+A PowerShell module for switching Windows 10/11, macOS and Linux (GNOME) between light and dark themes depending on whether it is day or night.
+
+__Downloads__: 4,637 | __Repository__: https://github.com/markwragg/powershell-lumos
+
+## [Fortytwo.IAM.Core.Connector](https://www.powershellgallery.com/Packages/Fortytwo.IAM.Core.Connector/1.17.0) | 1.17.0
+
+### Published: 12/22/2026 17:33:06 by Marius Solbakken Mellum
+
+Connector for Fortytwo Core IAM, responsible for talking to the Connector Data APIs and synchronizing data between connectors the the API.
+
+__Downloads__: 1,076 | __Repository__: https://github.com/fortytwoservices/powershell-module-fortytwo-iam-core-connector
+
+## [Fortytwo.IAM.Core.Admin](https://www.powershellgallery.com/Packages/Fortytwo.IAM.Core.Admin/0.32.0) | 0.32.0
+
+### Published: 12/22/2026 17:28:03 by Marius Solbakken Mellum
+
+Admin module for Fortytwo Core IAM, responsible for managing administrative tasks and configurations.
+
+__Downloads__: 218 | __Repository__: https://github.com/fortytwoservices/powershell-module-fortytwo-iam-core-admin
+
+## [SecureMFA_DSAR_INTAKE](https://www.powershellgallery.com/Packages/SecureMFA_DSAR_INTAKE/3.0.1.2) | 3.0.1.2
+
+### Published: 12/22/2026 17:25:58 by SecureMFA.com
+
+SecureMFA DSAR Intake Portal with OTP.
+
+Self-hosted DSAR (Data Subject Access Request) portal for Azure. Web form and API for UK GDPR, EU GDPR and CCPA/CPRA subject access requests, with email OTP verification, evidence upload and an estimated response due date for each case.
+Secure Data Subject Access Request (DSAR) intake SPA portal and API backend built on ASP.NET Core 10. Designed in alignment with data protection governance recommendations from authorities such as the UK Information Commissioners Office (ICO - https://ico.org.uk/) and the California Privacy Protection Agency (CPPA), the portal enables data subjects, third parties, and employees to submit formal data requests with supporting evidence. Key capabilities include email OTP identity verification, reCAPTCHA bot protection, WAF header validation, rate limiting, configurable validation rules, strict file upload controls, and automated storage of intake payloads, evidence files to Azure Blob Storage and self hosting in private Azure Cloud environment.
+
+Prerequisites
+
+- Azure App Service / Linux container host.
+- OS with Windows x64 architecture or Linux x64.
+- Minimum ASP.NET Core 10.0 Runtime.
+- Azure Blob Storage account.
+- Optional. Azure Communication Services.
+- Optional. Azure FrontDoor Services.
+- Optional. Azure App Configuration Services.
+- Optional. Azure Application Insights
+
+For quick start details visit https://www.securemfa.com/downloads/dsar-intake-portal-otp
+
+__Downloads__: 0 | __Repository__: https://www.securemfa.com/downloads/dsar-intake-portal-otp
+
 ## [EmpowSec](https://www.powershellgallery.com/Packages/EmpowSec/0.1.1) | 0.1.1
 
 ### Published: 12/22/2026 17:07:11 by empowsec Corporation
@@ -19,14 +1708,6 @@ PowerShell module for RDAP lookups, the modern replacement for whois: domains, I
 
 __Downloads__: 0 | __Repository__: https://github.com/P6g9YHK6/rdap-ps
 
-## [macss-devops](https://www.powershellgallery.com/Packages/macss-devops/10.1.0) | 10.1.0
-
-### Published: 12/22/2026 16:58:30 by ccisne.dev
-
-Automation and deployment toolkit for DevOps workflows across Flutter, Node.js, Dart, SQL Server, PostgreSQL, Cloud Run, and repository governance.
-
-__Downloads__: 74 | __Repository__: https://github.com/ccisnedev/PSDevOps
-
 ## [PsBash](https://www.powershellgallery.com/Packages/PsBash/0.15.13) | 0.15.13
 
 ### Published: 12/22/2026 16:56:22 by Andy Brummer
@@ -34,14 +1715,6 @@ __Downloads__: 74 | __Repository__: https://github.com/ccisnedev/PSDevOps
 Real bash commands for PowerShell with typed objects. 76 commands (ls, grep, sort, awk, sed, jq, find, ps, du, tar, etc.) that accept real bash flags and return structured PowerShell objects while producing identical text output. Pipeline bridge pattern preserves typed objects through grep, sort, head, tail.
 
 __Downloads__: 759 | __Repository__: https://github.com/standardbeagle/ps-bash
-
-## [DA.Library](https://www.powershellgallery.com/Packages/DA.Library/0.0.13) | 0.0.13
-
-### Published: 12/22/2026 16:41:40 by Michael S. Clark
-
-Wrapper and utility library for app and API endpoints for Dundee and Angus College Azure App Services
-
-__Downloads__: 0 | __Repository__: 
 
 ## [Compex.NewRelic](https://www.powershellgallery.com/Packages/Compex.NewRelic/2.8.0) | 2.8.0
 
@@ -58,14 +1731,6 @@ __Downloads__: 6,251 | __Repository__: https://bitbucket.org/compexlegal/newreli
 PowerShell document automation for Office, PDF, Project, Access, EPUB, iWork, OneNote, Jupyter notebooks, OpenDocument, email, and text formats. Create, edit, inspect, and convert through OfficeIMO without Microsoft Office installed.
 
 __Downloads__: 158,661 | __Repository__: https://github.com/EvotecIT/OfficeIMO
-
-## [GenXdev.PWA](https://www.powershellgallery.com/Packages/GenXdev.PWA/3.43.0) | 3.43.0
-
-### Published: 12/22/2026 15:07:26 by genXdev
-
-A PowerShell module for creating Progressive Web Applications.
-
-__Downloads__: 0 | __Repository__: https://powershell.genxdev.net/#GenXdev.PWA
 
 ## [GenXdev](https://www.powershellgallery.com/Packages/GenXdev/3.43.0) | 3.43.0
 
@@ -184,14 +1849,6 @@ Have a look at the GitHub repository for more information: https://github.com/Ap
 
 __Downloads__: 234 | __Repository__: https://github.com/Apteco/AptecoPSModules/tree/main/PSNotify
 
-## [EDCA](https://www.powershellgallery.com/Packages/EDCA/1.0.4.0) | 1.0.4.0
-
-### Published: 12/22/2026 13:38:45 by Michel de Rooij
-
-Exchange Deployment & Compliance Assessment — collects configuration data from Exchange 2016, Exchange 2019, and Exchange SE, evaluates against best-practice and compliance controls, and produces an interactive HTML report.
-
-__Downloads__: 80 | __Repository__: https://github.com/michelderooij/EDCA
-
 ## [RelaxedIT.Update](https://www.powershellgallery.com/Packages/RelaxedIT.Update/0.1.13) | 0.1.13
 
 ### Published: 12/22/2026 13:33:08 by Josef Lahmer
@@ -263,14 +1920,6 @@ __Downloads__: 3,245 | __Repository__: https://github.com/josy1024/RelaxedIT
 Lightweight automation for Azure platform engineering, developer enablement, and cloud operations.
 
 __Downloads__: 0 | __Repository__: https://github.com/msckite/az-platform-kite
-
-## [PSPing](https://www.powershellgallery.com/Packages/PSPing/0.0.1.0) | 0.0.1.0
-
-### Published: 12/22/2026 13:08:30 by Matthew Dowst
-
-PSPing is a PowerShell module that provides tools for network diagnostics and performance testing, including ping, traceroute, and DNS lookup functionality.
-
-__Downloads__: 0 | __Repository__: https://github.com/mdowst/PSPing
 
 ## [Fortytwo.Collections.Criteria](https://www.powershellgallery.com/Packages/Fortytwo.Collections.Criteria/2.0.0) | 2.0.0
 
@@ -463,1720 +2112,4 @@ PSSailpoint.NERMV2025 - the PowerShell module for NERM API v2025
 
 __Downloads__: 10 | __Repository__: 
 
-## [PSSailpoint.NERM](https://www.powershellgallery.com/Packages/PSSailpoint.NERM/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:19:47 by OpenAPI Generator Team
-
-PSSailpoint.NERM - the PowerShell module for NERM API
-
-__Downloads__: 10 | __Repository__: 
-
-## [PSSailpoint.Workflows](https://www.powershellgallery.com/Packages/PSSailpoint.Workflows/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:19:42 by OpenAPI Generator Team
-
-PSSailpoint.Workflows - the PowerShell module for SailPoint Identity Security API - Workflows
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.WorkReassignment](https://www.powershellgallery.com/Packages/PSSailpoint.WorkReassignment/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:19:37 by OpenAPI Generator Team
-
-PSSailpoint.WorkReassignment - the PowerShell module for SailPoint Identity Security API - Work Reassignment
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.WorkItems](https://www.powershellgallery.com/Packages/PSSailpoint.WorkItems/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:19:33 by OpenAPI Generator Team
-
-PSSailpoint.WorkItems - the PowerShell module for SailPoint Identity Security API - Work Items
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.UiPlugins](https://www.powershellgallery.com/Packages/PSSailpoint.UiPlugins/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:19:29 by OpenAPI Generator Team
-
-PSSailpoint.UiPlugins - the PowerShell module for SailPoint Identity Security API - UI Plugins
-
-__Downloads__: 0 | __Repository__: 
-
-## [PSSailpoint.UiMetadata](https://www.powershellgallery.com/Packages/PSSailpoint.UiMetadata/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:19:26 by OpenAPI Generator Team
-
-PSSailpoint.UiMetadata - the PowerShell module for SailPoint Identity Security API - UI Metadata
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.Triggers](https://www.powershellgallery.com/Packages/PSSailpoint.Triggers/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:19:22 by OpenAPI Generator Team
-
-PSSailpoint.Triggers - the PowerShell module for SailPoint Identity Security API - Triggers
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.Transforms](https://www.powershellgallery.com/Packages/PSSailpoint.Transforms/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:19:18 by OpenAPI Generator Team
-
-PSSailpoint.Transforms - the PowerShell module for SailPoint Identity Security API - Transforms
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.TenantContext](https://www.powershellgallery.com/Packages/PSSailpoint.TenantContext/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:19:14 by OpenAPI Generator Team
-
-PSSailpoint.TenantContext - the PowerShell module for SailPoint Identity Security API - Tenant Context
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.Tenant](https://www.powershellgallery.com/Packages/PSSailpoint.Tenant/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:19:10 by OpenAPI Generator Team
-
-PSSailpoint.Tenant - the PowerShell module for SailPoint Identity Security API - Tenant
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.TaskManagement](https://www.powershellgallery.com/Packages/PSSailpoint.TaskManagement/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:19:06 by OpenAPI Generator Team
-
-PSSailpoint.TaskManagement - the PowerShell module for SailPoint Identity Security API - Task Management
-
-__Downloads__: 8 | __Repository__: 
-
-## [PSSailpoint.Tags](https://www.powershellgallery.com/Packages/PSSailpoint.Tags/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:19:02 by OpenAPI Generator Team
-
-PSSailpoint.Tags - the PowerShell module for SailPoint Identity Security API - Tags
-
-__Downloads__: 8 | __Repository__: 
-
-## [PSSailpoint.TaggedObjects](https://www.powershellgallery.com/Packages/PSSailpoint.TaggedObjects/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:18:58 by OpenAPI Generator Team
-
-PSSailpoint.TaggedObjects - the PowerShell module for SailPoint Identity Security API - Tagged Objects
-
-__Downloads__: 8 | __Repository__: 
-
-## [PSSailpoint.SuggestedEntitlementDescription](https://www.powershellgallery.com/Packages/PSSailpoint.SuggestedEntitlementDescription/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:18:54 by OpenAPI Generator Team
-
-PSSailpoint.SuggestedEntitlementDescription - the PowerShell module for SailPoint Identity Security API - Suggested Entitlement Description
-
-__Downloads__: 8 | __Repository__: 
-
-## [PSSailpoint.SpConfig](https://www.powershellgallery.com/Packages/PSSailpoint.SpConfig/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:18:50 by OpenAPI Generator Team
-
-PSSailpoint.SpConfig - the PowerShell module for SailPoint Identity Security API - SP-Config
-
-__Downloads__: 8 | __Repository__: 
-
-## [PSSailpoint.Sources](https://www.powershellgallery.com/Packages/PSSailpoint.Sources/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:18:46 by OpenAPI Generator Team
-
-PSSailpoint.Sources - the PowerShell module for SailPoint Identity Security API - Sources
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.SodViolations](https://www.powershellgallery.com/Packages/PSSailpoint.SodViolations/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:18:37 by OpenAPI Generator Team
-
-PSSailpoint.SodViolations - the PowerShell module for SailPoint Identity Security API - SOD Violations
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.SodPolicies](https://www.powershellgallery.com/Packages/PSSailpoint.SodPolicies/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:18:33 by OpenAPI Generator Team
-
-PSSailpoint.SodPolicies - the PowerShell module for SailPoint Identity Security API - SOD Policies
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.SodControls](https://www.powershellgallery.com/Packages/PSSailpoint.SodControls/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:18:29 by OpenAPI Generator Team
-
-PSSailpoint.SodControls - the PowerShell module for SailPoint Identity Security API - SOD Controls
-
-__Downloads__: 0 | __Repository__: 
-
-## [PSSailpoint.SimIntegrations](https://www.powershellgallery.com/Packages/PSSailpoint.SimIntegrations/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:18:25 by OpenAPI Generator Team
-
-PSSailpoint.SimIntegrations - the PowerShell module for SailPoint Identity Security API - SIM Integrations
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.SharedSignalsFrameworkSsf](https://www.powershellgallery.com/Packages/PSSailpoint.SharedSignalsFrameworkSsf/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:18:21 by OpenAPI Generator Team
-
-PSSailpoint.SharedSignalsFrameworkSsf - the PowerShell module for SailPoint Identity Security API - Shared Signals Framework (SSF)
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.ServiceDeskIntegration](https://www.powershellgallery.com/Packages/PSSailpoint.ServiceDeskIntegration/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:18:17 by OpenAPI Generator Team
-
-PSSailpoint.ServiceDeskIntegration - the PowerShell module for SailPoint Identity Security API - Service Desk Integration
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.Segments](https://www.powershellgallery.com/Packages/PSSailpoint.Segments/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:18:13 by OpenAPI Generator Team
-
-PSSailpoint.Segments - the PowerShell module for SailPoint Identity Security API - Segments
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.SearchAttributeConfiguration](https://www.powershellgallery.com/Packages/PSSailpoint.SearchAttributeConfiguration/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:18:09 by OpenAPI Generator Team
-
-PSSailpoint.SearchAttributeConfiguration - the PowerShell module for SailPoint Identity Security API - Search Attribute Configuration
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.Search](https://www.powershellgallery.com/Packages/PSSailpoint.Search/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:18:05 by OpenAPI Generator Team
-
-PSSailpoint.Search - the PowerShell module for SailPoint Identity Security API - Search
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.ScheduledSearch](https://www.powershellgallery.com/Packages/PSSailpoint.ScheduledSearch/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:18:01 by OpenAPI Generator Team
-
-PSSailpoint.ScheduledSearch - the PowerShell module for SailPoint Identity Security API - Scheduled Search
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.SavedSearch](https://www.powershellgallery.com/Packages/PSSailpoint.SavedSearch/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:17:57 by OpenAPI Generator Team
-
-PSSailpoint.SavedSearch - the PowerShell module for SailPoint Identity Security API - Saved Search
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.Roles](https://www.powershellgallery.com/Packages/PSSailpoint.Roles/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:17:53 by OpenAPI Generator Team
-
-PSSailpoint.Roles - the PowerShell module for SailPoint Identity Security API - Roles
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.RolePropagation](https://www.powershellgallery.com/Packages/PSSailpoint.RolePropagation/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:17:48 by OpenAPI Generator Team
-
-PSSailpoint.RolePropagation - the PowerShell module for SailPoint Identity Security API - Role Propagation
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.RoleInsights](https://www.powershellgallery.com/Packages/PSSailpoint.RoleInsights/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:17:44 by OpenAPI Generator Team
-
-PSSailpoint.RoleInsights - the PowerShell module for SailPoint Identity Security API - Role Insights
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.RequestableObjects](https://www.powershellgallery.com/Packages/PSSailpoint.RequestableObjects/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:17:40 by OpenAPI Generator Team
-
-PSSailpoint.RequestableObjects - the PowerShell module for SailPoint Identity Security API - Requestable Objects
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.ReportsDataExtraction](https://www.powershellgallery.com/Packages/PSSailpoint.ReportsDataExtraction/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:17:36 by OpenAPI Generator Team
-
-PSSailpoint.ReportsDataExtraction - the PowerShell module for SailPoint Identity Security API - Reports Data Extraction
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.PublicMachineIdentities](https://www.powershellgallery.com/Packages/PSSailpoint.PublicMachineIdentities/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:17:28 by OpenAPI Generator Team
-
-PSSailpoint.PublicMachineIdentities - the PowerShell module for SailPoint Identity Security API - Public Machine Identities
-
-__Downloads__: 0 | __Repository__: 
-
-## [PSSailpoint.PublicIdentitiesConfig](https://www.powershellgallery.com/Packages/PSSailpoint.PublicIdentitiesConfig/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:17:24 by OpenAPI Generator Team
-
-PSSailpoint.PublicIdentitiesConfig - the PowerShell module for SailPoint Identity Security API - Public Identities Config
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.PublicIdentities](https://www.powershellgallery.com/Packages/PSSailpoint.PublicIdentities/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:17:20 by OpenAPI Generator Team
-
-PSSailpoint.PublicIdentities - the PowerShell module for SailPoint Identity Security API - Public Identities
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.PrivilegeCriteriaConfiguration](https://www.powershellgallery.com/Packages/PSSailpoint.PrivilegeCriteriaConfiguration/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:17:15 by OpenAPI Generator Team
-
-PSSailpoint.PrivilegeCriteriaConfiguration - the PowerShell module for SailPoint Identity Security API - Privilege Criteria Configuration
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.PrivilegeCriteria](https://www.powershellgallery.com/Packages/PSSailpoint.PrivilegeCriteria/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:17:11 by OpenAPI Generator Team
-
-PSSailpoint.PrivilegeCriteria - the PowerShell module for SailPoint Identity Security API - Privilege Criteria
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.PasswordSyncGroups](https://www.powershellgallery.com/Packages/PSSailpoint.PasswordSyncGroups/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:17:03 by OpenAPI Generator Team
-
-PSSailpoint.PasswordSyncGroups - the PowerShell module for SailPoint Identity Security API - Password Sync Groups
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.PasswordPolicies](https://www.powershellgallery.com/Packages/PSSailpoint.PasswordPolicies/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:16:59 by OpenAPI Generator Team
-
-PSSailpoint.PasswordPolicies - the PowerShell module for SailPoint Identity Security API - Password Policies
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.PasswordDictionary](https://www.powershellgallery.com/Packages/PSSailpoint.PasswordDictionary/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:16:51 by OpenAPI Generator Team
-
-PSSailpoint.PasswordDictionary - the PowerShell module for SailPoint Identity Security API - Password Dictionary
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.PasswordConfiguration](https://www.powershellgallery.com/Packages/PSSailpoint.PasswordConfiguration/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:16:47 by OpenAPI Generator Team
-
-PSSailpoint.PasswordConfiguration - the PowerShell module for SailPoint Identity Security API - Password Configuration
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.ParameterStorage](https://www.powershellgallery.com/Packages/PSSailpoint.ParameterStorage/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:16:43 by OpenAPI Generator Team
-
-PSSailpoint.ParameterStorage - the PowerShell module for SailPoint Identity Security API - Parameter Storage
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.OauthClients](https://www.powershellgallery.com/Packages/PSSailpoint.OauthClients/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:16:35 by OpenAPI Generator Team
-
-PSSailpoint.OauthClients - the PowerShell module for SailPoint Identity Security API - OAuth Clients
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.Notifications](https://www.powershellgallery.com/Packages/PSSailpoint.Notifications/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:16:31 by OpenAPI Generator Team
-
-PSSailpoint.Notifications - the PowerShell module for SailPoint Identity Security API - Notifications
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.NonEmployeeLifecycleManagement](https://www.powershellgallery.com/Packages/PSSailpoint.NonEmployeeLifecycleManagement/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:16:26 by OpenAPI Generator Team
-
-PSSailpoint.NonEmployeeLifecycleManagement - the PowerShell module for SailPoint Identity Security API - Non-Employee Lifecycle Management
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.MfaConfiguration](https://www.powershellgallery.com/Packages/PSSailpoint.MfaConfiguration/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:16:18 by OpenAPI Generator Team
-
-PSSailpoint.MfaConfiguration - the PowerShell module for SailPoint Identity Security API - MFA Configuration
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.ManagedClusters](https://www.powershellgallery.com/Packages/PSSailpoint.ManagedClusters/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:16:14 by OpenAPI Generator Team
-
-PSSailpoint.ManagedClusters - the PowerShell module for SailPoint Identity Security API - Managed Clusters
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.ManagedClusterTypes](https://www.powershellgallery.com/Packages/PSSailpoint.ManagedClusterTypes/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:16:10 by OpenAPI Generator Team
-
-PSSailpoint.ManagedClusterTypes - the PowerShell module for SailPoint Identity Security API - Managed Cluster Types
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.ManagedClients](https://www.powershellgallery.com/Packages/PSSailpoint.ManagedClients/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:16:06 by OpenAPI Generator Team
-
-PSSailpoint.ManagedClients - the PowerShell module for SailPoint Identity Security API - Managed Clients
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.MachineMappingMetadata](https://www.powershellgallery.com/Packages/PSSailpoint.MachineMappingMetadata/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:16:02 by OpenAPI Generator Team
-
-PSSailpoint.MachineMappingMetadata - the PowerShell module for SailPoint Identity Security API - Machine Mapping Metadata
-
-__Downloads__: 0 | __Repository__: 
-
-## [PSSailpoint.MachineIdentityMetadata](https://www.powershellgallery.com/Packages/PSSailpoint.MachineIdentityMetadata/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:15:58 by OpenAPI Generator Team
-
-PSSailpoint.MachineIdentityMetadata - the PowerShell module for SailPoint Identity Security API - Machine Identity Metadata
-
-__Downloads__: 0 | __Repository__: 
-
-## [PSSailpoint.MachineIdentitiesLifecycleActions](https://www.powershellgallery.com/Packages/PSSailpoint.MachineIdentitiesLifecycleActions/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:15:54 by OpenAPI Generator Team
-
-PSSailpoint.MachineIdentitiesLifecycleActions - the PowerShell module for SailPoint Identity Security API - Machine Identity Lifecycle Actions
-
-__Downloads__: 0 | __Repository__: 
-
-## [PSSailpoint.MachineIdentities](https://www.powershellgallery.com/Packages/PSSailpoint.MachineIdentities/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:15:49 by OpenAPI Generator Team
-
-PSSailpoint.MachineIdentities - the PowerShell module for SailPoint Identity Security API - Machine Identities
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.MachineClassificationConfig](https://www.powershellgallery.com/Packages/PSSailpoint.MachineClassificationConfig/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:15:45 by OpenAPI Generator Team
-
-PSSailpoint.MachineClassificationConfig - the PowerShell module for SailPoint Identity Security API - Machine Classification Config
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.MachineAccounts](https://www.powershellgallery.com/Packages/PSSailpoint.MachineAccounts/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:15:41 by OpenAPI Generator Team
-
-PSSailpoint.MachineAccounts - the PowerShell module for SailPoint Identity Security API - Machine Accounts
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.MachineAccountSubtypes](https://www.powershellgallery.com/Packages/PSSailpoint.MachineAccountSubtypes/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:15:36 by OpenAPI Generator Team
-
-PSSailpoint.MachineAccountSubtypes - the PowerShell module for SailPoint Identity Security API - Machine Account Subtypes
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.MachineAccountRecommendation](https://www.powershellgallery.com/Packages/PSSailpoint.MachineAccountRecommendation/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:15:32 by OpenAPI Generator Team
-
-PSSailpoint.MachineAccountRecommendation - the PowerShell module for SailPoint Identity Security API - Machine Account Recommendation
-
-__Downloads__: 0 | __Repository__: 
-
-## [PSSailpoint.MachineAccountMappings](https://www.powershellgallery.com/Packages/PSSailpoint.MachineAccountMappings/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:15:28 by OpenAPI Generator Team
-
-PSSailpoint.MachineAccountMappings - the PowerShell module for SailPoint Identity Security API - Machine Account Mappings
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.MachineAccountCreationRequest](https://www.powershellgallery.com/Packages/PSSailpoint.MachineAccountCreationRequest/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:15:24 by OpenAPI Generator Team
-
-PSSailpoint.MachineAccountCreationRequest - the PowerShell module for SailPoint Identity Security API - Machine Account Creation Request
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.Launchers](https://www.powershellgallery.com/Packages/PSSailpoint.Launchers/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:15:12 by OpenAPI Generator Team
-
-PSSailpoint.Launchers - the PowerShell module for SailPoint Identity Security API - Launchers
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.JitActivations](https://www.powershellgallery.com/Packages/PSSailpoint.JitActivations/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:15:08 by OpenAPI Generator Team
-
-PSSailpoint.JitActivations - the PowerShell module for SailPoint Identity Security API - JIT Activations
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.JitActivationConvert](https://www.powershellgallery.com/Packages/PSSailpoint.JitActivationConvert/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:15:04 by OpenAPI Generator Team
-
-PSSailpoint.JitActivationConvert - the PowerShell module for SailPoint Identity Security API - JIT Activation Convert
-
-__Downloads__: 0 | __Repository__: 
-
-## [PSSailpoint.JitAccess](https://www.powershellgallery.com/Packages/PSSailpoint.JitAccess/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:14:59 by OpenAPI Generator Team
-
-PSSailpoint.JitAccess - the PowerShell module for SailPoint Identity Security API - JIT Access
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.Intelligence](https://www.powershellgallery.com/Packages/PSSailpoint.Intelligence/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:14:55 by OpenAPI Generator Team
-
-PSSailpoint.Intelligence - the PowerShell module for SailPoint Identity Security API - Intelligence
-
-__Downloads__: 0 | __Repository__: 
-
-## [PSSailpoint.IdentityProfiles](https://www.powershellgallery.com/Packages/PSSailpoint.IdentityProfiles/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:14:49 by OpenAPI Generator Team
-
-PSSailpoint.IdentityProfiles - the PowerShell module for SailPoint Identity Security API - Identity Profiles
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.IdentityAttributes](https://www.powershellgallery.com/Packages/PSSailpoint.IdentityAttributes/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:14:40 by OpenAPI Generator Team
-
-PSSailpoint.IdentityAttributes - the PowerShell module for SailPoint Identity Security API - Identity Attributes
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.Identities](https://www.powershellgallery.com/Packages/PSSailpoint.Identities/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:14:36 by OpenAPI Generator Team
-
-PSSailpoint.Identities - the PowerShell module for SailPoint Identity Security API - Identities
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.IaiRoleMining](https://www.powershellgallery.com/Packages/PSSailpoint.IaiRoleMining/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:14:28 by OpenAPI Generator Team
-
-PSSailpoint.IaiRoleMining - the PowerShell module for SailPoint Identity Security API - IAI Role Mining
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.IaiRecommendations](https://www.powershellgallery.com/Packages/PSSailpoint.IaiRecommendations/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:14:24 by OpenAPI Generator Team
-
-PSSailpoint.IaiRecommendations - the PowerShell module for SailPoint Identity Security API - IAI Recommendations
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.IaiPeerGroupStrategies](https://www.powershellgallery.com/Packages/PSSailpoint.IaiPeerGroupStrategies/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:14:20 by OpenAPI Generator Team
-
-PSSailpoint.IaiPeerGroupStrategies - the PowerShell module for SailPoint Identity Security API - IAI Peer Group Strategies
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.IaiAccessRequestRecommendations](https://www.powershellgallery.com/Packages/PSSailpoint.IaiAccessRequestRecommendations/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:14:07 by OpenAPI Generator Team
-
-PSSailpoint.IaiAccessRequestRecommendations - the PowerShell module for SailPoint Identity Security API - IAI Access Request Recommendations
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.HumanAccountSubtypes](https://www.powershellgallery.com/Packages/PSSailpoint.HumanAccountSubtypes/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:14:03 by OpenAPI Generator Team
-
-PSSailpoint.HumanAccountSubtypes - the PowerShell module for SailPoint Identity Security API - Human Account Subtypes
-
-__Downloads__: 0 | __Repository__: 
-
-## [PSSailpoint.GovernanceGroups](https://www.powershellgallery.com/Packages/PSSailpoint.GovernanceGroups/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:13:56 by OpenAPI Generator Team
-
-PSSailpoint.GovernanceGroups - the PowerShell module for SailPoint Identity Security API - Governance Groups
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.GovCertification](https://www.powershellgallery.com/Packages/PSSailpoint.GovCertification/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:13:52 by OpenAPI Generator Team
-
-PSSailpoint.GovCertification - the PowerShell module for SailPoint Identity Security API - Next Generation Certification Campaigns
-
-__Downloads__: 0 | __Repository__: 
-
-## [PSSailpoint.GlobalTenantSecuritySettings](https://www.powershellgallery.com/Packages/PSSailpoint.GlobalTenantSecuritySettings/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:13:47 by OpenAPI Generator Team
-
-PSSailpoint.GlobalTenantSecuritySettings - the PowerShell module for SailPoint Identity Security API - Global Tenant Security Settings
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.EntitlementConnections](https://www.powershellgallery.com/Packages/PSSailpoint.EntitlementConnections/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:13:31 by OpenAPI Generator Team
-
-PSSailpoint.EntitlementConnections - the PowerShell module for SailPoint Identity Security API - Entitlement Connections
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.Dimensions](https://www.powershellgallery.com/Packages/PSSailpoint.Dimensions/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:13:26 by OpenAPI Generator Team
-
-PSSailpoint.Dimensions - the PowerShell module for SailPoint Identity Security API - Dimensions
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.DataSegmentation](https://www.powershellgallery.com/Packages/PSSailpoint.DataSegmentation/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:13:14 by OpenAPI Generator Team
-
-PSSailpoint.DataSegmentation - the PowerShell module for SailPoint Identity Security API - Data Segmentation
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.DataAccessSecurity](https://www.powershellgallery.com/Packages/PSSailpoint.DataAccessSecurity/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:13:10 by OpenAPI Generator Team
-
-PSSailpoint.DataAccessSecurity - the PowerShell module for SailPoint Identity Security API - Data Access Security
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.CustomUserLevels](https://www.powershellgallery.com/Packages/PSSailpoint.CustomUserLevels/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:13:04 by OpenAPI Generator Team
-
-PSSailpoint.CustomUserLevels - the PowerShell module for SailPoint Identity Security API - Custom User Levels
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.CustomPasswordInstructions](https://www.powershellgallery.com/Packages/PSSailpoint.CustomPasswordInstructions/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:13:00 by OpenAPI Generator Team
-
-PSSailpoint.CustomPasswordInstructions - the PowerShell module for SailPoint Identity Security API - Custom Password Instructions
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.CustomForms](https://www.powershellgallery.com/Packages/PSSailpoint.CustomForms/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:12:55 by OpenAPI Generator Team
-
-PSSailpoint.CustomForms - the PowerShell module for SailPoint Identity Security API - Custom Forms
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.Connectors](https://www.powershellgallery.com/Packages/PSSailpoint.Connectors/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:12:47 by OpenAPI Generator Team
-
-PSSailpoint.Connectors - the PowerShell module for SailPoint Identity Security API - Connectors
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.ConnectorCustomizers](https://www.powershellgallery.com/Packages/PSSailpoint.ConnectorCustomizers/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:12:37 by OpenAPI Generator Team
-
-PSSailpoint.ConnectorCustomizers - the PowerShell module for SailPoint Identity Security API - Connector Customizers
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.ConfigurationHub](https://www.powershellgallery.com/Packages/PSSailpoint.ConfigurationHub/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:12:32 by OpenAPI Generator Team
-
-PSSailpoint.ConfigurationHub - the PowerShell module for SailPoint Identity Security API - Configuration Hub
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.Certifications](https://www.powershellgallery.com/Packages/PSSailpoint.Certifications/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:12:23 by OpenAPI Generator Team
-
-PSSailpoint.Certifications - the PowerShell module for SailPoint Identity Security API - Certifications
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.CertificationSummaries](https://www.powershellgallery.com/Packages/PSSailpoint.CertificationSummaries/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:12:19 by OpenAPI Generator Team
-
-PSSailpoint.CertificationSummaries - the PowerShell module for SailPoint Identity Security API - Certification Summaries
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.CertificationCampaigns](https://www.powershellgallery.com/Packages/PSSailpoint.CertificationCampaigns/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:12:14 by OpenAPI Generator Team
-
-PSSailpoint.CertificationCampaigns - the PowerShell module for SailPoint Identity Security API - Certification Campaigns
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.Branding](https://www.powershellgallery.com/Packages/PSSailpoint.Branding/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:11:57 by OpenAPI Generator Team
-
-PSSailpoint.Branding - the PowerShell module for SailPoint Identity Security API - Branding
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.AuthProfile](https://www.powershellgallery.com/Packages/PSSailpoint.AuthProfile/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:11:48 by OpenAPI Generator Team
-
-PSSailpoint.AuthProfile - the PowerShell module for SailPoint Identity Security API - Auth Profile
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.Apps](https://www.powershellgallery.com/Packages/PSSailpoint.Apps/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:11:43 by OpenAPI Generator Team
-
-PSSailpoint.Apps - the PowerShell module for SailPoint Identity Security API - Apps
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.Approvals](https://www.powershellgallery.com/Packages/PSSailpoint.Approvals/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:11:39 by OpenAPI Generator Team
-
-PSSailpoint.Approvals - the PowerShell module for SailPoint Identity Security API - Approvals
-
-__Downloads__: 8 | __Repository__: 
-
-## [PSSailpoint.ApplicationDiscovery](https://www.powershellgallery.com/Packages/PSSailpoint.ApplicationDiscovery/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:11:35 by OpenAPI Generator Team
-
-PSSailpoint.ApplicationDiscovery - the PowerShell module for SailPoint Identity Security API - Application Discovery
-
-__Downloads__: 8 | __Repository__: 
-
-## [PSSailpoint.ApiUsage](https://www.powershellgallery.com/Packages/PSSailpoint.ApiUsage/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:11:31 by OpenAPI Generator Team
-
-PSSailpoint.ApiUsage - the PowerShell module for SailPoint Identity Security API - Api Usage
-
-__Downloads__: 8 | __Repository__: 
-
-## [PSSailpoint.Accounts](https://www.powershellgallery.com/Packages/PSSailpoint.Accounts/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:11:26 by OpenAPI Generator Team
-
-PSSailpoint.Accounts - the PowerShell module for SailPoint Identity Security API - Accounts
-
-__Downloads__: 8 | __Repository__: 
-
-## [PSSailpoint.AccountUsages](https://www.powershellgallery.com/Packages/PSSailpoint.AccountUsages/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:11:21 by OpenAPI Generator Team
-
-PSSailpoint.AccountUsages - the PowerShell module for SailPoint Identity Security API - Account Usages
-
-__Downloads__: 8 | __Repository__: 
-
-## [PSSailpoint.AccountRequestConfig](https://www.powershellgallery.com/Packages/PSSailpoint.AccountRequestConfig/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:11:17 by OpenAPI Generator Team
-
-PSSailpoint.AccountRequestConfig - the PowerShell module for SailPoint Identity Security API - Account Request Config
-
-__Downloads__: 0 | __Repository__: 
-
-## [PSSailpoint.AccountDeletionRequests](https://www.powershellgallery.com/Packages/PSSailpoint.AccountDeletionRequests/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:11:12 by OpenAPI Generator Team
-
-PSSailpoint.AccountDeletionRequests - the PowerShell module for SailPoint Identity Security API - Account Deletion Requests
-
-__Downloads__: 8 | __Repository__: 
-
-## [PSSailpoint.AccountAggregations](https://www.powershellgallery.com/Packages/PSSailpoint.AccountAggregations/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:11:08 by OpenAPI Generator Team
-
-PSSailpoint.AccountAggregations - the PowerShell module for SailPoint Identity Security API - Account Aggregations
-
-__Downloads__: 8 | __Repository__: 
-
-## [PSSailpoint.AccountActivities](https://www.powershellgallery.com/Packages/PSSailpoint.AccountActivities/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:11:03 by OpenAPI Generator Team
-
-PSSailpoint.AccountActivities - the PowerShell module for SailPoint Identity Security API - Account Activities
-
-__Downloads__: 8 | __Repository__: 
-
-## [PSSailpoint.AccessRequests](https://www.powershellgallery.com/Packages/PSSailpoint.AccessRequests/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:10:59 by OpenAPI Generator Team
-
-PSSailpoint.AccessRequests - the PowerShell module for SailPoint Identity Security API - Access Requests
-
-__Downloads__: 8 | __Repository__: 
-
-## [PSSailpoint.AccessRequestIdentityMetrics](https://www.powershellgallery.com/Packages/PSSailpoint.AccessRequestIdentityMetrics/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:10:53 by OpenAPI Generator Team
-
-PSSailpoint.AccessRequestIdentityMetrics - the PowerShell module for SailPoint Identity Security API - Access Request Identity Metrics
-
-__Downloads__: 8 | __Repository__: 
-
-## [PSSailpoint.AccessRequestApprovals](https://www.powershellgallery.com/Packages/PSSailpoint.AccessRequestApprovals/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:10:48 by OpenAPI Generator Team
-
-PSSailpoint.AccessRequestApprovals - the PowerShell module for SailPoint Identity Security API - Access Request Approvals
-
-__Downloads__: 8 | __Repository__: 
-
-## [PSSailpoint.AccessProfiles](https://www.powershellgallery.com/Packages/PSSailpoint.AccessProfiles/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:10:42 by OpenAPI Generator Team
-
-PSSailpoint.AccessProfiles - the PowerShell module for SailPoint Identity Security API - Access Profiles
-
-__Downloads__: 8 | __Repository__: 
-
-## [PSSailpoint.AccessModelMetadata](https://www.powershellgallery.com/Packages/PSSailpoint.AccessModelMetadata/2.1.107) | 2.1.107
-
-### Published: 12/22/2026 08:10:38 by OpenAPI Generator Team
-
-PSSailpoint.AccessModelMetadata - the PowerShell module for SailPoint Identity Security API - Access Model Metadata
-
-__Downloads__: 8 | __Repository__: 
-
-## [EntraAuth](https://www.powershellgallery.com/Packages/EntraAuth/2.1.103) | 2.1.103
-
-### Published: 12/22/2026 08:02:10 by Friedrich Weinmann
-
-Get Tokens from Entra ID
-
-__Downloads__: 51,777 | __Repository__: https://github.com/FriedrichWeinmann/EntraAuth
-
-## [PSImmich](https://www.powershellgallery.com/Packages/PSImmich/4.0.0) | 4.0.0
-
-### Published: 12/22/2026 07:34:13 by Hannes Palmquist
-
-Powershell wrapper for the Immich API
-
-__Downloads__: 1,603 | __Repository__: https://getps.dev/modules/PSImmich/getstarted
-
-## [Trex](https://www.powershellgallery.com/Packages/Trex/0.4.1) | 0.4.1
-
-### Published: 12/22/2026 07:22:25 by Mark Newton
-
-TREX (Token Regular EXpression) is a regex-shaped pattern language over typed tokens. The lexer reads the input once into typed tokens and a pattern matches over them: a whole number, word, quoted string, IP address, URL, email address, timestamp, version and 17 more kinds are one atom each, and the whitespace between tokens is never written. A capture binds a named register that a later token must equal, a balanced bracket group matches whole, and matching does not backtrack. Seventeen property axes read what the input does at each position, and a pattern can ask any of them there.
-
-__Downloads__: 0 | __Repository__: https://github.com/Variably-Constant/trex
-
-## [OZORegistry](https://www.powershellgallery.com/Packages/OZORegistry/1.2.0) | 1.2.0
-
-### Published: 12/22/2026 06:37:47 by Andy Lievertz <alievertz@onezeroone.dev>
-
-One Zero One registry management functions.
-
-__Downloads__: 43 | __Repository__: https://github.com/onezeroone-dev/OZORegistry-PowerShell-Module
-
-## [RiverMeadow.Development.Migrate](https://www.powershellgallery.com/Packages/RiverMeadow.Development.Migrate/1.0.135.886) | 1.0.135.886
-
-### Published: 12/22/2026 05:42:40 by RiverMeadow Engineering Team
-
-Provides cmdlets for starting migration of applications to supported clouds using the RiverMeadow platform.
-
-__Downloads__: 3,776 | __Repository__: https://migrate.rivermeadow.com/
-
-## [HtmlToMarkdown](https://www.powershellgallery.com/Packages/HtmlToMarkdown/1.2.21) | 1.2.21
-
-### Published: 12/22/2026 05:05:14 by Brian Lalonde
-
-Converts HTML to Markdown/CommonMark.
-
-__Downloads__: 24,011 | __Repository__: https://github.com/brianary/HtmlToMarkdown/
-
-## [SqlServerTools](https://www.powershellgallery.com/Packages/SqlServerTools/3.9.0.0) | 3.9.0.0
-
-### Published: 12/22/2026 04:46:25 by Robert Eder
-
-Module provides SQL Server Client and SQL Management Object (SMO) functions.
-
-__Downloads__: 351 | __Repository__: https://github.com/netsec4u/SqlServerTools
-
-## [VSAT](https://www.powershellgallery.com/Packages/VSAT/3.1.0) | 3.1.0
-
-### Published: 12/22/2026 04:22:44 by Efi Jeremiah
-
-Read-only security audit for VMware vSphere, NSX, Hyper-V and KVM. Run: vsat -Demo
-
-__Downloads__: 0 | __Repository__: https://github.com/NextSecurity/VSAT
-
-## [pwshify](https://www.powershellgallery.com/Packages/pwshify/0.4.2) | 0.4.2
-
-### Published: 12/22/2026 04:11:19 by Sehar Ahmed
-
-Paste bash commands into PowerShell. pwshify converts them and lets you review before running.
-
-__Downloads__: 0 | __Repository__: https://github.com/itsseharahmed/pwshify
-
-## [PSWSMan](https://www.powershellgallery.com/Packages/PSWSMan/3.1.0) | 3.1.0
-
-### Published: 12/22/2026 03:16:01 by Jordan Borean
-
-Cross platform module that implements the WSMan connection plugin for remoting.`nSee https://github.com/jborean93/PSWSMan for more info
-
-__Downloads__: 5,548,143 | __Repository__: https://github.com/jborean93/PSWSMan
-
-## [LISSTech.Billboard](https://www.powershellgallery.com/Packages/LISSTech.Billboard/26.352.1) | 26.352.1
-
-### Published: 12/22/2026 01:14:47 by LISS Consulting Corp.
-
-Rich WPF notifications for Windows endpoints — toast and modal layouts, Arabic and RTL text, safe rich links and remote artwork, optional user input, and light, dark, and painting-inspired themes. Builder cmdlets compose notifications from buttons, branding, input, and deferral options. Show-Billboard fires and forgets; Request-Billboard blocks and returns the user's choice. Works in user sessions via direct DLL calls or from SYSTEM context via ServiceUI. Designed for RMM, MDM, and endpoint management scripts.
-
-__Downloads__: 24 | __Repository__: https://github.com/LISSConsulting/LISSTech.Billboard
-
-## [JIM](https://www.powershellgallery.com/Packages/JIM/1.1.0) | 1.1.0
-
-### Published: 12/22/2026 01:09:20 by Tetron
-
-PowerShell module for administering JIM (Junctional Identity Manager). Provides cmdlets for managing Connected Systems, Synchronisation Rules, Run Profiles, Metaverse Objects, Activities, API Keys, Certificates, and more. Supports both interactive (SSO) and non-interactive (API Key) authentication.
-
-__Downloads__: 110 | __Repository__: https://github.com/TetronIO/JIM
-
-## [ChatGPS](https://www.powershellgallery.com/Packages/ChatGPS/0.4.0) | 0.4.0
-
-### Published: 12/22/2026 00:55:18 by Adam Edwards (adamedx)
-
-Access language models in your scripts and terminal, build AI agents with PowerShell.
-
-__Downloads__: 105 | __Repository__: https://github.com/adamedx/ChatGPS
-
-## [DynamicComObject](https://www.powershellgallery.com/Packages/DynamicComObject/1.0.2) | 1.0.2
-
-### Published: 12/22/2026 00:33:01 by Eric Pooch
-
-Provides a dynamic late-binding proxy for COM Automation objects with
-Dispatch members that are not correctly exposed through PowerShell's
-normal COM binding. Specifically, it enables normal PowerShell
-access to Adobe Acrobat's GetJSObject() interface.
-
-__Downloads__: 0 | __Repository__: 
-
-## [OZO](https://www.powershellgallery.com/Packages/OZO/1.11.0) | 1.11.0
-
-### Published: 12/21/2026 23:23:05 by Andy Lievertz <alievertz@onezeroone.dev>
-
-One Zero One custom functions with few (or no) dependencies that do not fit into a more specific module. Windows only: Windows PowerShell 5.1 and PowerShell 7.
-
-__Downloads__: 215 | __Repository__: https://github.com/onezeroone-dev/OZO-PowerShell-Module
-
-## [PSWriteHTML](https://www.powershellgallery.com/Packages/PSWriteHTML/1.47.0) | 1.47.0
-
-### Published: 12/21/2026 22:35:00 by Przemyslaw Klys
-
-PSWriteHTML is PowerShell Module to generate beautiful HTML reports, pages, emails without any knowledge of HTML, CSS or JavaScript. To get started basics PowerShell knowledge is required.
-
-__Downloads__: 7,576,901 | __Repository__: https://github.com/EvotecIT/PSWriteHTML
-
-## [JBUtils](https://www.powershellgallery.com/Packages/JBUtils/1.15.0) | 1.15.0
-
-### Published: 12/21/2026 22:33:20 by Justin Beeson
-
-A module with functions for various basic/low-level tasks.
-
-__Downloads__: 2,899 | __Repository__: https://github.com/thisjustin816/JBUtils
-
-## [Fun](https://www.powershellgallery.com/Packages/Fun/0.2) | 0.2
-
-### Published: 12/21/2026 22:23:02 by James Brundage
-
-A Fun Functional PowerShell Server
-
-__Downloads__: 16 | __Repository__: https://github.com/PoshWeb/Fun
-
-## [Turtle](https://www.powershellgallery.com/Packages/Turtle/0.2.3) | 0.2.3
-
-### Published: 12/21/2026 22:22:54 by James Brundage
-
-Turtle Graphics in PowerShell
-
-__Downloads__: 8,619 | __Repository__: https://github.com/PoshWeb/Turtle
-
-## [Wave](https://www.powershellgallery.com/Packages/Wave/0.2) | 0.2
-
-### Published: 12/21/2026 22:22:39 by James Brundage
-
-Make Waves with PowerShell
-
-__Downloads__: 0 | __Repository__: https://github.com/PoshWeb/Wave
-
-## [PowerShellUniversal.Apps.HerdManager](https://www.powershellgallery.com/Packages/PowerShellUniversal.Apps.HerdManager/2.4.0) | 2.4.0
-
-### Published: 12/21/2026 21:15:09 by Stephen Valdinger
-
-PowerShell Universal dashboard application for cattle herd management, including weight tracking, rate of gain calculations, health records, feed records with dynamic recipe management, and invoicing capabilities.
-
-__Downloads__: 133 | __Repository__: https://github.com/steviecoaster/PowerShellUniversal.Apps.HerdMgr
-
-## [IntuneDebug](https://www.powershellgallery.com/Packages/IntuneDebug/4.2.0) | 4.2.0
-
-### Published: 12/21/2026 20:30:37 by Jonas Ohmsen
-
-Module for Intune MDM policy reporting and debugging
-
-__Downloads__: 3,456 | __Repository__: https://techcommunity.microsoft.com/blog/coreinfrastructureandsecurityblog/gpresult-like-tool-for-intune/4437008
-
-## [ConsoleMonster](https://www.powershellgallery.com/Packages/ConsoleMonster/3.2.2) | 3.2.2
-
-### Published: 12/21/2026 19:59:39 by Przemyslaw Klys
-
-Readable output for the commands you already run, and tables, trees, charts, live runs, dashboards, menus and forms when you need more. One engine for Windows PowerShell 5.1, PowerShell 7 and .NET, with no extra modules to install and plain text when output is redirected.
-
-__Downloads__: 2,849 | __Repository__: https://consolemonster.dev/
-
-## [PSPreworkout](https://www.powershellgallery.com/Packages/PSPreworkout/2.2.1) | 2.2.1
-
-### Published: 12/21/2026 19:50:08 by Sam Erde
-
-A special mix of tools to help jump start your PowerShell session!
-
-__Downloads__: 1,610 | __Repository__: https://github.com/SamErde/PSPreworkout
-
-## [OSDCloudBoot](https://www.powershellgallery.com/Packages/OSDCloudBoot/26.12.21.1) | 26.12.21.1
-
-### Published: 12/21/2026 19:42:51 by David Segura
-
-Build your OSDCloud WinPE boot images, ISOs, and USB drives with a few clicks instead of a pile of DISM commands.
-Point and click to add drivers, apps, PowerShell modules, and OSDCloud WinPE profiles, then let it do the heavy lifting.
-Builds amd64 and arm64, and is ready for the Windows UEFI CA 2023 Secure Boot certificate change.
-Just bring PowerShell 7.4-7.6 and the Windows ADK with the WinPE add-on.
-https://www.recastsoftware.com/
-
-__Downloads__: 0 | __Repository__: https://github.com/OSDeploy/RecastOSDCloudBoot
-
-## [BrowserBox-Installer](https://www.powershellgallery.com/Packages/BrowserBox-Installer/21.1.10) | 21.1.10
-
-### Published: 12/21/2026 18:26:05 by DOSAYGO
-
-Official Windows installer for BrowserBox remote browser isolation. Requires a license key from https://browserbox.io/go/pkg-psgallery?to=evaluate
-
-__Downloads__: 7,048 | __Repository__: https://browserbox.io/go/pkg-psgallery?to=evaluate
-
-## [LISSTech.StandardLogging](https://www.powershellgallery.com/Packages/LISSTech.StandardLogging/26.12.1) | 26.12.1
-
-### Published: 12/21/2026 18:14:28 by Marcin Wisniowski <mwisniowski@lisstech.com>
-
-Structured logging for PowerShell with verbose stream, Windows Event Log, RFC 5424 Syslog over UDP, and Datadog log intake support.
-
-__Downloads__: 14 | __Repository__: https://github.com/LISSConsulting/LISSTech.StandardLogging
-
-## [PesterConverter](https://www.powershellgallery.com/Packages/PesterConverter/0.3.0) | 0.3.0
-
-### Published: 12/21/2026 18:01:08 by Viscalyx
-
-Commands to convert Pester tests.
-
-__Downloads__: 965 | __Repository__: https://github.com/viscalyx/PesterConverter
-
-## [ADCSTools](https://www.powershellgallery.com/Packages/ADCSTools/3.2) | 3.2
-
-### Published: 12/21/2026 16:59:29 by Richard M. Hicks
-
-PowerShell module for performing administrative tasks on Microsoft Active Directory Certificate Services (AD CS) servers.
-
-__Downloads__: 985 | __Repository__: https://github.com/richardhicks/adcstools
-
-## [psfdx](https://www.powershellgallery.com/Packages/psfdx/1.0.3) | 1.0.3
-
-### Published: 12/21/2026 16:57:38 by Tony Ward
-
-PowerShell commands for the Salesforce CLI (sf) that return PowerShell objects. The psfdx package installs every module: connection, users and permissions, APIs, data, metadata, logs, sandboxes and scratch orgs, development and tests, DevOps Center, packages, Agentforce and CLI plugins.
-
-__Downloads__: 0 | __Repository__: https://github.com/tonygward/psfdx
-
-## [WindmillClient](https://www.powershellgallery.com/Packages/WindmillClient/1.918.0) | 1.918.0
-
-### Published: 12/21/2026 15:46:23 by Windmill Labs
-
-Client for the Windmill platform.
-
-__Downloads__: 17,324 | __Repository__: https://github.com/windmill-labs/windmill/tree/main/powershell-client
-
-## [ExportAudit](https://www.powershellgallery.com/Packages/ExportAudit/1.0.0) | 1.0.0
-
-### Published: 12/21/2026 14:50:29 by poyeshsoftware
-
-Compare two CSV exports for missing columns, lost leading zeros, changes in observed field formats and increases in blank rates. Stream quoted multiline records and generate pipeline-friendly findings without including raw values.
-
-__Downloads__: 0 | __Repository__: https://github.com/poyeshsoftware/ExportAudit
-
-## [HPECOMCmdlets](https://www.powershellgallery.com/Packages/HPECOMCmdlets/1.0.30) | 1.0.30
-
-### Published: 12/21/2026 14:25:13 by Lionel Jullien (HPE)
-
-Automate HPE GreenLake and HPE Compute Ops Management from PowerShell without handling the REST APIs yourself. Manage workspaces, users and subscriptions, onboard iLOs at scale (direct, web proxy or HPE Secure Gateway), configure BIOS, storage, iLO and firmware settings, groups and policies, run and schedule firmware updates, and report on inventory, health and compliance. Supports HPE accounts with MFA and enterprise single sign-on (Okta, Microsoft Entra ID, Ping Identity).
-
-__Downloads__: 1,582 | __Repository__: https://github.com/jullienl/HPE-COM-PowerShell-Library
-
-## [FinOpsVMMetrics](https://www.powershellgallery.com/Packages/FinOpsVMMetrics/0.2.0) | 0.2.0
-
-### Published: 12/21/2026 14:22:35 by FinCops / AIforFinOpsNavigator
-
-Reads Azure VM and managed-disk utilisation from Azure Monitor platform metrics (no guest agent) and exports monthly rows for FinOps rightsizing: VMPerformance-compatible CPU and memory per VM, IOPS and throughput per disk.
-
-__Downloads__: 34 | __Repository__: https://github.com/wellarchitectedch/AIforFinOpsNavigator
-
-## [PSDcomTriage](https://www.powershellgallery.com/Packages/PSDcomTriage/1.1.1) | 1.1.1
-
-### Published: 12/21/2026 13:32:57 by Zafer Balkan
-
-Read-only triage, enrichment, and Event Viewer XML filter generator for Windows DCOM Event ID 10016.
-
-__Downloads__: 0 | __Repository__: https://github.com/zbalkan/PSDcomTriage
-
-## [DriverAutomationToolCore](https://www.powershellgallery.com/Packages/DriverAutomationToolCore/10.5.9) | 10.5.9
-
-### Published: 12/21/2026 13:09:51 by Maurice Daly
-
-Driver Automation Tool core module: the function library behind the Driver Automation Tool, which downloads, extracts and packages OEM driver and BIOS updates for Configuration Manager and Intune. For scripting; install DriverAutomationTool-Official for the full tool with its UI. Settings, logs and downloads are kept in %ProgramData%\Driver Automation Tool.
-
-__Downloads__: 0 | __Repository__: https://github.com/maurice-daly/DriverAutomationTool
-
-## [DriverAutomationTool-Official](https://www.powershellgallery.com/Packages/DriverAutomationTool-Official/10.5.9) | 10.5.9
-
-### Published: 12/21/2026 13:09:48 by Maurice Daly
-
-Driver Automation Tool: downloads, extracts and packages OEM driver and BIOS updates (Dell, HP, Lenovo, Microsoft Surface, Acer, Panasonic, Fujitsu) for Configuration Manager and Intune. Run Start-DriverAutomationTool from an elevated PowerShell to open the tool, or Start-DATHeadlessBuild for unattended builds. Settings, logs and downloads are kept in %ProgramData%\Driver Automation Tool.
-
-__Downloads__: 0 | __Repository__: https://github.com/maurice-daly/DriverAutomationTool
-
-## [DriverAutomationTool](https://www.powershellgallery.com/Packages/DriverAutomationTool/10.5.9) | 10.5.9
-
-### Published: 12/21/2026 13:09:45 by Maurice Daly
-
-Driver Automation Tool: downloads, extracts and packages OEM driver and BIOS updates (Dell, HP, Lenovo, Microsoft Surface, Acer, Panasonic, Fujitsu) for Configuration Manager and Intune. Run Start-DriverAutomationTool from an elevated PowerShell to open the tool, or Start-DATHeadlessBuild for unattended builds. Settings, logs and downloads are kept in %ProgramData%\Driver Automation Tool.
-
-__Downloads__: 66 | __Repository__: https://github.com/maurice-daly/DriverAutomationTool
-
-## [PureStorage.CBS.AVS](https://www.powershellgallery.com/Packages/PureStorage.CBS.AVS/1.1.506) | 1.1.506
-
-### Published: 12/21/2026 12:51:56 by Pure Storage
-
-Pure Storage FlashArray AVS Plugin.
-
-__Downloads__: 3,670 | __Repository__: https://support.purestorage.com/Pure_Cloud_Block_Store/Azure_VMware_Solution_and_Cloud_Block_Store_Implementation_Guide
-
-## [PSMicrosoftEntraID](https://www.powershellgallery.com/Packages/PSMicrosoftEntraID/2.1.0) | 2.1.0
-
-### Published: 12/21/2026 11:23:54 by Ondrej Kracmar
-
-Administer Microsoft Entra ID from PowerShell over Microsoft Graph: users and guests, groups and their members, administrative units, contacts, devices, organization and Message Center, licence assignment down to individual service plans, batched requests, and incremental (delta) reads with resumable sessions. Returns typed objects rather than raw JSON.
-
-__Downloads__: 0 | __Repository__: https://github.com/ondrejkracmar/PSMicrosoftEntraID
-
-## [UnipharLeaversManagement](https://www.powershellgallery.com/Packages/UnipharLeaversManagement/1.2.0) | 1.2.0
-
-### Published: 12/21/2026 11:01:48 by Uniphar Security Team
-
-Functions for managing employee leavers (disabling accounts, removing access, etc.)
-
-__Downloads__: 338 | __Repository__: 
-
-## [QlikCloudCLI](https://www.powershellgallery.com/Packages/QlikCloudCLI/2.2.6) | 2.2.6
-
-### Published: 12/21/2026 10:58:06 by Marc Collins
-
-Qlik Cloud REST and Engine PowerShell commands generated from the QlikCloud client catalog.
-
-__Downloads__: 0 | __Repository__: https://github.com/Nillth/QlikCloudCLI
-
-## [praxo-core-ps](https://www.powershellgallery.com/Packages/praxo-core-ps/0.18.0) | 0.18.0
-
-### Published: 12/21/2026 09:07:44 by AxisVela
-
-PRAXO-CORE (praxocore) for PowerShell is an embeddable, policy-governed agent execution
-kernel for PowerShell 7.4+ on .NET 8. It wraps the C# PRAXO-CORE agent loop.
-
-Features:
-  - Native PowerShell cmdlets for the agent loop, tools, sessions, and options.
-  - Policy hooks, explicit tool scope, final-argument reauthorization, and
-    human-in-the-loop approve, edit, reject, and respond decisions.
-  - Typed events, memory, checkpoints, context budgets, middleware, JSON Schema,
-    and plugin manifests.
-  - MCP, OpenTelemetry, retriever, delegation, and KELIVELA sandbox helpers over the C# Core.
-  - Deterministic consumer starter with allow/deny checks.
-
-Install:
-  Install-Module praxo-core-ps
-
-Quickstart:
-  $model = New-PraxoStaticModel -Content 'hello'
-  $options = New-PraxoAgentOptions -Model $model
-  $agent = New-PraxoAgent -Options $options
-  $session = New-PraxoSession -Id 'demo'
-  (Invoke-PraxoAgent -Agent $agent -Session $session -Prompt 'hello').Output
-
-Starter (allow/deny):
-  https://github.com/axisvela/praxo-core/tree/main/language/powershell/examples/consumer
-
-Examples:
-  - consumer: published Core runtime with a deterministic model and allow/deny policy checks.
-  - live-model: OpenAI-compatible adapter wired through PRAXO_BASE_URL with a get_time tool.
-  - structured-output: JSON Schema validation with a deterministic valid/invalid check.
-  - mcp: transport-neutral MCP client boundary over a caller-owned transport.
-  - representative-chain: deterministic MCP, policy, delegation, OTel/Harmovela, and edited-denial chain.
-  - advanced-delegation: application-level governance negative checks for delegated child agents.
-  - service: transport-neutral request handler with health, principal, and run cases.
-  - provider-fallback: fallback model after a primary failure, with a deterministic check.
-  - event-sink: lifecycle and tool events through sink composition and filtering.
-  - streaming: delta reconstruction with a deterministic check.
-  - checkpoint: application-owned checkpoint storage with allowlisted payload encoding.
-  - session-checkpoint: multi-turn history save, reload, and continue.
-  - retry: retry transient failures with bounded attempts and a deterministic check.
-  - identity-policy: bind a trusted principal to policy and reject effects before execution.
-  - hitl: approve a write, then edit it to a denied value and verify reauthorization stops the effect.
-  Examples source: https://github.com/axisvela/praxo-core/tree/main/language/powershell/examples
-
-Scenario tutorials:
-  - Windows diagnostics: read-only service and disk checks, native PowerShell commands, scoped tools, and a structured report.
-    https://github.com/axisvela/praxo-core/tree/main/language/powershell/Tutorial/windows-diagnostics
-  - FinOps review: bounded cloud cost review that selects the highest-cost underused resource and drafts a review-only action; no cloud API or termination.
-    https://github.com/axisvela/praxo-core/tree/main/language/powershell/Tutorial/finops-review
-
-Reference applications:
-  - No accepted end-to-end reference application yet.
-    Candidate goals: https://axisvela.github.io/praxo-core/project/roadmap/#reference-application-portfolio
-
-Community:
-  https://github.com/axisvela/praxo-core/discussions
-  https://x.com/axisvela
-  https://www.linkedin.com/company/axisvela/
-
-Limits:
-  - Not a hosted model, identity provider, workflow engine, or production
-    sandbox.
-  - Checkpoints are recovery hints, not transactions; no exactly-once effects.
-  - Provider credentials, retries, and durable state remain application-owned.
-  - The module shares the C# Core; it is not a separate agent-loop runtime.
-
-Documentation:
-  https://axisvela.github.io/praxo-core/languages/powershell/
-
-Source and license (MIT):
-  https://github.com/axisvela/praxo-core
-
-__Downloads__: 0 | __Repository__: https://github.com/axisvela/praxo-core
-
-## [OSDCloud](https://www.powershellgallery.com/Packages/OSDCloud/26.12.20.1) | 26.12.20.1
-
-### Published: 12/21/2026 07:45:46 by David Segura
-
-Recast OSDCloud PowerShell module for Windows deployment automation.
-Provides guided and command-line deployment workflows, operating system and driver catalogs,
-device information, and WinpeStartup automation for Windows PE.
-Supports Windows 11 26H2 deployments on amd64 and arm64 devices.
-
-__Downloads__: 117,370 | __Repository__: https://github.com/RecastSoftware/RecastOSDCloud
-
-## [TaffarelJr.RequiredModules](https://www.powershellgallery.com/Packages/TaffarelJr.RequiredModules/0.1.0) | 0.1.0
-
-### Published: 12/21/2026 07:15:42 by RJ Hollberg
-
-Declares the PowerShell Gallery modules a script needs in a small manifest of its own, then checks them, installs what is missing or too old without a prompt, updates them to the newest version, and imports them, on a developer's machine and in CI alike.
-
-__Downloads__: 0 | __Repository__: https://github.com/TaffarelJr/powershell-modules
-
-## [TaffarelJr.TestRunner](https://www.powershellgallery.com/Packages/TaffarelJr.TestRunner/0.1.0) | 0.1.0
-
-### Published: 12/21/2026 07:12:32 by RJ Hollberg
-
-Runs a folder of PowerShell test files that report through TaffarelJr.TestKit, each in a process of its own and several at once, stops a file that runs too long, and shows every file's result as it ends followed by the totals.
-
-__Downloads__: 0 | __Repository__: https://github.com/TaffarelJr/powershell-modules
-
-## [D365FinOps.DevOnDocker](https://www.powershellgallery.com/Packages/D365FinOps.DevOnDocker/0.4.1) | 0.4.1
-
-### Published: 12/21/2026 04:11:29 by celuxcwb
-
-Local Dynamics 365 Finance & Operations development on Docker: AOS containers matched to your UDE version, from official Microsoft sources only (no Microsoft binaries are redistributed). Alpha.
-
-__Downloads__: 0 | __Repository__: https://github.com/celuxcwb/D365FinOps-DevOnDocker
-
-## [lazyps](https://www.powershellgallery.com/Packages/lazyps/0.2.1) | 0.2.1
-
-### Published: 12/21/2026 01:38:57 by cocoalix
-
-`lazyps` is delivery to you that behavior of lazy-load for PowerShell Modules
-
-__Downloads__: 0 | __Repository__: 
-
-## [TerminalStyles](https://www.powershellgallery.com/Packages/TerminalStyles/0.12.1) | 0.12.1
-
-### Published: 12/21/2026 01:36:07 by Felipe Cremerius
-
-Theme your terminal from PowerShell: 20 bundled color schemes with an arrow-key picker that previews each theme live in your current tab (Enter keeps, Esc reverts). Switch color scheme, cursor, font, opacity, and background image in one command, and install curated coding fonts (JetBrains Mono, Fira Code, Cascadia Code and more) straight from their official sources. Works on Windows Terminal, macOS Terminal.app, iTerm2, and any terminal that supports OSC color sequences -- and can style zsh and bash as well as PowerShell. Runs on PowerShell 7 and Windows PowerShell 5.1, on Windows, macOS, and Linux.
-
-__Downloads__: 77 | __Repository__: https://github.com/fcreme/TerminalStyles
-
-## [PowerShellUniversal.Apps.Cookbook](https://www.powershellgallery.com/Packages/PowerShellUniversal.Apps.Cookbook/1.7.0) | 1.7.0
-
-### Published: 12/21/2026 01:25:43 by Stephen Valdinger
-
-A cookbook app for PowerShell Universal
-
-__Downloads__: 174 | __Repository__: https://github.com/steviecoaster/PowerShellUniversal.Apps.Cookbook
-
-## [CliScrollMenu](https://www.powershellgallery.com/Packages/CliScrollMenu/2.0.1) | 2.0.1
-
-### Published: 12/21/2026 00:47:23 by Thomas Southcott - @hotdog.studio
-
-Easily build and edit CLI menus in Powershell
-
-__Downloads__: 27 | __Repository__: https://github.com/hotdog-Studio/cliScrollMenu
-
-## [PasskeyProviderAAGUIDs](https://www.powershellgallery.com/Packages/PasskeyProviderAAGUIDs/1.0.5) | 1.0.5
-
-### Published: 12/21/2026 00:27:40 by Darren J Robinson
-
-PowerShell Module to enable devops automation of AAGUID management of Passkey Providers. The FIDO2 specification requires each security key vendor to provide an Authenticator Attestation GUID (AAGUID) during registration. An AAGUID is a 128-bit identifier indicating the key type, such as the make and model. Passkey providers on desktop and mobile devices are also expected to provide an AAGUID during registration.
-
-__Downloads__: 355 | __Repository__: https://github.com/darrenjrobinson/PasskeyProviderAAGUIDs
-
-## [elm-toolbox](https://www.powershellgallery.com/Packages/elm-toolbox/1.0.53) | 1.0.53
-
-### Published: 12/20/2026 22:41:46 by Elliott Marter
-
-Elliotts Toolbox
-
-__Downloads__: 276 | __Repository__: 
-
-## [Flynnel](https://www.powershellgallery.com/Packages/Flynnel/0.7.1) | 0.7.1
-
-### Published: 12/20/2026 22:36:54 by Mark Newton
-
-A K-aware, NUMA-aware work-stealing scheduler as PowerShell cmdlets and objects. The host's NUMA topology, CPU facts and cache allocation; job plans that resolve a worker count, a leaf shape and an execution tier for this machine; the worker pool and its spin, split and IO dials; kernels over arrays, files and text that run on the scheduler's own threads; racing, where several implementations start together and the first tolerable answer wins; CPU-plus-GPU hybrid dispatch; the GPU as a shared-memory peer with lanes, waves and resident ops; work stealing across processes through memory-mapped deques; per-host calibration; and the dispatch trace, call sites and occupancy the scheduler measures about itself. Bound directly to Rust with PoWerRuSt (pwrs), Rust bindings for writing PowerShell binary modules in the spirit of PyO3: the cmdlets are the library, not a wrapper over a command line. Anything over many items is taken in one call, because the boundary is a hundred times cheaper amortized than per item. Every cmdlet answers to a shorter name with the Fly prefix. Windows x64 and Linux x64 in one module, on PowerShell 7 and Windows PowerShell 5.1. Source and issues at https://github.com/Variably-Constant/Flynnel; the binding framework at https://github.com/Variably-Constant/PWRS and https://crates.io/crates/PoWerRuSt.
-
-__Downloads__: 0 | __Repository__: https://github.com/Variably-Constant/Flynnel
-
-## [PassGen2](https://www.powershellgallery.com/Packages/PassGen2/1.0.2) | 1.0.2
-
-### Published: 12/20/2026 22:09:49 by Ray Smalley
-
-PassGen2 is a public PowerShell module for generating random passwords, passphrases, and memorable password variants.
-
-__Downloads__: 31 | __Repository__: https://github.com/415-Group/PassGen
-
-## [MyJavaManager](https://www.powershellgallery.com/Packages/MyJavaManager/1.1.0) | 1.1.0
-
-### Published: 12/20/2026 22:06:38 by Maxence Grymonprez
-
-Install, update and switch between Java versions on Windows, from PowerShell.
-
-__Downloads__: 2,438 | __Repository__: https://github.com/VouDoo/MyJavaManager
-
-## [ProjectSteward.Build](https://www.powershellgallery.com/Packages/ProjectSteward.Build/1.0.25) | 1.0.25
-
-### Published: 12/20/2026 21:54:09 by rupus56
-
-The shared build, commit checks and CI steps for projects made from the ProjectSteward template: InvokeBuild tasks for PowerShell and .NET, gitleaks rules and scans, and Office and PDF metadata checks.
-
-__Downloads__: 0 | __Repository__: 
-
-## [PSSupernet](https://www.powershellgallery.com/Packages/PSSupernet/2.0.0) | 2.0.0
-
-### Published: 12/20/2026 21:51:11 by Stewart L
-
-PowerShell module for calculating supernets from subnets
-
-__Downloads__: 0 | __Repository__: https://github.com/1stewart/pssupernet
-
-## [PS.GitHub](https://www.powershellgallery.com/Packages/PS.GitHub/0.5.0) | 0.5.0
-
-### Published: 12/20/2026 21:39:01 by Justin Johns
-
-Portable PowerShell helpers wrapping the gh CLI and GitHub REST API. Targets stateful side-effect mistakes that author-time guidance cannot prevent: temp-body-file hygiene, missing OAuth scopes surfacing as opaque 404s, and tag-object-vs-commit-SHA confusion when pinning GitHub Actions.
-
-__Downloads__: 0 | __Repository__: https://github.com/jjohns-dev/PS.GitHub
-
-## [Testimo](https://www.powershellgallery.com/Packages/Testimo/0.0.96) | 0.0.96
-
-### Published: 12/20/2026 21:28:06 by Przemyslaw Klys
-
-Testimo is Powershell module that tests Active Directory against specific set of tests.
-
-__Downloads__: 133,941 | __Repository__: https://github.com/EvotecIT/Testimo
-
-## [ADEssentials](https://www.powershellgallery.com/Packages/ADEssentials/1.0.8) | 1.0.8
-
-### Published: 12/20/2026 21:23:13 by Przemyslaw Klys
-
-Helper module for Active Directory with lots of useful functions that simplify supporting Active Directory.
-
-__Downloads__: 627,126 | __Repository__: https://github.com/EvotecIT/ADEssentials
-
-## [VimTabCompletion](https://www.powershellgallery.com/Packages/VimTabCompletion/1.4.1) | 1.4.1
-
-### Published: 12/20/2026 21:20:26 by John D. Fisher
-
-Powershell Tab Completion for Vim
-
-__Downloads__: 5,315 | __Repository__: https://github.com/jfishe/VimTabCompletion
-
-## [PSSharedGoods](https://www.powershellgallery.com/Packages/PSSharedGoods/0.0.314) | 0.0.314
-
-### Published: 12/20/2026 21:15:19 by Przemyslaw Klys
-
-Module covering functions that are shared within multiple projects
-
-__Downloads__: 670,687 | __Repository__: https://github.com/EvotecIT/PSSharedGoods
-
-## [AdNoctem.Substrate.PowerShell](https://www.powershellgallery.com/Packages/AdNoctem.Substrate.PowerShell/0.5.4) | 0.5.4
-
-### Published: 12/20/2026 20:55:41 by MVProwess
-
-Reusable Windows administration APIs with PowerShell commands for registry, networking, security, packages, Office and system operations.
-
-__Downloads__: 0 | __Repository__: https://github.com/adnoctem/substrate
-
-## [Vaporup.Wsl](https://www.powershellgallery.com/Packages/Vaporup.Wsl/0.0.3) | 0.0.3
-
-### Published: 12/20/2026 19:13:37 by Sven Wick <sven.wick@gmx.de>
-
-Update all packages in your WSL instances with one command
-
-__Downloads__: 0 | __Repository__: https://codeberg.org/vaporup/powershell-modules
-
-## [adoscope](https://www.powershellgallery.com/Packages/adoscope/0.17.0) | 0.17.0
-
-### Published: 12/20/2026 18:49:12 by Francesco Marotta
-
-Read-only audit of an Azure DevOps Services organization: security, governance, hygiene and cost findings.
-
-__Downloads__: 0 | __Repository__: https://github.com/cescomar/adoscope
-
-## [365TUNE](https://www.powershellgallery.com/Packages/365TUNE/2.4.1) | 2.4.1
-
-### Published: 12/20/2026 18:06:48 by Metawise Consulting LLC
-
-365TUNE Security & Compliance Connector. Grants, checks and removes the access the 365TUNE assessment needs across Azure, Exchange Online, Teams, Microsoft Graph, Security & Compliance, SharePoint Online and Copilot Studio (Dataverse).
-
-__Downloads__: 445 | __Repository__: https://365tune.com/
-
-## [SubEtha](https://www.powershellgallery.com/Packages/SubEtha/0.7.1) | 0.7.1
-
-### Published: 12/20/2026 15:23:26 by Mark Newton
-
-Shared memory between processes, as PowerShell cmdlets and objects. Rings, queues, channels, locks, atomics, counters and shared collections that several processes on one machine read and write at the same time, each backed by a memory-mapped file that outlives the session that made it. A New- cmdlet makes one and an Open- cmdlet attaches to one another process has already made; the object either one returns carries the operations as methods, and Send-SubEthaItem and Receive-SubEthaItem move items through the pipeline. Bytes cross as byte[] pinned in place rather than copied, and a lock or a hold comes back as an object that releases on Release(), Dispose() or collection. Every cmdlet answers to a shorter name with the SE prefix. Bound directly to Rust with PoWerRuSt (pwrs), Rust bindings for writing PowerShell binary modules in the spirit of PyO3: the cmdlets are the library, not a wrapper over a command line. Windows x64, Linux x64 and macOS arm64 in one module, on PowerShell 7 and Windows PowerShell 5.1. Source and issues at https://github.com/Variably-Constant/SubEtha; the binding framework at https://github.com/Variably-Constant/PWRS and https://crates.io/crates/PoWerRuSt.
-
-__Downloads__: 0 | __Repository__: https://github.com/Variably-Constant/SubEtha
-
-## [Terminal-Icons-Fast](https://www.powershellgallery.com/Packages/Terminal-Icons-Fast/1.1.0) | 1.1.0
-
-### Published: 12/20/2026 14:58:02 by Josh Hills
-
-A fork of Terminal-Icons by Brandon Olin that imports several times faster. Adds file and folder icons to the terminal based on name or extension. Use it in place of Terminal-Icons: do not import both.
-
-__Downloads__: 0 | __Repository__: https://github.com/joshuahills/terminal-icons-fast
-
-## [sqmSQLTool](https://www.powershellgallery.com/Packages/sqmSQLTool/1.9.272.0) | 1.9.272.0
-
-### Published: 12/20/2026 11:02:55 by Uwe Janke
-
-SQL Server administration toolkit built on dbatools. Provides reporting, health checks, maintenance automation and security auditing for SQL Server environments.
-
-__Downloads__: 1,727 | __Repository__: https://github.com/JankeUwe/sqmSQLTool
-
-## [TaffarelJr.ProcessInvocation](https://www.powershellgallery.com/Packages/TaffarelJr.ProcessInvocation/0.1.0) | 0.1.0
-
-### Published: 12/20/2026 10:21:20 by RJ Hollberg
-
-Runs external commands such as git with their output captured, optionally with an environment of their own and a time limit, throwing a clear error when one fails or returning the outcome instead, and hides URL credentials and secret values in what a message could leak.
-
-__Downloads__: 0 | __Repository__: https://github.com/TaffarelJr/powershell-modules
-
-## [TaffarelJr.TestKit](https://www.powershellgallery.com/Packages/TaffarelJr.TestKit/0.1.0) | 0.1.0
-
-### Published: 12/20/2026 05:48:25 by RJ Hollberg
-
-A small test kit for PowerShell test files written as plain scripts rather than Pester blocks: assertions that are counted and printed, a pass and fail count that becomes the file's exit code, and a way to skip a file on purpose.
-
-__Downloads__: 0 | __Repository__: https://github.com/TaffarelJr/powershell-modules
-
-## [MSGraphRestAPI](https://www.powershellgallery.com/Packages/MSGraphRestAPI/0.4.0) | 0.4.0
-
-### Published: 12/20/2026 05:45:30 by Andy
-
-Common Microsoft Graph commands (Entra users, groups, devices, Intune and Autopilot devices) built on plain REST calls through MSGraphRequest, without the Microsoft.Graph SDK.
-
-__Downloads__: 0 | __Repository__: https://github.com/andyval/MSGraphRestAPI
-
-## [PwrBuild](https://www.powershellgallery.com/Packages/PwrBuild/2.0.1) | 2.0.1
-
-### Published: 12/20/2026 05:28:38 by Shoji Labs
-
-Dev scripts to deal with build errors
-
-__Downloads__: 0 | __Repository__: https://github.com/shoji-labs/PwrBuild
-
-## [PwrCortex](https://www.powershellgallery.com/Packages/PwrCortex/0.11.0) | 0.11.0
-
-### Published: 12/20/2026 05:04:23 by Shoji Labs
-
-PwrCortex - Agentic LLM swarm engine for PowerShell. Environment-aware, pipeline-native, claude.md-driven.
-
-__Downloads__: 59 | __Repository__: https://github.com/shoji-labs/PwrCortex
-
-## [PwrSearch](https://www.powershellgallery.com/Packages/PwrSearch/1.2.2) | 1.2.2
-
-### Published: 12/20/2026 05:02:31 by Shoji Labs
-
-Fast directory and file search backed by a native SearchDir.dll, plus a go navigation command.
-
-__Downloads__: 28 | __Repository__: https://github.com/shoji-labs/PwrSearch
-
-## [SmbDoctor](https://www.powershellgallery.com/Packages/SmbDoctor/0.1.0) | 0.1.0
-
-### Published: 12/20/2026 01:47:39 by AShakerQA
-
-Read-only NAS and SMB folder diagnostics from Windows integration hosts.
-
-__Downloads__: 0 | __Repository__: https://github.com/AShakerQA/smb-doctor
-
-## [Persist](https://www.powershellgallery.com/Packages/Persist/0.2.0) | 0.2.0
-
-### Published: 12/20/2026 01:40:41 by Riverheart
-
-Persist provides per-user storage contexts and commands for reading, writing, and removing serialized items.
-
-__Downloads__: 0 | __Repository__: https://github.com/RiverHeart/PowershellStuff/tree/main/src/modules/Persist
-
-## [TaffarelJr.Tally](https://www.powershellgallery.com/Packages/TaffarelJr.Tally/0.2.0) | 0.2.0
-
-### Published: 12/20/2026 01:40:20 by RJ Hollberg
-
-Tagged counters for PowerShell scripts: add to the count of each tag you choose, read every count as a name and a value to sort, total, show or hand to another process, or clear them.
-
-__Downloads__: 0 | __Repository__: https://github.com/TaffarelJr/powershell-modules
-
-## [PwrSvg](https://www.powershellgallery.com/Packages/PwrSvg/1.1.1) | 1.1.1
-
-### Published: 12/20/2026 01:17:46 by Shoji Labs
-
-PowerShell module for rendering SVG files to raw image buffers using SkiaSharp, optimized for terminal and pipeline integration.
-
-__Downloads__: 74 | __Repository__: https://github.com/shoji-labs/PwrSvg
-
-## [ADOpsKit](https://www.powershellgallery.com/Packages/ADOpsKit/1.7.0) | 1.7.0
-
-### Published: 12/20/2026 01:16:17 by K Shankar R Karanth
-
-Active Directory and Entra ID operations toolkit - inventory, health checks, audit reports, and replication topology diagrams. No ADWS dependency for core functions; uses LDAP and repadmin.
-
-__Downloads__: 25 | __Repository__: https://github.com/Karanth1992/ADOpsKit
-
-## [pp2](https://www.powershellgallery.com/Packages/pp2/1.2.1) | 1.2.1
-
-### Published: 12/19/2026 23:56:33 by JohnnRen
-
-PowerShell-based service manager for managing background processes with dependency handling, auto-restart, and monitoring. Inspired by pm2.
-
-__Downloads__: 0 | __Repository__: https://github.com/john-walks-slow/pp2
-
-## [TaffarelJr.FileText](https://www.powershellgallery.com/Packages/TaffarelJr.FileText/0.1.1) | 0.1.1
-
-### Published: 12/19/2026 21:51:05 by RJ Hollberg
-
-Reads a text file with its encoding and line ending, and writes text back in the encoding the file already had. Replaces a token in one file, or in the contents and names under a folder.
-
-__Downloads__: 0 | __Repository__: https://github.com/TaffarelJr/powershell-modules
-
-## [TaffarelJr.ConsoleOutput](https://www.powershellgallery.com/Packages/TaffarelJr.ConsoleOutput/0.1.1) | 0.1.1
-
-### Published: 12/19/2026 21:44:33 by RJ Hollberg
-
-Indent-aware console output for PowerShell scripts: banners, headers, name and value lines, progress lines that end with how it went, and status lines such as failure, success and warning.
-
-__Downloads__: 0 | __Repository__: https://github.com/TaffarelJr/powershell-modules
-
-## [PDS](https://www.powershellgallery.com/Packages/PDS/0.26.11) | 0.26.11
-
-### Published: 12/19/2026 21:02:38 by itmvha
-
-Personal Deploy Script
-
-__Downloads__: 932 | __Repository__: 
-
-## [ElektoCronPosh](https://www.powershellgallery.com/Packages/ElektoCronPosh/1.0.0) | 1.0.0
-
-### Published: 12/19/2026 19:41:36 by JP Negri
-
-A small job scheduler for PowerShell, driven by one XML file with cron expressions. One Task Scheduler task or crontab line runs all the jobs, with timeouts, retries, overlap protection, catch-up after downtime, failure notices, run history, daily logs and business-day calendars. Windows and Linux.
-
-__Downloads__: 0 | __Repository__: https://github.com/elekto-com-br/ElektoCronPosh
-
-## [Office365-Scoutnet-synk](https://www.powershellgallery.com/Packages/Office365-Scoutnet-synk/3.2.1) | 3.2.1
-
-### Published: 12/19/2026 18:58:51 by Karl Thorén <karl.thoren@scouterna.se>
-
-Funktioner för att synkronisera Scoutnet med Microsoft 365.
-
-För mer information, se dokumentationen: https://github.com/Scouterna/Office365-Scoutnet-synk/wiki
-
-Uppgradering från tidigare versioner: https://github.com/Scouterna/Office365-Scoutnet-synk/wiki/Ny-version
-
-__Downloads__: 495 | __Repository__: https://github.com/Scouterna/Office365-Scoutnet-synk
-
-## [ImportDotEnv](https://www.powershellgallery.com/Packages/ImportDotEnv/1.0.2) | 1.0.2
-
-### Published: 12/19/2026 18:14:23 by Daniel de Souza
-
-Hierarchical .env file management for PowerShell with directory-aware loading/unloading
-
-__Downloads__: 350 | __Repository__: https://github.com/CosmicDNA/ImportDotEnv
-
-## [ModuleManager](https://www.powershellgallery.com/Packages/ModuleManager/1.2.0) | 1.2.0
-
-### Published: 12/19/2026 17:43:32 by Mark Wragg
-
-Understand and manage your installed PowerShell modules from the command line or a cross-platform terminal UI (modman). See every installed version and where it lives, check for updates in parallel, and update, uninstall or clean up old versions. Dependency-aware: it will not remove versions other modules need (such as those the Az rollup pins), updates dependencies first, and warns when a loaded module is too old. Works with PSResourceGet or PowerShellGet on Windows PowerShell 5.1 and PowerShell 7 on Windows, Linux and macOS.
-
-__Downloads__: 0 | __Repository__: https://github.com/markwragg/PowerShell-ModuleManager
-
-## [Posh-ACME.net46](https://www.powershellgallery.com/Packages/Posh-ACME.net46/4.37.1) | 4.37.1
-
-### Published: 12/19/2026 16:28:51 by Ryan Bolger
-
-ACME protocol client for obtaining certificates using Let''s Encrypt (or other ACME compliant CA)
-This is a custom build intended allow compatibility with .NET 4.6.1. It should not be used with PowerShell Core and you should only attempt to use RSA based key options.
-
-__Downloads__: 7,708 | __Repository__: https://github.com/rmbolger/Posh-ACME
-
-## [Posh-ACME](https://www.powershellgallery.com/Packages/Posh-ACME/4.37.1) | 4.37.1
-
-### Published: 12/19/2026 16:27:30 by Ryan Bolger
-
-ACME protocol client for obtaining certificates using Let's Encrypt (or other ACME compliant CA)
-
-__Downloads__: 3,436,205 | __Repository__: https://github.com/rmbolger/Posh-ACME
-
-## [Bylaw](https://www.powershellgallery.com/Packages/Bylaw/1.4.0) | 1.4.0
-
-### Published: 12/19/2026 15:29:22 by Mark Wragg
-
-A Pester-style PowerShell DSL that compiles desired-state policy descriptions to Azure Policy definition JSON (EPAC-compatible).
-
-__Downloads__: 0 | __Repository__: https://github.com/markwragg/PowerShell-Bylaw
-
-## [WindowsFever](https://www.powershellgallery.com/Packages/WindowsFever/1.3.1) | 1.3.1
-
-### Published: 12/19/2026 15:27:52 by Claudio Spizzi
-
-PowerShell Module with additional custom functions and cmdlets related to Windows.
-
-__Downloads__: 1,299 | __Repository__: https://github.com/claudiospizzi/WindowsFever
-
-## [MSAL.Essentials](https://www.powershellgallery.com/Packages/MSAL.Essentials/1.5.2) | 1.5.2
-
-### Published: 12/19/2026 14:30:15 by Hitboo
-
-Lightweight wrapper around the Microsoft Authentication Library (MSAL.NET) to get Microsoft Entra ID access tokens in Windows PowerShell 5.1 and PowerShell 7.
-
-__Downloads__: 0 | __Repository__: https://github.com/Hitboo/MSAL.Essentials
-
-## [GliderUI.Server.linux-arm64](https://www.powershellgallery.com/Packages/GliderUI.Server.linux-arm64/0.8.0) | 0.8.0
-
-### Published: 12/19/2026 12:04:52 by mdgrs-mei
-
-Server binaries for GliderUI module
-
-__Downloads__: 0 | __Repository__: https://github.com/mdgrs-mei/GliderUI
-
-## [GliderUI.Server.linux-x64](https://www.powershellgallery.com/Packages/GliderUI.Server.linux-x64/0.8.0) | 0.8.0
-
-### Published: 12/19/2026 12:04:43 by mdgrs-mei
-
-Server binaries for GliderUI module
-
-__Downloads__: 0 | __Repository__: https://github.com/mdgrs-mei/GliderUI
-
-## [GliderUI.Server.osx-arm64](https://www.powershellgallery.com/Packages/GliderUI.Server.osx-arm64/0.8.0) | 0.8.0
-
-### Published: 12/19/2026 12:04:34 by mdgrs-mei
-
-Server binaries for GliderUI module
-
-__Downloads__: 0 | __Repository__: https://github.com/mdgrs-mei/GliderUI
-
-## [GliderUI.Server.win-arm64](https://www.powershellgallery.com/Packages/GliderUI.Server.win-arm64/0.8.0) | 0.8.0
-
-### Published: 12/19/2026 12:04:24 by mdgrs-mei
-
-Server binaries for GliderUI module
-
-__Downloads__: 0 | __Repository__: https://github.com/mdgrs-mei/GliderUI
-
-## [GliderUI.Server.win-x64](https://www.powershellgallery.com/Packages/GliderUI.Server.win-x64/0.8.0) | 0.8.0
-
-### Published: 12/19/2026 12:04:15 by mdgrs-mei
-
-Server binaries for GliderUI module
-
-__Downloads__: 0 | __Repository__: https://github.com/mdgrs-mei/GliderUI
-
-*Updated: Tuesday, 22 December 2026 17:16:19 UTC*
+*Updated: Wednesday, 23 December 2026 01:46:50 UTC*
