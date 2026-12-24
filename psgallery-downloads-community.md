@@ -2068,9 +2068,9 @@ The module provides tools to work with Json Web Tokens.
 
 __Downloads__: 1,550,442 | __Repository__: https://github.com/DigitalAXPP/jwtPS
 
-## [SecretManagement.Keeper](https://www.powershellgallery.com/Packages/SecretManagement.Keeper/17.1.2) | 17.1.2
+## [SecretManagement.Keeper](https://www.powershellgallery.com/Packages/SecretManagement.Keeper/18.0.0) | 18.0.0
 
-### Published: 04/08/2026 21:17:54 by Sergey Aldoukhov
+### Published: 12/23/2026 17:31:53 by Sergey Aldoukhov
 
 SecretManagement extension vault for Keeper
 
@@ -2144,4 +2144,4 @@ PowerShell cmdlets for the Google Cloud Platform.
 
 __Downloads__: 1,338,600 | __Repository__: https://github.com/GoogleCloudPlatform/google-cloud-powershell
 
-*Updated: Wednesday, 23 December 2026 16:53:42 UTC*
+*Updated: Thursday, 24 December 2026 01:57:14 UTC*
