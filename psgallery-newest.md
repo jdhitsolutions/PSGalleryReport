@@ -3,6 +3,214 @@
 
 These are the latest 250 modules published to the [PowerShell Gallery](https://powershellgallery.org). The newest modules are listed first. Use `Import-Module` to install them or check the online repository for more information.
 
+## [MSCloudLoginAssistant](https://www.powershellgallery.com/Packages/MSCloudLoginAssistant/1.2.15) | 1.2.15
+
+### Published: 12/28/2026 00:42:54 by Microsoft Corporation
+
+Checks the current status of connections to (and as required, prompts for login to) various Microsoft Cloud platforms.
+
+__Downloads__: 3,036,055 | __Repository__: https://github.com/Microsoft365DSC/MSCloudLoginAssistant
+
+## [Shmuelie.VisualStudio](https://www.powershellgallery.com/Packages/Shmuelie.VisualStudio/0.4.1) | 0.4.1
+
+### Published: 12/28/2026 00:37:07 by Shmueli Englard
+
+Visual Studio discovery, current-session initialization, MSBuild resolution, and nested developer shells for PowerShell.
+
+__Downloads__: 0 | __Repository__: https://github.com/shmuelie/powershell-modules
+
+## [Shmuelie.Copilot](https://www.powershellgallery.com/Packages/Shmuelie.Copilot/0.11.0) | 0.11.0
+
+### Published: 12/28/2026 00:35:56 by Shmueli Englard
+
+GitHub Copilot CLI session, plugin, marketplace, and MCP helpers.
+
+__Downloads__: 0 | __Repository__: https://github.com/shmuelie/powershell-modules
+
+## [Shmuelie.Tui](https://www.powershellgallery.com/Packages/Shmuelie.Tui/0.1.0) | 0.1.0
+
+### Published: 12/28/2026 00:35:12 by Shmueli Englard
+
+Cross-platform zero-dependency VT/ANSI interactive filterable TUI selector for PowerShell 7.4+.
+
+__Downloads__: 0 | __Repository__: https://github.com/shmuelie/powershell-modules
+
+## [Shmuelie.DevTunnel](https://www.powershellgallery.com/Packages/Shmuelie.DevTunnel/0.2.1) | 0.2.1
+
+### Published: 12/28/2026 00:35:09 by Shmueli Englard
+
+PowerShell wrappers for the Microsoft devtunnel CLI.
+
+__Downloads__: 0 | __Repository__: https://github.com/shmuelie/powershell-modules
+
+## [Shmuelie.WinRT](https://www.powershellgallery.com/Packages/Shmuelie.WinRT/0.1.0) | 0.1.0
+
+### Published: 12/28/2026 00:34:14 by Shmueli Englard
+
+Windows-only PowerShell 7.4+ helpers for safely awaiting and converting Windows Runtime (WinRT) asynchronous APIs.
+
+__Downloads__: 0 | __Repository__: https://github.com/shmuelie/powershell-modules
+
+## [Shmuelie.PackageManagement](https://www.powershellgallery.com/Packages/Shmuelie.PackageManagement/0.4.0) | 0.4.0
+
+### Published: 12/28/2026 00:32:33 by Shmueli Englard
+
+Provider-neutral package update orchestration with eight optional integrations, per-target confirmation, and typed outcomes.
+
+__Downloads__: 0 | __Repository__: https://github.com/shmuelie/powershell-modules
+
+## [Shmuelie.Windows](https://www.powershellgallery.com/Packages/Shmuelie.Windows/0.4.1) | 0.4.1
+
+### Published: 12/28/2026 00:32:32 by Shmueli Englard
+
+Windows-only developer utilities: installed applications, Windows Terminal, Windows Performance Recorder, service host processes, and app-installer packages.
+
+__Downloads__: 0 | __Repository__: https://github.com/shmuelie/powershell-modules
+
+## [Shmuelie.DotNet](https://www.powershellgallery.com/Packages/Shmuelie.DotNet/0.3.1) | 0.3.1
+
+### Published: 12/28/2026 00:31:19 by Shmueli Englard
+
+User-local .NET SDK installation and .NET tool management helpers.
+
+__Downloads__: 0 | __Repository__: https://github.com/shmuelie/powershell-modules
+
+## [Shmuelie.Dsc](https://www.powershellgallery.com/Packages/Shmuelie.Dsc/0.5.3) | 0.5.3
+
+### Published: 12/28/2026 00:30:40 by Shmueli Englard
+
+Class-based DSC v3 resources for developer machine setup (directories, file copies, symlinks, PowerShell modules/repositories, VS Code/Visual Studio/Edge/npm/Claude/Copilot/uv/Python/NuGet tooling, Chocolatey, scheduled tasks, local groups, registry JSON) plus dsc CLI wrapper cmdlets with native Write-Progress.
+
+__Downloads__: 0 | __Repository__: https://github.com/shmuelie/powershell-modules
+
+## [Shmuelie.Git](https://www.powershellgallery.com/Packages/Shmuelie.Git/0.13.1) | 0.13.1
+
+### Published: 12/28/2026 00:29:25 by Shmueli Englard
+
+Git repository, worktree, completion, status, and PSReadLine prediction helpers.
+
+__Downloads__: 0 | __Repository__: https://github.com/shmuelie/powershell-modules
+
+## [Shmuelie.Node](https://www.powershellgallery.com/Packages/Shmuelie.Node/0.2.1) | 0.2.1
+
+### Published: 12/28/2026 00:28:52 by Shmueli Englard
+
+Node.js, nvm-windows, npm package, and Azure DevOps npm credential helpers.
+
+__Downloads__: 0 | __Repository__: https://github.com/shmuelie/powershell-modules
+
+## [Shmuelie.Utilities](https://www.powershellgallery.com/Packages/Shmuelie.Utilities/0.9.1) | 0.9.1
+
+### Published: 12/28/2026 00:27:52 by Shmueli Englard
+
+General developer utilities for PowerShell, .NET, Python, VS Code, Windows Terminal, services, and WPR.
+
+__Downloads__: 0 | __Repository__: https://github.com/shmuelie/powershell-modules
+
+## [chplib](https://www.powershellgallery.com/Packages/chplib/0.0.19) | 0.0.19
+
+### Published: 12/28/2026 00:14:30 by chrishenn
+
+Chris Pwsh Lib
+
+__Downloads__: 123 | __Repository__: 
+
+## [SnowflakeTools](https://www.powershellgallery.com/Packages/SnowflakeTools/0.3.1) | 0.3.1
+
+### Published: 12/27/2026 23:42:42 by Wondi Wolde
+
+dbatools-style PowerShell module for managing Snowflake warehouses, clusters, FinOps, and queries via the Snowflake SQL REST API.
+
+__Downloads__: 0 | __Repository__: https://github.com/wondisha/snowflake_ps_tools
+
+## [AdNoctem.Substrate.PowerShell](https://www.powershellgallery.com/Packages/AdNoctem.Substrate.PowerShell/0.5.6) | 0.5.6
+
+### Published: 12/27/2026 23:16:13 by MVProwess
+
+Reusable Windows administration APIs with PowerShell commands for registry, networking, security, packages, Office and system operations.
+
+__Downloads__: 0 | __Repository__: https://github.com/adnoctem/substrate
+
+## [UnmanagedLayersAnalyser](https://www.powershellgallery.com/Packages/UnmanagedLayersAnalyser/2.0.0) | 2.0.0
+
+### Published: 12/27/2026 21:26:31 by PowerThomas
+
+Finds, compares and removes unmanaged layers in Power Platform / Dataverse managed solutions. Guided or in a pipeline, signed in through Azure CLI, without an app registration.
+
+__Downloads__: 0 | __Repository__: https://github.com/PowerThomas/unmanaged-layers-analyser
+
+## [Trex](https://www.powershellgallery.com/Packages/Trex/0.5.0) | 0.5.0
+
+### Published: 12/27/2026 21:06:53 by Mark Newton
+
+TREX (Token Regular EXpression) is a regex-shaped pattern language over typed tokens. The lexer reads the input once into typed tokens and a pattern matches over them: a whole number, word, quoted string, IP address, URL, email address, timestamp, version and 17 more kinds are one atom each, and the whitespace between tokens is never written. A pattern can save a text under a name and require it again later, a balanced bracket group matches whole, and matching does not backtrack. Seventeen property axes measure the input at each position, and a pattern can use most of them as a condition.
+
+__Downloads__: 0 | __Repository__: https://github.com/Variably-Constant/trex
+
+## [PSWriteOffice](https://www.powershellgallery.com/Packages/PSWriteOffice/4.1.0) | 4.1.0
+
+### Published: 12/27/2026 21:05:17 by Przemyslaw Klys
+
+PowerShell document automation for Office, PDF, Project, Access, EPUB, iWork, OneNote, Jupyter notebooks, OpenDocument, email, and text formats. Create, edit, inspect, and convert through OfficeIMO without Microsoft Office installed.
+
+__Downloads__: 158,661 | __Repository__: https://github.com/EvotecIT/OfficeIMO
+
+## [PatchPaladin](https://www.powershellgallery.com/Packages/PatchPaladin/1.0.0) | 1.0.0
+
+### Published: 12/27/2026 20:07:53 by Donna Ryan
+
+Finds and downloads x64 Windows 10, Windows 11 and Windows Server updates for offline image servicing, using the Microsoft Update Catalog and Microsoft CDN as the source of truth. Replaces OSDSUS / OSDUpdate.
+
+__Downloads__: 0 | __Repository__: https://github.com/thenotoriousdrr/PatchPaladin
+
+## [Zstd](https://www.powershellgallery.com/Packages/Zstd/0.3.1) | 0.3.1
+
+### Published: 12/27/2026 19:25:57 by Mark Newton
+
+Zstandard (zstd) compression for PowerShell. PowerShell has no zstd command of its own. .NET 11, under PowerShell 7.7, adds a zstd stream class; Windows PowerShell 5.1 and PowerShell 7.6 have neither. This module adds Compress-Zstd, Expand-Zstd and New-ZstdDictionary. They use libzstd 1.6.0, the reference implementation, which is part of the module. They work with files and with bytes in the pipeline, at levels 1 to 22, with up to 256 worker threads and with trained dictionaries. Every output has a checksum, and -MaxMemory limits the memory that a command uses. Bound directly to Rust with PoWerRuSt (pwrs), Rust bindings for writing PowerShell binary modules in the spirit of PyO3: the cmdlets are the library, not a wrapper over a command line. The module runs on Windows x64 and Arm64, in PowerShell 7.4 or later and in Windows PowerShell 5.1. It does not need the Visual C++ Redistributable. Source and issues: https://github.com/Variably-Constant/Zstd. PoWerRuSt: https://github.com/Variably-Constant/PWRS and https://crates.io/crates/PoWerRuSt.
+
+__Downloads__: 0 | __Repository__: https://github.com/Variably-Constant/Zstd
+
+## [GenXdev.PWA](https://www.powershellgallery.com/Packages/GenXdev.PWA/3.46.0) | 3.46.0
+
+### Published: 12/27/2026 19:14:07 by genXdev
+
+A PowerShell module for creating Progressive Web Applications.
+
+__Downloads__: 0 | __Repository__: https://powershell.genxdev.net/#GenXdev.PWA
+
+## [GenXdev](https://www.powershellgallery.com/Packages/GenXdev/3.46.0) | 3.46.0
+
+### Published: 12/27/2026 19:12:50 by genXdev
+
+An all-in-one PowerShell toolkit combining AI, browser automation, media control, databases, and Windows utilities into one module.
+
+__Downloads__: 883 | __Repository__: https://powershell.genxdev.net/#GenXdev
+
+## [Flynnel](https://www.powershellgallery.com/Packages/Flynnel/0.8.0) | 0.8.0
+
+### Published: 12/27/2026 19:07:28 by Mark Newton
+
+Commands that run work on all the processors of your computer. They calculate with arrays, read and check many files, and search and change text. You give a command a whole array or a list of files in one call, and the command divides the work between the processors. Other commands run functions that you compile to WebAssembly, run programs on a graphics card, calculate with many matrices in one call, send items between runspaces, and show how long the parts of a call took. The commands call the Rust library Flynnel directly. Every command also has a shorter name with the prefix Fly. The module runs on Windows x64 and Linux x64. It needs PowerShell 7.4 or later, or Windows PowerShell 5.1. The documentation is at https://wiki.variablyconstant.com/flynnel/. The source code is at https://github.com/Variably-Constant/Flynnel. The module is made with PoWerRuSt, https://github.com/Variably-Constant/PWRS.
+
+__Downloads__: 0 | __Repository__: https://github.com/Variably-Constant/Flynnel
+
+## [M365DSC.PSDesiredStateConfiguration](https://www.powershellgallery.com/Packages/M365DSC.PSDesiredStateConfiguration/3.1.16) | 3.1.16
+
+### Published: 12/27/2026 18:10:02 by Microsoft Corporation
+
+PowerShell Desired State Configuration
+
+__Downloads__: 0 | __Repository__: https://github.com/Microsoft365DSC/PSDesiredStateConfiguration
+
+## [OSDStage](https://www.powershellgallery.com/Packages/OSDStage/1.1.1) | 1.1.1
+
+### Published: 12/27/2026 17:09:55 by Rory Vossepoel
+
+Stage apps, Windows updates and device configuration in WinPE for execution during SetupComplete before OOBE. Supports OSDCloud integration, repository packages, optional USB caching and deployment reports.
+
+__Downloads__: 0 | __Repository__: https://github.com/roryvossepoel/OSDStage
+
 ## [FogSdk.V2](https://www.powershellgallery.com/Packages/FogSdk.V2/1.0.0) | 1.0.0
 
 ### Published: 12/27/2026 16:13:47 by FOG Project
@@ -51,6 +259,14 @@ PowerShell module (Windows PowerShell 5.1 and PowerShell 7) that treats a missin
 
 __Downloads__: 0 | __Repository__: 
 
+## [ConsoleQR](https://www.powershellgallery.com/Packages/ConsoleQR/1.0.0) | 1.0.0
+
+### Published: 12/27/2026 14:43:51 by saturnus25
+
+Render QR codes offline in the console using pure PowerShell. Includes Spanish and English help.
+
+__Downloads__: 0 | __Repository__: https://github.com/saturnus25/ConsoleQR-PowerShell-Module
+
 ## [MyPSFunctions](https://www.powershellgallery.com/Packages/MyPSFunctions/4.0.0) | 4.0.0
 
 ### Published: 12/27/2026 13:28:52 by John@MyPSFunctions.com
@@ -66,30 +282,6 @@ __Downloads__: 665 | __Repository__:
 Consoles like GPMC and Active Directory Users and Computers for Samba AD and Windows AD, on Windows and Linux (PowerShell 7 and Avalonia): the GPOs of a domain, their links, settings (administrative templates, security settings, preferences), security filtering, backups, recycle bin, templates, drift from their approved version, and an approval workflow built on the rights of the domain; its users, groups and computers, LAPS, password policies, delegation by roles, DNS, DHCP and sites.
 
 __Downloads__: 0 | __Repository__: https://jm2k69.github.io/PSGPOTools/
-
-## [LibPhoneNumber.PWSH](https://www.powershellgallery.com/Packages/LibPhoneNumber.PWSH/0.0.3) | 0.0.3
-
-### Published: 12/27/2026 11:42:26 by Craig Chamberlain
-
-Exposes libphonenumber-csharp package itself ported from google's libphonenumber java package. Includes some helper Cmdlets
-
-__Downloads__: 0 | __Repository__: https://github.com/CraigChamberlain/LibPhoneNumber.PWSH
-
-## [JobSweep](https://www.powershellgallery.com/Packages/JobSweep/2.0.1) | 2.0.1
-
-### Published: 12/27/2026 09:47:11 by Riff Millar
-
-Reads the public job boards employers run themselves (Greenhouse, Lever, Workday, iCIMS, Ashby, SmartRecruiters, Oracle, Taleo and more), screens the postings against your own title, location, pay, degree, clearance and travel rules, and reports only the ones you have not seen before. Also finds employers near you and the job boards they use. Start with Initialize-JobSweep.
-
-__Downloads__: 0 | __Repository__: https://github.com/riffmillar-itadmin/jobsweep
-
-## [EntraAccessAudit](https://www.powershellgallery.com/Packages/EntraAccessAudit/1.6.1) | 1.6.1
-
-### Published: 12/27/2026 09:32:48 by Riff Millar
-
-A read-only audit of who can get into a Microsoft Entra ID tenant and how: privileged roles and PIM, stale and guest accounts, MFA coverage, app credentials and permissions, service accounts, Conditional Access gaps and tenant-wide settings. Reads Microsoft Graph with GET requests and .Read. scopes only, and writes HTML, CSV and JSON reports. Signing in needs Microsoft.Graph.Authentication; evaluating a saved snapshot needs nothing else.
-
-__Downloads__: 0 | __Repository__: https://github.com/riffmillar-itadmin/entra-access-audit
 
 ## [PoSh-oVirt](https://www.powershellgallery.com/Packages/PoSh-oVirt/4.5.5.1570031) | 4.5.5.1570031
 
@@ -131,30 +323,6 @@ PowerShell SDK for Microsoft Graph automation
 
 __Downloads__: 19,153 | __Repository__: https://github.com/adamedx/autographps-sdk
 
-## [Nitpick](https://www.powershellgallery.com/Packages/Nitpick/0.0.3) | 0.0.3
-
-### Published: 12/27/2026 05:22:42 by Riverheart
-
-A module for performing static code analysis and linting in PowerShell.
-
-__Downloads__: 0 | __Repository__: https://github.com/RiverHeart/PowershellStuff/tree/main/src/modules/Nitpick
-
-## [Persist](https://www.powershellgallery.com/Packages/Persist/0.3.0) | 0.3.0
-
-### Published: 12/27/2026 05:11:01 by Riverheart
-
-Persist provides per-user storage contexts and commands for reading, writing, and removing serialized items.
-
-__Downloads__: 0 | __Repository__: https://github.com/RiverHeart/PowershellStuff/tree/main/src/modules/Persist
-
-## [WeBlocker](https://www.powershellgallery.com/Packages/WeBlocker/0.1.0) | 0.1.0
-
-### Published: 12/27/2026 03:43:56 by Kenn
-
-Just Use Other Software Bro...
-
-__Downloads__: 0 | __Repository__: https://github.com/kenn-project/WeBlocker
-
 ## [PSychic](https://www.powershellgallery.com/Packages/PSychic/0.1.0) | 0.1.0
 
 ### Published: 12/27/2026 02:18:29 by Marcus Markiewicz
@@ -170,22 +338,6 @@ __Downloads__: 0 | __Repository__: https://github.com/supermem613/psychic
 Deck makes terminal presentations easy!
 
 __Downloads__: 416 | __Repository__: 
-
-## [Shmuelie.Utilities](https://www.powershellgallery.com/Packages/Shmuelie.Utilities/0.9.0) | 0.9.0
-
-### Published: 12/27/2026 00:11:12 by Shmueli Englard
-
-General developer utilities for PowerShell, .NET, Python, VS Code, Windows Terminal, services, and WPR.
-
-__Downloads__: 0 | __Repository__: https://github.com/shmuelie/powershell-modules
-
-## [Shmuelie.Windows](https://www.powershellgallery.com/Packages/Shmuelie.Windows/0.4.0) | 0.4.0
-
-### Published: 12/27/2026 00:03:27 by Shmueli Englard
-
-Windows-only developer utilities: installed applications, Windows Terminal, Windows Performance Recorder, service host processes, and app-installer packages.
-
-__Downloads__: 0 | __Repository__: https://github.com/shmuelie/powershell-modules
 
 ## [ToolFault](https://www.powershellgallery.com/Packages/ToolFault/0.3.2) | 0.3.2
 
@@ -210,22 +362,6 @@ __Downloads__: 759 | __Repository__: https://github.com/standardbeagle/ps-bash
 Provides a simple way to log to the Windows Event Log from PowerShell scripts.
 
 __Downloads__: 156 | __Repository__: https://github.com/onezeroone-dev/OZOLogger-PowerShell-Module
-
-## [PSCertHelper](https://www.powershellgallery.com/Packages/PSCertHelper/1.0.1) | 1.0.1
-
-### Published: 12/26/2026 22:02:07 by Steven Wight
-
-Read-only certificate inspection and renewal guidance for Windows.
-
-__Downloads__: 0 | __Repository__: https://github.com/SWight-UK/PSCertHelper
-
-## [WoL](https://www.powershellgallery.com/Packages/WoL/26.3.36) | 26.3.36
-
-### Published: 12/26/2026 21:46:50 by Lenzeff (https://github.com/lenzeff)
-
-Wake-on-LAN module: sends magic packets to wake a sleeping device over the network.
-
-__Downloads__: 0 | __Repository__: https://github.com/lenzeff/WoL-PowerShell
 
 ## [ProjectSteward.Build](https://www.powershellgallery.com/Packages/ProjectSteward.Build/1.0.31) | 1.0.31
 
@@ -258,6 +394,14 @@ __Downloads__: 0 | __Repository__: https://github.com/4i8/ClipOut
 A PowerShell module that helps to interface with Glaass Pro.
 
 __Downloads__: 39 | __Repository__: 
+
+## [IntuneGraphKit](https://www.powershellgallery.com/Packages/IntuneGraphKit/0.3.1) | 0.3.1
+
+### Published: 12/26/2026 16:38:28 by Juan Andres Rodriguez
+
+Turn your Microsoft Intune tenant into an interactive relationship graph, and ask your AI why a policy applies through the bundled MCP server. See what applies to a device or user and why, preview a group's blast radius, find broken assignments. Read-only Graph, offline demo, self-contained HTML viewer. Zero write scopes.
+
+__Downloads__: 0 | __Repository__: https://github.com/juandresrodca/IntuneGraph
 
 ## [XurrentHelpers](https://www.powershellgallery.com/Packages/XurrentHelpers/0.9.0) | 0.9.0
 
@@ -361,22 +505,6 @@ DnsClientX is PowerShell module that allows you to query DNS servers for informa
 
 __Downloads__: 946 | __Repository__: https://github.com/EvotecIT/DnsClientX
 
-## [ITOpsKit](https://www.powershellgallery.com/Packages/ITOpsKit/1.0.4) | 1.0.4
-
-### Published: 12/26/2026 12:24:10 by Ahmed Samir
-
-Three read-only Windows checks a support engineer runs first: a machine health snapshot, an event log digest grouped by source, and a pending-reboot test that says which check proved it. No writes, no dependencies, no telemetry. This is the free part of the ITOpsKit packs. The full Windows Maintenance, Active Directory and File Server Access Audit packs are at https://samirwave838.gumroad.com
-
-__Downloads__: 0 | __Repository__: https://samirwave838.gumroad.com/
-
-## [DastaExcelInspector](https://www.powershellgallery.com/Packages/DastaExcelInspector/0.1.0) | 0.1.0
-
-### Published: 12/26/2026 12:21:53 by DASTA GmbH
-
-Check local XLSX exports for hidden sheets, columns, rows and cell notes. Returns per-file counts and incomplete checks. Requires Python 3.10+ and dasta-excel-inspector 0.1.0.
-
-__Downloads__: 0 | __Repository__: https://www.dasta-gmbh.de/en/insights/excel-inspector/#powershell
-
 ## [DA.Library](https://www.powershellgallery.com/Packages/DA.Library/0.0.23) | 0.0.23
 
 ### Published: 12/26/2026 11:25:18 by Michael S. Clark
@@ -384,6 +512,14 @@ __Downloads__: 0 | __Repository__: https://www.dasta-gmbh.de/en/insights/excel-i
 Wrapper and utility library for app and API endpoints for Dundee and Angus College Azure App Services
 
 __Downloads__: 0 | __Repository__: 
+
+## [TheColdWorld.PowerShell.Wslc](https://www.powershellgallery.com/Packages/TheColdWorld.PowerShell.Wslc/1.0.0) | 1.0.0
+
+### Published: 12/26/2026 09:37:07 by TheColdWorld
+
+PowerShell-style session, image, and container commands around the WSLC SDK (Microsoft.WSL.Containers).
+
+__Downloads__: 0 | __Repository__: https://github.com/TheColdWorld/TheColdWorld.PowerShell.Wslc
 
 ## [WindmillClient](https://www.powershellgallery.com/Packages/WindmillClient/1.921.2) | 1.921.2
 
@@ -400,14 +536,6 @@ __Downloads__: 17,324 | __Repository__: https://github.com/windmill-labs/windmil
 A technician-grade toolbox for automation, diagnostics, and enterprise workflows. Invoke-TechAgent now supports OpenAI API key usage for cloud-based inference, allowing operators to leverage the TechAgent workflows without local inference requirements. First time users should start with Get-TechToolboxConfig and Get-ToolboxHelp.
 
 __Downloads__: 173 | __Repository__: https://github.com/dan-damit/TechToolbox
-
-## [PowerShellUniversal.Component.Gantt.Demo](https://www.powershellgallery.com/Packages/PowerShellUniversal.Component.Gantt.Demo/0.1.0) | 0.1.0
-
-### Published: 12/26/2026 06:38:13 by eizedev
-
-Showcase app for PowerShellUniversal.Component.Gantt (docs: https://powershell-universal-components.eize.dev/gantt/demo/): a change in days, a server migration to edit, a rollout in rings and a roadmap, all with generated data.
-
-__Downloads__: 0 | __Repository__: https://powershell-universal-components.eize.dev/gantt/demo/
 
 ## [PowerShellUniversal.Component.Gantt](https://www.powershellgallery.com/Packages/PowerShellUniversal.Component.Gantt/0.1.0) | 0.1.0
 
@@ -441,6 +569,14 @@ Optional synthetic CSV exercise for DataAgent.
 
 __Downloads__: 0 | __Repository__: https://github.com/royashbrook/DataAgent
 
+## [DataAgent](https://www.powershellgallery.com/Packages/DataAgent/0.13.1) | 0.13.1
+
+### Published: 12/25/2026 22:53:52 by Roy Ashbrook
+
+Run a configured source, formatter, and destination using existing PowerShell tools.
+
+__Downloads__: 0 | __Repository__: https://github.com/royashbrook/DataAgent
+
 ## [Jax](https://www.powershellgallery.com/Packages/Jax/0.1.29) | 0.1.29
 
 ### Published: 12/25/2026 21:46:40 by Sergey Novikov <sergey@novik.fr>
@@ -465,13 +601,13 @@ Module that allows to manipulate, parse, format and optimize HTML, JavaScript an
 
 __Downloads__: 244,953 | __Repository__: https://github.com/EvotecIT/HtmlTinkerX
 
-## [PwshAzureFoundry](https://www.powershellgallery.com/Packages/PwshAzureFoundry/0.2.0) | 0.2.0
+## [PowerShellUniversal.Component.Tour](https://www.powershellgallery.com/Packages/PowerShellUniversal.Component.Tour/0.1.0) | 0.1.0
 
-### Published: 12/25/2026 18:57:34 by Olivier Miossec
+### Published: 12/25/2026 18:51:44 by eizedev
 
-Call, list, deploy and locate models on an Azure AI Foundry resource from PowerShell.
+Guided tours for PowerShell Universal apps (docs: https://powershell-universal-components.eize.dev/tour/): steps that explain the page or wait until the reader did them, highlights, hints and a checklist of first steps.
 
-__Downloads__: 0 | __Repository__: https://github.com/omiossec/pwsh-azurefoundry
+__Downloads__: 0 | __Repository__: https://powershell-universal-components.eize.dev/tour/
 
 ## [PSPreworkout](https://www.powershellgallery.com/Packages/PSPreworkout/3.0.0) | 3.0.0
 
@@ -529,6 +665,22 @@ Snapshot every disk (OS and data) of an Azure VM in a few steps, from a window o
 
 __Downloads__: 0 | __Repository__: https://github.com/abdoulayendao007/azure-vm-snapshot
 
+## [PSDataRepository.Formatters.Xlsx](https://www.powershellgallery.com/Packages/PSDataRepository.Formatters.Xlsx/1.1.2) | 1.1.2
+
+### Published: 12/25/2026 09:08:11 by i-System
+
+Microsoft Excel (.xlsx) formatter extension for the PSDataRepository PowerShell module. Delivery package: install it, then run Install-PSDataRepositoryExtension -FromModule PSDataRepository.Formatters.Xlsx.
+
+__Downloads__: 0 | __Repository__: https://github.com/ondrejkracmar/PSDataRepository
+
+## [PSDataRepository.Formatters.Markdown](https://www.powershellgallery.com/Packages/PSDataRepository.Formatters.Markdown/1.0.2) | 1.0.2
+
+### Published: 12/25/2026 09:07:14 by i-System
+
+GitHub-Flavored Markdown (.md) table formatter extension for the PSDataRepository PowerShell module. Delivery package: install it, then run Install-PSDataRepositoryExtension -FromModule PSDataRepository.Formatters.Markdown.
+
+__Downloads__: 0 | __Repository__: https://github.com/ondrejkracmar/PSDataRepository
+
 ## [PSSailpoint](https://www.powershellgallery.com/Packages/PSSailpoint/2.1.110) | 2.1.110
 
 ### Published: 12/25/2026 08:19:35 by Sailpoint Developer Relations
@@ -577,35 +729,11 @@ PSSailpoint.WorkItems - the PowerShell module for SailPoint Identity Security AP
 
 __Downloads__: 9 | __Repository__: 
 
-## [PSSailpoint.UiPlugins](https://www.powershellgallery.com/Packages/PSSailpoint.UiPlugins/2.1.110) | 2.1.110
-
-### Published: 12/25/2026 08:17:59 by OpenAPI Generator Team
-
-PSSailpoint.UiPlugins - the PowerShell module for SailPoint Identity Security API - UI Plugins
-
-__Downloads__: 0 | __Repository__: 
-
-## [PSSailpoint.UiMetadata](https://www.powershellgallery.com/Packages/PSSailpoint.UiMetadata/2.1.110) | 2.1.110
-
-### Published: 12/25/2026 08:17:56 by OpenAPI Generator Team
-
-PSSailpoint.UiMetadata - the PowerShell module for SailPoint Identity Security API - UI Metadata
-
-__Downloads__: 9 | __Repository__: 
-
 ## [PSSailpoint.Triggers](https://www.powershellgallery.com/Packages/PSSailpoint.Triggers/2.1.110) | 2.1.110
 
 ### Published: 12/25/2026 08:17:53 by OpenAPI Generator Team
 
 PSSailpoint.Triggers - the PowerShell module for SailPoint Identity Security API - Triggers
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.Transforms](https://www.powershellgallery.com/Packages/PSSailpoint.Transforms/2.1.110) | 2.1.110
-
-### Published: 12/25/2026 08:17:49 by OpenAPI Generator Team
-
-PSSailpoint.Transforms - the PowerShell module for SailPoint Identity Security API - Transforms
 
 __Downloads__: 9 | __Repository__: 
 
@@ -697,27 +825,19 @@ PSSailpoint.SodPolicies - the PowerShell module for SailPoint Identity Security 
 
 __Downloads__: 9 | __Repository__: 
 
+## [PSSailpoint.SodControls](https://www.powershellgallery.com/Packages/PSSailpoint.SodControls/2.1.110) | 2.1.110
+
+### Published: 12/25/2026 08:17:11 by OpenAPI Generator Team
+
+PSSailpoint.SodControls - the PowerShell module for SailPoint Identity Security API - SOD Controls
+
+__Downloads__: 0 | __Repository__: 
+
 ## [PSSailpoint.SimIntegrations](https://www.powershellgallery.com/Packages/PSSailpoint.SimIntegrations/2.1.110) | 2.1.110
 
 ### Published: 12/25/2026 08:17:08 by OpenAPI Generator Team
 
 PSSailpoint.SimIntegrations - the PowerShell module for SailPoint Identity Security API - SIM Integrations
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.SharedSignalsFrameworkSsf](https://www.powershellgallery.com/Packages/PSSailpoint.SharedSignalsFrameworkSsf/2.1.110) | 2.1.110
-
-### Published: 12/25/2026 08:17:05 by OpenAPI Generator Team
-
-PSSailpoint.SharedSignalsFrameworkSsf - the PowerShell module for SailPoint Identity Security API - Shared Signals Framework (SSF)
-
-__Downloads__: 9 | __Repository__: 
-
-## [PSSailpoint.ServiceDeskIntegration](https://www.powershellgallery.com/Packages/PSSailpoint.ServiceDeskIntegration/2.1.110) | 2.1.110
-
-### Published: 12/25/2026 08:17:01 by OpenAPI Generator Team
-
-PSSailpoint.ServiceDeskIntegration - the PowerShell module for SailPoint Identity Security API - Service Desk Integration
 
 __Downloads__: 9 | __Repository__: 
 
@@ -809,6 +929,14 @@ PSSailpoint.ReminderEscalations - the PowerShell module for SailPoint Identity S
 
 __Downloads__: 0 | __Repository__: 
 
+## [PSSailpoint.PublicMachineIdentities](https://www.powershellgallery.com/Packages/PSSailpoint.PublicMachineIdentities/2.1.110) | 2.1.110
+
+### Published: 12/25/2026 08:16:23 by OpenAPI Generator Team
+
+PSSailpoint.PublicMachineIdentities - the PowerShell module for SailPoint Identity Security API - Public Machine Identities
+
+__Downloads__: 0 | __Repository__: 
+
 ## [PSSailpoint.PublicIdentitiesConfig](https://www.powershellgallery.com/Packages/PSSailpoint.PublicIdentitiesConfig/2.1.110) | 2.1.110
 
 ### Published: 12/25/2026 08:16:19 by OpenAPI Generator Team
@@ -846,6 +974,30 @@ __Downloads__: 9 | __Repository__:
 ### Published: 12/25/2026 08:16:06 by OpenAPI Generator Team
 
 PSSailpoint.PersonalAccessTokens - the PowerShell module for SailPoint Identity Security API - Personal Access Tokens
+
+__Downloads__: 9 | __Repository__: 
+
+## [PSSailpoint.PasswordSyncGroups](https://www.powershellgallery.com/Packages/PSSailpoint.PasswordSyncGroups/2.1.110) | 2.1.110
+
+### Published: 12/25/2026 08:16:03 by OpenAPI Generator Team
+
+PSSailpoint.PasswordSyncGroups - the PowerShell module for SailPoint Identity Security API - Password Sync Groups
+
+__Downloads__: 9 | __Repository__: 
+
+## [PSSailpoint.PasswordPolicies](https://www.powershellgallery.com/Packages/PSSailpoint.PasswordPolicies/2.1.110) | 2.1.110
+
+### Published: 12/25/2026 08:16:00 by OpenAPI Generator Team
+
+PSSailpoint.PasswordPolicies - the PowerShell module for SailPoint Identity Security API - Password Policies
+
+__Downloads__: 9 | __Repository__: 
+
+## [PSSailpoint.PasswordManagement](https://www.powershellgallery.com/Packages/PSSailpoint.PasswordManagement/2.1.110) | 2.1.110
+
+### Published: 12/25/2026 08:15:56 by OpenAPI Generator Team
+
+PSSailpoint.PasswordManagement - the PowerShell module for SailPoint Identity Security API - Password Management
 
 __Downloads__: 9 | __Repository__: 
 
@@ -889,6 +1041,30 @@ PSSailpoint.OauthClients - the PowerShell module for SailPoint Identity Security
 
 __Downloads__: 9 | __Repository__: 
 
+## [PSSailpoint.Notifications](https://www.powershellgallery.com/Packages/PSSailpoint.Notifications/2.1.110) | 2.1.110
+
+### Published: 12/25/2026 08:15:38 by OpenAPI Generator Team
+
+PSSailpoint.Notifications - the PowerShell module for SailPoint Identity Security API - Notifications
+
+__Downloads__: 9 | __Repository__: 
+
+## [PSSailpoint.NonEmployeeLifecycleManagement](https://www.powershellgallery.com/Packages/PSSailpoint.NonEmployeeLifecycleManagement/2.1.110) | 2.1.110
+
+### Published: 12/25/2026 08:15:34 by OpenAPI Generator Team
+
+PSSailpoint.NonEmployeeLifecycleManagement - the PowerShell module for SailPoint Identity Security API - Non-Employee Lifecycle Management
+
+__Downloads__: 9 | __Repository__: 
+
+## [PSSailpoint.MultiHostIntegration](https://www.powershellgallery.com/Packages/PSSailpoint.MultiHostIntegration/2.1.110) | 2.1.110
+
+### Published: 12/25/2026 08:15:31 by OpenAPI Generator Team
+
+PSSailpoint.MultiHostIntegration - the PowerShell module for SailPoint Identity Security API - Multi-Host Integration
+
+__Downloads__: 9 | __Repository__: 
+
 ## [PSSailpoint.MfaConfiguration](https://www.powershellgallery.com/Packages/PSSailpoint.MfaConfiguration/2.1.110) | 2.1.110
 
 ### Published: 12/25/2026 08:15:28 by OpenAPI Generator Team
@@ -929,6 +1105,14 @@ PSSailpoint.MachineMappingMetadata - the PowerShell module for SailPoint Identit
 
 __Downloads__: 0 | __Repository__: 
 
+## [PSSailpoint.MachineIdentityMetadata](https://www.powershellgallery.com/Packages/PSSailpoint.MachineIdentityMetadata/2.1.110) | 2.1.110
+
+### Published: 12/25/2026 08:15:11 by OpenAPI Generator Team
+
+PSSailpoint.MachineIdentityMetadata - the PowerShell module for SailPoint Identity Security API - Machine Identity Metadata
+
+__Downloads__: 0 | __Repository__: 
+
 ## [PSSailpoint.MachineIdentitiesLifecycleActions](https://www.powershellgallery.com/Packages/PSSailpoint.MachineIdentitiesLifecycleActions/2.1.110) | 2.1.110
 
 ### Published: 12/25/2026 08:15:07 by OpenAPI Generator Team
@@ -961,6 +1145,22 @@ PSSailpoint.MachineAccounts - the PowerShell module for SailPoint Identity Secur
 
 __Downloads__: 9 | __Repository__: 
 
+## [PSSailpoint.MachineAccountSubtypes](https://www.powershellgallery.com/Packages/PSSailpoint.MachineAccountSubtypes/2.1.110) | 2.1.110
+
+### Published: 12/25/2026 08:14:55 by OpenAPI Generator Team
+
+PSSailpoint.MachineAccountSubtypes - the PowerShell module for SailPoint Identity Security API - Machine Account Subtypes
+
+__Downloads__: 9 | __Repository__: 
+
+## [PSSailpoint.MachineAccountRecommendation](https://www.powershellgallery.com/Packages/PSSailpoint.MachineAccountRecommendation/2.1.110) | 2.1.110
+
+### Published: 12/25/2026 08:14:52 by OpenAPI Generator Team
+
+PSSailpoint.MachineAccountRecommendation - the PowerShell module for SailPoint Identity Security API - Machine Account Recommendation
+
+__Downloads__: 0 | __Repository__: 
+
 ## [PSSailpoint.MachineAccountMappings](https://www.powershellgallery.com/Packages/PSSailpoint.MachineAccountMappings/2.1.110) | 2.1.110
 
 ### Published: 12/25/2026 08:14:49 by OpenAPI Generator Team
@@ -977,6 +1177,14 @@ PSSailpoint.MachineAccountCreationRequest - the PowerShell module for SailPoint 
 
 __Downloads__: 9 | __Repository__: 
 
+## [PSSailpoint.MachineAccountClassify](https://www.powershellgallery.com/Packages/PSSailpoint.MachineAccountClassify/2.1.110) | 2.1.110
+
+### Published: 12/25/2026 08:14:43 by OpenAPI Generator Team
+
+PSSailpoint.MachineAccountClassify - the PowerShell module for SailPoint Identity Security API - Machine Account Classify
+
+__Downloads__: 9 | __Repository__: 
+
 ## [PSSailpoint.LifecycleStates](https://www.powershellgallery.com/Packages/PSSailpoint.LifecycleStates/2.1.110) | 2.1.110
 
 ### Published: 12/25/2026 08:14:40 by OpenAPI Generator Team
@@ -990,6 +1198,14 @@ __Downloads__: 9 | __Repository__:
 ### Published: 12/25/2026 08:14:36 by OpenAPI Generator Team
 
 PSSailpoint.Launchers - the PowerShell module for SailPoint Identity Security API - Launchers
+
+__Downloads__: 9 | __Repository__: 
+
+## [PSSailpoint.JitActivations](https://www.powershellgallery.com/Packages/PSSailpoint.JitActivations/2.1.110) | 2.1.110
+
+### Published: 12/25/2026 08:14:33 by OpenAPI Generator Team
+
+PSSailpoint.JitActivations - the PowerShell module for SailPoint Identity Security API - JIT Activations
 
 __Downloads__: 9 | __Repository__: 
 
@@ -1016,6 +1232,14 @@ __Downloads__: 9 | __Repository__:
 PSSailpoint.Intelligence - the PowerShell module for SailPoint Identity Security API - Intelligence
 
 __Downloads__: 0 | __Repository__: 
+
+## [PSSailpoint.IdentityProfiles](https://www.powershellgallery.com/Packages/PSSailpoint.IdentityProfiles/2.1.110) | 2.1.110
+
+### Published: 12/25/2026 08:14:19 by OpenAPI Generator Team
+
+PSSailpoint.IdentityProfiles - the PowerShell module for SailPoint Identity Security API - Identity Profiles
+
+__Downloads__: 9 | __Repository__: 
 
 ## [PSSailpoint.IdentityHistory](https://www.powershellgallery.com/Packages/PSSailpoint.IdentityHistory/2.1.110) | 2.1.110
 
@@ -1097,13 +1321,21 @@ PSSailpoint.IaiAccessRequestRecommendations - the PowerShell module for SailPoin
 
 __Downloads__: 9 | __Repository__: 
 
-## [PSSailpoint.HumanAccountRequests](https://www.powershellgallery.com/Packages/PSSailpoint.HumanAccountRequests/2.1.110) | 2.1.110
+## [PSSailpoint.HumanAccountSubtypes](https://www.powershellgallery.com/Packages/PSSailpoint.HumanAccountSubtypes/2.1.110) | 2.1.110
 
-### Published: 12/25/2026 08:13:40 by OpenAPI Generator Team
+### Published: 12/25/2026 08:13:43 by OpenAPI Generator Team
 
-PSSailpoint.HumanAccountRequests - the PowerShell module for SailPoint Identity Security API - Human Account Requests
+PSSailpoint.HumanAccountSubtypes - the PowerShell module for SailPoint Identity Security API - Human Account Subtypes
 
 __Downloads__: 0 | __Repository__: 
+
+## [PSSailpoint.GovernanceGroups](https://www.powershellgallery.com/Packages/PSSailpoint.GovernanceGroups/2.1.110) | 2.1.110
+
+### Published: 12/25/2026 08:13:38 by OpenAPI Generator Team
+
+PSSailpoint.GovernanceGroups - the PowerShell module for SailPoint Identity Security API - Governance Groups
+
+__Downloads__: 9 | __Repository__: 
 
 ## [PSSailpoint.GovCertification](https://www.powershellgallery.com/Packages/PSSailpoint.GovCertification/2.1.110) | 2.1.110
 
@@ -1126,6 +1358,14 @@ __Downloads__: 9 | __Repository__:
 ### Published: 12/25/2026 08:13:29 by OpenAPI Generator Team
 
 PSSailpoint.GenericRequestApprovalConfig - the PowerShell module for SailPoint Identity Security API - Generic Request Approval Config
+
+__Downloads__: 0 | __Repository__: 
+
+## [PSSailpoint.Generic](https://www.powershellgallery.com/Packages/PSSailpoint.Generic/2.1.110) | 2.1.110
+
+### Published: 12/25/2026 08:13:25 by OpenAPI Generator Team
+
+PSSailpoint.Generic - the PowerShell module for SailPoint Identity Security API - Generic
 
 __Downloads__: 0 | __Repository__: 
 
@@ -1169,11 +1409,27 @@ PSSailpoint.DeclassifySource - the PowerShell module for SailPoint Identity Secu
 
 __Downloads__: 9 | __Repository__: 
 
+## [PSSailpoint.DataSegmentation](https://www.powershellgallery.com/Packages/PSSailpoint.DataSegmentation/2.1.110) | 2.1.110
+
+### Published: 12/25/2026 08:13:06 by OpenAPI Generator Team
+
+PSSailpoint.DataSegmentation - the PowerShell module for SailPoint Identity Security API - Data Segmentation
+
+__Downloads__: 9 | __Repository__: 
+
 ## [PSSailpoint.DataAccessSecurity](https://www.powershellgallery.com/Packages/PSSailpoint.DataAccessSecurity/2.1.110) | 2.1.110
 
 ### Published: 12/25/2026 08:13:03 by OpenAPI Generator Team
 
 PSSailpoint.DataAccessSecurity - the PowerShell module for SailPoint Identity Security API - Data Access Security
+
+__Downloads__: 9 | __Repository__: 
+
+## [PSSailpoint.CustomUserLevels](https://www.powershellgallery.com/Packages/PSSailpoint.CustomUserLevels/2.1.110) | 2.1.110
+
+### Published: 12/25/2026 08:12:58 by OpenAPI Generator Team
+
+PSSailpoint.CustomUserLevels - the PowerShell module for SailPoint Identity Security API - Custom User Levels
 
 __Downloads__: 9 | __Repository__: 
 
@@ -1214,6 +1470,14 @@ __Downloads__: 9 | __Repository__:
 ### Published: 12/25/2026 08:12:40 by OpenAPI Generator Team
 
 PSSailpoint.ConnectorRuleManagement - the PowerShell module for SailPoint Identity Security API - Connector Rule Management
+
+__Downloads__: 9 | __Repository__: 
+
+## [PSSailpoint.ConnectorCustomizers](https://www.powershellgallery.com/Packages/PSSailpoint.ConnectorCustomizers/2.1.110) | 2.1.110
+
+### Published: 12/25/2026 08:12:37 by OpenAPI Generator Team
+
+PSSailpoint.ConnectorCustomizers - the PowerShell module for SailPoint Identity Security API - Connector Customizers
 
 __Downloads__: 9 | __Repository__: 
 
@@ -1353,6 +1617,14 @@ PSSailpoint.AccountUsages - the PowerShell module for SailPoint Identity Securit
 
 __Downloads__: 8 | __Repository__: 
 
+## [PSSailpoint.AccountRequestConfig](https://www.powershellgallery.com/Packages/PSSailpoint.AccountRequestConfig/2.1.110) | 2.1.110
+
+### Published: 12/25/2026 08:11:35 by OpenAPI Generator Team
+
+PSSailpoint.AccountRequestConfig - the PowerShell module for SailPoint Identity Security API - Account Request Config
+
+__Downloads__: 0 | __Repository__: 
+
 ## [PSSailpoint.AccountDeletionRequests](https://www.powershellgallery.com/Packages/PSSailpoint.AccountDeletionRequests/2.1.110) | 2.1.110
 
 ### Published: 12/25/2026 08:11:32 by OpenAPI Generator Team
@@ -1456,29 +1728,13 @@ Supports Windows 11 26H2 deployments on amd64 and arm64 devices.
 
 __Downloads__: 117,370 | __Repository__: https://github.com/RecastSoftware/RecastOSDCloud
 
-## [PowerShellUniversal.Component.Media.Demo](https://www.powershellgallery.com/Packages/PowerShellUniversal.Component.Media.Demo/0.1.0) | 0.1.0
+## [PowerShellUniversal.Component.EventCalendar.Demo](https://www.powershellgallery.com/Packages/PowerShellUniversal.Component.EventCalendar.Demo/0.1.2) | 0.1.2
 
-### Published: 12/25/2026 02:02:19 by eizedev
+### Published: 12/25/2026 00:27:34 by eizedev
 
-Showcase app for PowerShellUniversal.Component.Media (docs: https://powershell-universal-components.eize.dev/media/demo/): key figures, carousels, galleries, before and after, and a video, all with drawings that come with the module.
+Showcase app for PowerShellUniversal.Component.EventCalendar (docs: https://powershell-universal-components.eize.dev/eventcalendar/demo/): operations with patch windows, changes and backups, a team calendar and room booking, all with generated data.
 
-__Downloads__: 0 | __Repository__: https://powershell-universal-components.eize.dev/media/demo/
-
-## [GenXdev.PWA](https://www.powershellgallery.com/Packages/GenXdev.PWA/3.45.0) | 3.45.0
-
-### Published: 12/24/2026 23:49:43 by genXdev
-
-A PowerShell module for creating Progressive Web Applications.
-
-__Downloads__: 0 | __Repository__: https://powershell.genxdev.net/#GenXdev.PWA
-
-## [GenXdev](https://www.powershellgallery.com/Packages/GenXdev/3.45.0) | 3.45.0
-
-### Published: 12/24/2026 23:48:28 by genXdev
-
-An all-in-one PowerShell toolkit combining AI, browser automation, media control, databases, and Windows utilities into one module.
-
-__Downloads__: 883 | __Repository__: https://powershell.genxdev.net/#GenXdev
+__Downloads__: 0 | __Repository__: https://powershell-universal-components.eize.dev/eventcalendar/demo/
 
 ## [EzPy](https://www.powershellgallery.com/Packages/EzPy/0.1) | 0.1
 
@@ -1548,6 +1804,14 @@ One local page for your Podman, Docker and Kubernetes apps: start, stop, open, m
 
 __Downloads__: 0 | __Repository__: https://github.com/jahmed-cloud/wharfkey
 
+## [SqlServerCveReport](https://www.powershellgallery.com/Packages/SqlServerCveReport/1.0.1) | 1.0.1
+
+### Published: 12/24/2026 19:19:25 by Louis Tochon
+
+Classifies the SQL Server CVEs of a Patch Tuesday by Microsoft's Exploitability Index and writes an offline HTML report, a CSV and a log.
+
+__Downloads__: 0 | __Repository__: https://github.com/Ltochon/sqlserver-CVE-report
+
 ## [macss-devops](https://www.powershellgallery.com/Packages/macss-devops/10.5.0) | 10.5.0
 
 ### Published: 12/24/2026 18:37:19 by ccisne.dev
@@ -1579,6 +1843,14 @@ __Downloads__: 51 | __Repository__:
 Intune TUI - A terminal UI for Microsoft Intune management via Graph API
 
 __Downloads__: 128 | __Repository__: https://github.com/jorgeasaurus/InTUI
+
+## [OADUC](https://www.powershellgallery.com/Packages/OADUC/0.1.1) | 0.1.1
+
+### Published: 12/24/2026 16:06:09 by JM2K69
+
+OADUC is now part of HGPM: install HGPM instead, this version is the last one. Open Active Directory Users and Computers: a console for Samba AD and Windows AD, on Windows and Linux (PowerShell 7 and Avalonia), for the users, groups, computers and organizational units of a domain, their delegation by roles, LAPS, DNS and DHCP.
+
+__Downloads__: 0 | __Repository__: https://github.com/JM2K69/OADUC
 
 ## [PSDcomTriage](https://www.powershellgallery.com/Packages/PSDcomTriage/1.4.4) | 1.4.4
 
@@ -1620,14 +1892,6 @@ __Downloads__: 0 | __Repository__: https://github.com/SWight-UK/PSExchangeClock
 
 __Downloads__: 51 | __Repository__: https://github.com/neko3cs/PSSQLBulkCopy
 
-## [OSDStage](https://www.powershellgallery.com/Packages/OSDStage/1.1.0) | 1.1.0
-
-### Published: 12/24/2026 07:00:12 by Rory Vossepoel
-
-Stage software and device configuration before OOBE, with built-in integrations, repository packages and optional OSDCloud USB caching.
-
-__Downloads__: 0 | __Repository__: https://github.com/roryvossepoel/OSDStage
-
 ## [AiCodePack](https://www.powershellgallery.com/Packages/AiCodePack/2.1.0) | 2.1.0
 
 ### Published: 12/24/2026 06:29:21 by Roman Koff
@@ -1652,6 +1916,14 @@ DSC composite resource for configuring Microsoft 365
 
 __Downloads__: 19,906 | __Repository__: https://github.com/ykuijs/M365DSC.CompositeResources
 
+## [PSAuthManager](https://www.powershellgallery.com/Packages/PSAuthManager/0.1.0) | 0.1.0
+
+### Published: 12/24/2026 05:21:12 by f0oster
+
+Acquires and renews OAuth 2.0 / OpenID Connect access tokens and stores them, with Active Directory credentials, in a DPAPI-NG SecretManagement vault for unattended Windows automation.
+
+__Downloads__: 0 | __Repository__: https://github.com/f0oster/PSAuthManager
+
 ## [WinGetManifestFetcher](https://www.powershellgallery.com/Packages/WinGetManifestFetcher/1.7.0) | 1.7.0
 
 ### Published: 12/24/2026 02:57:55 by WinGet Manifest Fetcher Contributors
@@ -1675,14 +1947,6 @@ __Downloads__: 0 | __Repository__: https://github.com/maurice-daly/IntuneTrouble
 Takes the grunt work out of PowerShell module development. Scaffolds project structure, Pester test stubs, and GitHub Actions or Azure DevOps CI/CD pipelines with semantic versioning, automated changelogs, and PSGallery publishing -> up and running in minutes.
 
 __Downloads__: 464 | __Repository__: https://github.com/adrian-andersson/ModuleForge
-
-## [Shmuelie.Dsc](https://www.powershellgallery.com/Packages/Shmuelie.Dsc/0.5.2) | 0.5.2
-
-### Published: 12/24/2026 00:26:41 by Shmueli Englard
-
-Class-based DSC v3 resources for developer machine setup (directories, file copies, symlinks, PowerShell modules/repositories, VS Code/Visual Studio/Edge/npm/Claude/Copilot/uv/Python/NuGet tooling, Chocolatey, scheduled tasks, local groups, registry JSON) plus dsc CLI wrapper cmdlets with native Write-Progress.
-
-__Downloads__: 0 | __Repository__: https://github.com/shmuelie/powershell-modules
 
 ## [LibTmux.Workspace](https://www.powershellgallery.com/Packages/LibTmux.Workspace/0.1.2) | 0.1.2
 
@@ -1732,14 +1996,6 @@ Submit stablecoin businesses and products to the stablecoin.hot directory using 
 
 __Downloads__: 0 | __Repository__: https://stablecoin.hot/
 
-## [MSCloudLoginAssistant](https://www.powershellgallery.com/Packages/MSCloudLoginAssistant/1.2.13) | 1.2.13
-
-### Published: 12/23/2026 23:17:29 by Microsoft Corporation
-
-Checks the current status of connections to (and as required, prompts for login to) various Microsoft Cloud platforms.
-
-__Downloads__: 3,036,055 | __Repository__: https://github.com/Microsoft365DSC/MSCloudLoginAssistant
-
 ## [MasterImageCreation](https://www.powershellgallery.com/Packages/MasterImageCreation/2.1.1) | 2.1.1
 
 ### Published: 12/23/2026 22:09:43 by Dan Gentry
@@ -1755,6 +2011,14 @@ __Downloads__: 0 | __Repository__: https://github.com/SeleniumSulfide/MasterImag
 A PowerShell module for cmdlets related to network subnet calculations
 
 __Downloads__: 1,202,424 | __Repository__: https://github.com/markwragg/PowerShell-Subnet
+
+## [PS5-Core](https://www.powershellgallery.com/Packages/PS5-Core/1.2.2) | 1.2.2
+
+### Published: 12/23/2026 21:59:30 by Neuraaak
+
+PS5-Core - PowerShell utilities for Windows PowerShell 5.1: runtime guard, console UI, cryptographic hashing. Cmdlet-first, no external dependency.
+
+__Downloads__: 0 | __Repository__: https://github.com/neuraaak/PS5-Core
 
 ## [RoyalDocument.PowerShell](https://www.powershellgallery.com/Packages/RoyalDocument.PowerShell/26.0.1000.0) | 26.0.1000.0
 
@@ -1829,334 +2093,4 @@ This version of AWS Tools for PowerShell is compatible with Windows PowerShell 5
 
 __Downloads__: 61,150 | __Repository__: https://github.com/aws/aws-tools-for-powershell
 
-## [AWS.Tools.FSx](https://www.powershellgallery.com/Packages/AWS.Tools.FSx/5.0.365) | 5.0.365
-
-### Published: 12/23/2026 20:23:13 by Amazon.com Inc
-
-The FSx module of AWS Tools for PowerShell lets developers and administrators manage Amazon FSx from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).
-The module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.
-This version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.
-
-__Downloads__: 726,091 | __Repository__: https://github.com/aws/aws-tools-for-powershell
-
-## [AWS.Tools.BackupExternal](https://www.powershellgallery.com/Packages/AWS.Tools.BackupExternal/5.0.365) | 5.0.365
-
-### Published: 12/23/2026 20:23:13 by Amazon.com Inc
-
-The BackupExternal module of AWS Tools for PowerShell lets developers and administrators manage AWS Backup External from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).
-The module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.
-This version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.
-
-__Downloads__: 0 | __Repository__: https://github.com/aws/aws-tools-for-powershell
-
-## [AWS.Tools.Imagebuilder](https://www.powershellgallery.com/Packages/AWS.Tools.Imagebuilder/5.0.365) | 5.0.365
-
-### Published: 12/23/2026 20:23:13 by Amazon.com Inc
-
-The Imagebuilder module of AWS Tools for PowerShell lets developers and administrators manage EC2 Image Builder from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).
-The module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.
-This version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.
-
-__Downloads__: 71,831 | __Repository__: https://github.com/aws/aws-tools-for-powershell
-
-## [AWS.Tools.StorageGateway](https://www.powershellgallery.com/Packages/AWS.Tools.StorageGateway/5.0.365) | 5.0.365
-
-### Published: 12/23/2026 20:23:12 by Amazon.com Inc
-
-The StorageGateway module of AWS Tools for PowerShell lets developers and administrators manage AWS Storage Gateway from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).
-The module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.
-This version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.
-
-__Downloads__: 105,708 | __Repository__: https://github.com/aws/aws-tools-for-powershell
-
-## [AWS.Tools.Lightsail](https://www.powershellgallery.com/Packages/AWS.Tools.Lightsail/5.0.365) | 5.0.365
-
-### Published: 12/23/2026 20:23:12 by Amazon.com Inc
-
-The Lightsail module of AWS Tools for PowerShell lets developers and administrators manage Amazon Lightsail from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).
-The module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.
-This version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.
-
-__Downloads__: 53,380 | __Repository__: https://github.com/aws/aws-tools-for-powershell
-
-## [AWS.Tools.IoTThingsGraph](https://www.powershellgallery.com/Packages/AWS.Tools.IoTThingsGraph/5.0.365) | 5.0.365
-
-### Published: 12/23/2026 20:23:12 by Amazon.com Inc
-
-The IoTThingsGraph module of AWS Tools for PowerShell lets developers and administrators manage AWS IoT Things Graph from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).
-The module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.
-This version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.
-
-__Downloads__: 53,958 | __Repository__: https://github.com/aws/aws-tools-for-powershell
-
-## [AWS.Tools.Account](https://www.powershellgallery.com/Packages/AWS.Tools.Account/5.0.365) | 5.0.365
-
-### Published: 12/23/2026 20:23:11 by Amazon.com Inc
-
-The Account module of AWS Tools for PowerShell lets developers and administrators manage AWS Account from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).
-The module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.
-This version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.
-
-__Downloads__: 119,981 | __Repository__: https://github.com/aws/aws-tools-for-powershell
-
-## [AWS.Tools.Budgets](https://www.powershellgallery.com/Packages/AWS.Tools.Budgets/5.0.365) | 5.0.365
-
-### Published: 12/23/2026 20:23:10 by Amazon.com Inc
-
-The Budgets module of AWS Tools for PowerShell lets developers and administrators manage AWS Budgets from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).
-The module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.
-This version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.
-
-__Downloads__: 53,712 | __Repository__: https://github.com/aws/aws-tools-for-powershell
-
-## [AWS.Tools.OpenSearchServerless](https://www.powershellgallery.com/Packages/AWS.Tools.OpenSearchServerless/5.0.365) | 5.0.365
-
-### Published: 12/23/2026 20:23:10 by Amazon.com Inc
-
-The OpenSearchServerless module of AWS Tools for PowerShell lets developers and administrators manage OpenSearch Serverless from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).
-The module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.
-This version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.
-
-__Downloads__: 39,456 | __Repository__: https://github.com/aws/aws-tools-for-powershell
-
-## [AWS.Tools.MediaStore](https://www.powershellgallery.com/Packages/AWS.Tools.MediaStore/5.0.365) | 5.0.365
-
-### Published: 12/23/2026 20:23:10 by Amazon.com Inc
-
-The MediaStore module of AWS Tools for PowerShell lets developers and administrators manage AWS Elemental MediaStore from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).
-The module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.
-This version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.
-
-__Downloads__: 51,129 | __Repository__: https://github.com/aws/aws-tools-for-powershell
-
-## [AWS.Tools.EC2InstanceConnect](https://www.powershellgallery.com/Packages/AWS.Tools.EC2InstanceConnect/5.0.365) | 5.0.365
-
-### Published: 12/23/2026 20:23:10 by Amazon.com Inc
-
-The EC2InstanceConnect module of AWS Tools for PowerShell lets developers and administrators manage AWS EC2 Instance Connect from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).
-The module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.
-This version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.
-
-__Downloads__: 47,715 | __Repository__: https://github.com/aws/aws-tools-for-powershell
-
-## [AWS.Tools.AppRunner](https://www.powershellgallery.com/Packages/AWS.Tools.AppRunner/5.0.365) | 5.0.365
-
-### Published: 12/23/2026 20:23:09 by Amazon.com Inc
-
-The AppRunner module of AWS Tools for PowerShell lets developers and administrators manage AWS App Runner from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).
-The module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.
-This version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.
-
-__Downloads__: 40,569 | __Repository__: https://github.com/aws/aws-tools-for-powershell
-
-## [AWS.Tools.Billing](https://www.powershellgallery.com/Packages/AWS.Tools.Billing/5.0.365) | 5.0.365
-
-### Published: 12/23/2026 20:23:08 by Amazon.com Inc
-
-The Billing module of AWS Tools for PowerShell lets developers and administrators manage AWS Billing from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).
-The module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.
-This version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.
-
-__Downloads__: 13,063 | __Repository__: https://github.com/aws/aws-tools-for-powershell
-
-## [AWS.Tools.SageMaker](https://www.powershellgallery.com/Packages/AWS.Tools.SageMaker/5.0.365) | 5.0.365
-
-### Published: 12/23/2026 20:23:08 by Amazon.com Inc
-
-The SageMaker module of AWS Tools for PowerShell lets developers and administrators manage Amazon SageMaker Service from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).
-The module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.
-This version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.
-
-__Downloads__: 62,703 | __Repository__: https://github.com/aws/aws-tools-for-powershell
-
-## [AWS.Tools.APIPortal](https://www.powershellgallery.com/Packages/AWS.Tools.APIPortal/5.0.365) | 5.0.365
-
-### Published: 12/23/2026 20:23:08 by Amazon.com Inc
-
-The APIPortal module of AWS Tools for PowerShell lets developers and administrators manage APIPortal from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).
-The module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.
-This version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.
-
-__Downloads__: 0 | __Repository__: https://github.com/aws/aws-tools-for-powershell
-
-## [AWS.Tools.Sustainability](https://www.powershellgallery.com/Packages/AWS.Tools.Sustainability/5.0.365) | 5.0.365
-
-### Published: 12/23/2026 20:23:07 by Amazon.com Inc
-
-The Sustainability module of AWS Tools for PowerShell lets developers and administrators manage AWS Sustainability from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).
-The module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.
-This version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.
-
-__Downloads__: 1,090 | __Repository__: https://github.com/aws/aws-tools-for-powershell
-
-## [AWS.Tools.DevOpsAgent](https://www.powershellgallery.com/Packages/AWS.Tools.DevOpsAgent/5.0.365) | 5.0.365
-
-### Published: 12/23/2026 20:23:07 by Amazon.com Inc
-
-The DevOpsAgent module of AWS Tools for PowerShell lets developers and administrators manage AWS DevOps Agent Service from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).
-The module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.
-This version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.
-
-__Downloads__: 1,142 | __Repository__: https://github.com/aws/aws-tools-for-powershell
-
-## [AWS.Tools.Kinesis](https://www.powershellgallery.com/Packages/AWS.Tools.Kinesis/5.0.365) | 5.0.365
-
-### Published: 12/23/2026 20:23:07 by Amazon.com Inc
-
-The Kinesis module of AWS Tools for PowerShell lets developers and administrators manage Amazon Kinesis from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).
-The module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.
-This version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.
-
-__Downloads__: 58,139 | __Repository__: https://github.com/aws/aws-tools-for-powershell
-
-## [AWS.Tools.CodeStarNotifications](https://www.powershellgallery.com/Packages/AWS.Tools.CodeStarNotifications/5.0.365) | 5.0.365
-
-### Published: 12/23/2026 20:23:06 by Amazon.com Inc
-
-The CodeStarNotifications module of AWS Tools for PowerShell lets developers and administrators manage AWS CodeStar Notifications from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).
-The module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.
-This version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.
-
-__Downloads__: 61,134 | __Repository__: https://github.com/aws/aws-tools-for-powershell
-
-## [AWS.Tools.Route53Domains](https://www.powershellgallery.com/Packages/AWS.Tools.Route53Domains/5.0.365) | 5.0.365
-
-### Published: 12/23/2026 20:23:06 by Amazon.com Inc
-
-The Route53Domains module of AWS Tools for PowerShell lets developers and administrators manage Amazon Route 53 Domains from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).
-The module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.
-This version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.
-
-__Downloads__: 118,918 | __Repository__: https://github.com/aws/aws-tools-for-powershell
-
-## [AWS.Tools.AgentRegistry](https://www.powershellgallery.com/Packages/AWS.Tools.AgentRegistry/5.0.365) | 5.0.365
-
-### Published: 12/23/2026 20:23:05 by Amazon.com Inc
-
-The AgentRegistry module of AWS Tools for PowerShell lets developers and administrators manage Agent Registry from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).
-The module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.
-This version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.
-
-__Downloads__: 0 | __Repository__: https://github.com/aws/aws-tools-for-powershell
-
-## [AWS.Tools.ApplicationCostProfiler](https://www.powershellgallery.com/Packages/AWS.Tools.ApplicationCostProfiler/5.0.365) | 5.0.365
-
-### Published: 12/23/2026 20:23:05 by Amazon.com Inc
-
-The ApplicationCostProfiler module of AWS Tools for PowerShell lets developers and administrators manage Amazon ApplicationCostProfiler from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).
-The module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.
-This version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.
-
-__Downloads__: 43,292 | __Repository__: https://github.com/aws/aws-tools-for-powershell
-
-## [AWS.Tools.SimpleEmailV2](https://www.powershellgallery.com/Packages/AWS.Tools.SimpleEmailV2/5.0.365) | 5.0.365
-
-### Published: 12/23/2026 20:23:04 by Amazon.com Inc
-
-The SimpleEmailV2 module of AWS Tools for PowerShell lets developers and administrators manage Amazon Simple Email Service from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).
-The module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.
-This version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.
-
-__Downloads__: 286,108 | __Repository__: https://github.com/aws/aws-tools-for-powershell
-
-## [AWS.Tools.CostAndUsageReport](https://www.powershellgallery.com/Packages/AWS.Tools.CostAndUsageReport/5.0.365) | 5.0.365
-
-### Published: 12/23/2026 20:23:04 by Amazon.com Inc
-
-The CostAndUsageReport module of AWS Tools for PowerShell lets developers and administrators manage AWS Cost and Usage Report from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).
-The module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.
-This version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.
-
-__Downloads__: 59,015 | __Repository__: https://github.com/aws/aws-tools-for-powershell
-
-## [AWS.Tools.AppConfigData](https://www.powershellgallery.com/Packages/AWS.Tools.AppConfigData/5.0.365) | 5.0.365
-
-### Published: 12/23/2026 20:23:04 by Amazon.com Inc
-
-The AppConfigData module of AWS Tools for PowerShell lets developers and administrators manage AWS AppConfig Data from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).
-The module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.
-This version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.
-
-__Downloads__: 312,047 | __Repository__: https://github.com/aws/aws-tools-for-powershell
-
-## [AWS.Tools.CodeConnections](https://www.powershellgallery.com/Packages/AWS.Tools.CodeConnections/5.0.365) | 5.0.365
-
-### Published: 12/23/2026 20:23:03 by Amazon.com Inc
-
-The CodeConnections module of AWS Tools for PowerShell lets developers and administrators manage AWS CodeConnections from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).
-The module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.
-This version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.
-
-__Downloads__: 18,025 | __Repository__: https://github.com/aws/aws-tools-for-powershell
-
-## [AWS.Tools.ElasticLoadBalancingV2](https://www.powershellgallery.com/Packages/AWS.Tools.ElasticLoadBalancingV2/5.0.365) | 5.0.365
-
-### Published: 12/23/2026 20:23:03 by Amazon.com Inc
-
-The ElasticLoadBalancingV2 module of AWS Tools for PowerShell lets developers and administrators manage Elastic Load Balancing from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).
-The module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.
-This version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.
-
-__Downloads__: 966,457 | __Repository__: https://github.com/aws/aws-tools-for-powershell
-
-## [AWS.Tools.XRay](https://www.powershellgallery.com/Packages/AWS.Tools.XRay/5.0.365) | 5.0.365
-
-### Published: 12/23/2026 20:23:02 by Amazon.com Inc
-
-The XRay module of AWS Tools for PowerShell lets developers and administrators manage AWS X-Ray from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).
-The module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.
-This version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.
-
-__Downloads__: 63,468 | __Repository__: https://github.com/aws/aws-tools-for-powershell
-
-## [AWS.Tools.AbuseSignal](https://www.powershellgallery.com/Packages/AWS.Tools.AbuseSignal/5.0.365) | 5.0.365
-
-### Published: 12/23/2026 20:23:02 by Amazon.com Inc
-
-The AbuseSignal module of AWS Tools for PowerShell lets developers and administrators manage AWS Abuse Signal API from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).
-The module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.
-This version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.
-
-__Downloads__: 0 | __Repository__: https://github.com/aws/aws-tools-for-powershell
-
-## [AWS.Tools.IoTWireless](https://www.powershellgallery.com/Packages/AWS.Tools.IoTWireless/5.0.365) | 5.0.365
-
-### Published: 12/23/2026 20:23:01 by Amazon.com Inc
-
-The IoTWireless module of AWS Tools for PowerShell lets developers and administrators manage AWS IoT Wireless from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).
-The module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.
-This version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.
-
-__Downloads__: 50,275 | __Repository__: https://github.com/aws/aws-tools-for-powershell
-
-## [AWS.Tools.QuickSight](https://www.powershellgallery.com/Packages/AWS.Tools.QuickSight/5.0.365) | 5.0.365
-
-### Published: 12/23/2026 20:23:01 by Amazon.com Inc
-
-The QuickSight module of AWS Tools for PowerShell lets developers and administrators manage Amazon QuickSight from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).
-The module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.
-This version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.
-
-__Downloads__: 66,913 | __Repository__: https://github.com/aws/aws-tools-for-powershell
-
-## [AWS.Tools.S3Vectors](https://www.powershellgallery.com/Packages/AWS.Tools.S3Vectors/5.0.365) | 5.0.365
-
-### Published: 12/23/2026 20:23:01 by Amazon.com Inc
-
-The S3Vectors module of AWS Tools for PowerShell lets developers and administrators manage Amazon S3 Vectors from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).
-The module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.
-This version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.
-
-__Downloads__: 14,882 | __Repository__: https://github.com/aws/aws-tools-for-powershell
-
-## [AWS.Tools.APIGateway](https://www.powershellgallery.com/Packages/AWS.Tools.APIGateway/5.0.365) | 5.0.365
-
-### Published: 12/23/2026 20:23:00 by Amazon.com Inc
-
-The APIGateway module of AWS Tools for PowerShell lets developers and administrators manage Amazon API Gateway from the PowerShell scripting environment. In order to manage each AWS service, install the corresponding module (e.g. AWS.Tools.EC2, AWS.Tools.S3...).
-The module AWS.Tools.Installer (https://www.powershellgallery.com/packages/AWS.Tools.Installer/) makes it easier to install, update and uninstall the AWS.Tools modules.
-This version of AWS Tools for PowerShell is compatible with Windows PowerShell 5.1+ and PowerShell Core 6+ on Windows, Linux and macOS. When running on Windows PowerShell, .NET Framework 4.7.2 or newer is required. Alternative modules AWSPowerShell.NetCore and AWSPowerShell, provide support for all AWS services from a single module and also support older versions of Windows PowerShell and .NET Framework.
-
-__Downloads__: 98,559 | __Repository__: https://github.com/aws/aws-tools-for-powershell
-
-*Updated: Sunday, 27 December 2026 16:39:23 UTC*
+*Updated: Monday, 28 December 2026 01:44:08 UTC*
