@@ -1625,9 +1625,9 @@ Build and test automation in PowerShell
 
 __Downloads__: 2,999,721 | __Repository__: https://github.com/nightroman/Invoke-Build
 
-## [DSCParser](https://www.powershellgallery.com/Packages/DSCParser/3.1.0.9) | 3.1.0.9
+## [DSCParser](https://www.powershellgallery.com/Packages/DSCParser/3.1.0.10) | 3.1.0.10
 
-### Published: 12/10/2026 17:25:20 by Microsoft365DSC Team
+### Published: 12/30/2026 00:48:31 by Microsoft365DSC Team
 
 This module allows for the parsing of a DSC Configuration script into PSObject for analysis
 
@@ -2144,4 +2144,4 @@ PowerShell cmdlets for the Google Cloud Platform.
 
 __Downloads__: 1,338,600 | __Repository__: https://github.com/GoogleCloudPlatform/google-cloud-powershell
 
-*Updated: Tuesday, 29 December 2026 17:33:48 UTC*
+*Updated: Wednesday, 30 December 2026 02:16:19 UTC*

@@ -1,6 +1,6 @@
 This is a list of approximately 6500 unique tags found in the PowerShell Gallery. However, do not assume this is an authoritative or definitive list. Best efforts have been made to parse tags but tag definitions are not consistent across all published modules.
 
-Updated: Tuesday, 29 December 2026 17:33:51 UTC
+Updated: Wednesday, 30 December 2026 02:16:23 UTC
 
 .bat
 .env
@@ -51,6 +51,7 @@ Updated: Tuesday, 29 December 2026 17:33:51 UTC
 26-bit
 2fa
 300
+3270
 365
 365tune
 36867
@@ -90,6 +91,7 @@ abakion
 abc
 abc_testing
 abe
+abliteration
 abm
 about
 abr
@@ -103,6 +105,7 @@ acceptance-rate
 access
 access-control
 access-points
+access-policies
 access-request
 accesscontrol
 accesscontroldsc
@@ -129,6 +132,7 @@ acer
 ack
 acknowledge
 acl
+acm
 acme
 acmesharp
 acmesharp_ext
@@ -171,7 +175,6 @@ activenetworkstationservice
 activerecord
 activeresponse
 activesession
-activethreatresponse
 activiti
 activities
 activity
@@ -236,6 +239,7 @@ adgroupmembers
 adgroups
 adidns
 adif
+adk
 adlds
 adm
 admf
@@ -250,7 +254,7 @@ administrative
 administrativeunit
 administrativeuser
 administrator
-administrators
+adminsettings
 admintools
 adml
 admonition
@@ -290,6 +294,7 @@ adversaryemulation
 advice
 advisor
 adwords
+adws
 adx
 adxingestion
 ae
@@ -307,12 +312,14 @@ affinity-crm
 after-effects
 aftereffects
 ag
+agency
 agenda
 agent
 agent-framework
 agent-governance
 agent-management
 agentic
+agenticoperatingmodel
 agentplugin
 agents
 aggregate
@@ -333,10 +340,10 @@ ai-development
 ai-governance
 ai-native
 ai-server
+ai-w
 ai-workflow
 ai21
 ai21labs
-aiagents
 aianomalydetection
 aiapplications
 aiautomation
@@ -347,7 +354,6 @@ aider
 aidocument
 aiff
 aifoundry
-aiinfraoptimization
 aiintegration
 ailanguage
 aim
@@ -358,6 +364,7 @@ aipscanner
 aircall
 airpower
 airpwr
+airquality
 airtable
 ais
 aispeech
@@ -399,18 +406,21 @@ alignment
 alive
 all
 alletra
-allowlist
 alloydb
 alm
 almrangers
 alpha
 alphafs
 alpine
+also
+alsocloudmarketplace
+alsomarketplace
 alt3
 alter
 alteryx
 alto
 always-on
+alwaysencrypted
 alwayson
 alwaysontop
 alwaysonvpn
@@ -459,7 +469,6 @@ anker
 annotated
 announcement
 announcementsservice
-anomaly
 anonymize
 anonymous
 anova
@@ -477,6 +486,7 @@ ansicolors
 ansistyle
 anssi
 anthropic
+anthropomorphism
 anti-malware
 antigravity
 antimalware
@@ -497,6 +507,7 @@ aovpn psmodule
 apache
 apache_maven
 apachekafka
+apex
 apexlegends
 api
 api-client
@@ -531,12 +542,10 @@ app-v
 app-volumes
 app.config
 appattach
-appcache
 appclusive
 appcmd
 appcomplianceautomation
 appconfiguration
-appcontrol
 appdata
 appdeploy
 appdeployment
@@ -555,13 +564,12 @@ appleevents
 applescript
 applescript_bridge
 applesilicon
+applianceaccess
 application
 application-control
 application-management
 application-pool
 application-transformer
-applicationcache
-applicationdeployment
 applicationenhancer
 applicationgateway
 applicationgrid
@@ -569,14 +577,12 @@ applicationhost.config
 applicationinsights
 applicationmigration
 applicationmonitor
-applicationpackaging
 applications
 applicationusage
 applocker
 apply
 appmgmtcontrol
 apponly
-apppackaging
 apppool
 appr
 appraiser
@@ -636,6 +642,7 @@ arg
 argcomplete
 argocd
 argument
+argument-completer
 argumentcompleter
 arguments
 ari
@@ -643,7 +650,6 @@ arizeai
 arm
 arm-json
 arm-templates
-arm64
 armor
 armtemplate
 armtemplates
@@ -677,7 +683,6 @@ asciicast
 asciidoc
 asciinema
 asdatabase
-ashby
 asigra
 asjob
 ask-gpt
@@ -775,6 +780,7 @@ aumid
 australia
 aut
 auth
+auth-log
 auth0
 authenticate
 authentication
@@ -782,7 +788,6 @@ authenticationcertificate
 authenticationcontext
 authenticationstrength
 authenticode
-authentik
 authn
 author
 authoring
@@ -842,7 +847,6 @@ autosuggestions
 autotask
 autotaskapi
 autotaskpsa
-autotouch
 autotyper
 autounattend
 autoupdate
@@ -885,6 +889,7 @@ aws-vault
 aws.tools.powershell
 awsbedrock
 awscli
+awsconfig
 awspricelist
 awx
 axapta
@@ -903,7 +908,6 @@ az.stackhci
 azaitranslate
 azautomation
 azcli
-azcmagent
 azcompute
 azcopy
 azd
@@ -928,13 +932,12 @@ azsql
 azstackhci
 azstate
 azsubnet
-aztableapi
-aztec
 aztools
 azts
 azuead
 azure
 azure_ad
+azure_config_dir
 azure_security
 azure-adx
 azure-arc
@@ -947,6 +950,7 @@ azure-forensics
 azure-functions
 azure-local
 azure-pipelines
+azure-resource-graph
 azure-ssis
 azure-stack-hci
 azureactivedirectory
@@ -1012,6 +1016,7 @@ azurepipelines
 azurepolicy
 azurepowershell
 azurequeue
+azurerbac
 azurerepos
 azureresourceinventory
 azureresourcemanager
@@ -1048,7 +1053,6 @@ azurevm
 azurevpn
 azvm
 b2
-b2b
 back
 backblaze
 backconnection
@@ -1062,8 +1066,8 @@ backlog
 backoff
 backup
 backup_validation
+backupencryption
 badge
-balloon
 bamboo
 bamboohr
 banana
@@ -1146,6 +1150,7 @@ best-practice
 best-practices
 bestpractice
 bestpractices
+beta
 bettercredentials
 betting
 bfd
@@ -1164,6 +1169,7 @@ bigcommerce
 bigeval
 bigfix
 bigquery
+bigredprof
 bikeshed
 billing
 billingbenefits
@@ -1180,7 +1186,6 @@ bindings
 bing
 bingmap
 bingmaps
-binlog
 binomial
 bios
 bios_settings
@@ -1213,6 +1218,7 @@ blaze
 blazor
 ble.sh
 bleepingcomputer
+bleucloud
 blinking-text
 blob
 blobstorage
@@ -1246,6 +1252,7 @@ bmc
 bms
 bnm
 boards
+bodycomposition
 bofh
 boilerplate
 boinc
@@ -1284,6 +1291,7 @@ bounty
 box
 boyles
 bpmn
+bprt
 brainy
 branch
 branch-rename
@@ -1337,20 +1345,19 @@ bssid
 bsvn
 btdf
 btm
-btmp
 btop
 bubbletea
 bubbsy
 bucket
 buddhist
 budget
-bufferbloat
 bugbounty
 bugzilla
 build
 build-log
 build-scripts
 build-test-publish
+build-vs-buy
 buildautomation
 builddefinition
 builder
@@ -1367,6 +1374,7 @@ buildtool
 builtin
 bulk
 bulkcopy
+bulkenrollment
 bulkoperations
 bulletin
 bullhorn
@@ -1387,11 +1395,12 @@ businesshours
 businessobjects
 businessrulesengine
 businesstime
+buying-signals
 bxor
 bydesign
 byexample
 byka
-byond
+bynarypsmodule
 bypass
 byte
 bytearray
@@ -1405,12 +1414,13 @@ c++
 c2r
 ca
 caa
-cab
 cache
 cache-poisoning
 cachedroles
 cacherecovery
 caching
+cadence
+caesar
 caf
 caffeinate
 caffeine
@@ -1426,7 +1436,6 @@ callqueue
 cam
 camera
 cameras
-camp
 campaign
 camtasia
 canarie
@@ -1460,7 +1469,6 @@ card
 cards
 cardwirth
 careers
-carejobs
 careport
 cares
 cargo
@@ -1477,6 +1485,7 @@ catalyst
 catapult
 category
 catesta
+catimage
 cats
 catty
 cavium
@@ -1490,6 +1499,7 @@ cchoco
 cchocoex
 cci
 ccm
+ccpa
 cd
 cd_path
 cd-
@@ -1522,6 +1532,7 @@ centra
 central
 central-management
 centralcredentialprovider
+centralmanagement
 centrastage
 centreon
 centreon.com
@@ -1554,10 +1565,10 @@ cgm
 ch9
 change
 changeanalysis
-changecontrol
 changeemail
 changelog
 changemanagement
+changes
 changesafety
 changetracking
 channel
@@ -1603,6 +1614,8 @@ chefconf2016
 chenxizhang
 cherrypy
 cherwell
+chess
+chess.com
 chfs
 chi
 china
@@ -1613,7 +1626,6 @@ choco-bear
 chocobear
 chocolatey
 choice
-chokidar
 choose_file
 choose_file_name
 choose_folder
@@ -1679,7 +1691,6 @@ cix
 cjk
 clack
 claims
-clairic
 class
 classdependency
 classes
@@ -1698,7 +1709,6 @@ cldr
 clean
 clean-architecture
 clean-up
-cleanarchitecture
 cleanmgr
 cleanup
 cleanup-orphans
@@ -1709,6 +1719,7 @@ clef
 cli
 cli-menu
 cli-menu-helpers
+clicker
 clickfix
 clickonce
 clicktodo
@@ -1781,7 +1792,6 @@ cloudfoundation
 cloudfront
 cloudgovernance
 cloudguard
-cloudhealth
 cloudhsm
 cloudinairy
 cloudinit
@@ -1792,7 +1802,6 @@ cloudmigration
 cloudmigrations
 cloudml
 cloudpc
-cloudprint
 cloudsecurity
 cloudservice
 cloudshell
@@ -1800,7 +1809,6 @@ cloudstack
 cloudstorage
 cloudsync
 clr
-clsid
 clueser
 cluster
 clusterhealth
@@ -1833,7 +1841,6 @@ cmsmessage
 cmtrace
 cmwt
 cnc
-cng
 cnn
 cnpc
 cns
@@ -1851,6 +1858,7 @@ code-page
 code-quality
 code-reuse
 code-snippets
+code128
 code365
 codeagent
 codeanalysis
@@ -1869,6 +1877,7 @@ codegeneration
 codegenerator
 codellama
 codepoint
+codequality
 codereview
 codes
 codesign
@@ -1886,7 +1895,6 @@ coinbase
 coinflip
 coinlore
 coinmarketcap
-collaboration
 collatordso
 collatz
 collection
@@ -1898,6 +1906,7 @@ color-hex
 color-rgb
 color-scheme
 color-show
+color-theme
 colorcode
 colored
 colorful
@@ -1915,7 +1924,6 @@ colour
 column
 columns
 com
-com-hijack
 combination
 combinations
 combine
@@ -1938,14 +1946,11 @@ commands
 commandsandresource
 commence
 comment
-commentbasedhelp
 comments
 commerce
-commfort
 commit
 commit-analysis
 commits
-commodities
 common
 common-data-service
 commondataservice
@@ -1965,6 +1970,7 @@ compile
 compiler
 complete
 completer
+completeractions
 completion
 completionresult
 completions
@@ -2007,6 +2013,7 @@ concurrent
 conda
 condition
 conditional
+conditional-access
 conditionalaccess
 conditions
 conduit
@@ -2017,7 +2024,6 @@ config
 configapi
 configascode
 configdata
-configdrift
 configkey
 configmap
 configmgr
@@ -2034,9 +2040,11 @@ configurationmonitoring
 configurationprofile
 configurations
 configure
+conflict
 confluence
 confluent
 conjecture
+conjur
 connect
 connect-dtcmsite
 connect-exchangeonprem
@@ -2057,6 +2065,7 @@ connections
 connectionsmanager
 connectionstring
 connectivity
+connectivityvalidation
 connectmq
 connector
 connectorcmd
@@ -2077,6 +2086,7 @@ consoleui
 consumer
 consumption
 contact
+contact-data
 contactcenter
 contacts
 container
@@ -2116,6 +2126,7 @@ controlup
 convention
 conventional
 conventional-commits
+conventionalcommits
 convereter
 converged_data_management
 conversational
@@ -2174,6 +2185,7 @@ cos
 cosmos
 cosmosdb
 cost
+cost-comparison
 cost-management
 costad
 costmanagement
@@ -2183,6 +2195,8 @@ couchbase
 couchdb
 couchpotato
 count
+count-lines-of-code
+count-loc
 countdown
 counter
 countries
@@ -2201,6 +2215,7 @@ cpmf-uips
 cpp
 cppa
 cppm
+cpra
 cpu
 cpuid
 cpuid-information
@@ -2231,7 +2246,6 @@ credential-file
 credential-files
 credential-guard
 credential-manager
-credential-protection
 credentiallocker
 credentialmanagement
 credentialmanager
@@ -2242,6 +2256,7 @@ credentialsmanager
 credentialstore
 credentialtheaf
 credentialutility
+credits
 credman
 credmanager
 crescendo
@@ -2270,9 +2285,11 @@ crossplatform
 crossplatformdevelopment
 crossroads
 crowdstrike
+crt
 crt.sh
 crud
 crx
+cryptanalysis
 crypto
 crypto-currency
 cryptobase
@@ -2300,7 +2317,6 @@ ctf
 ctglobal
 ctl
 ctrl+c
-cts
 ctx
 ctype
 cu
@@ -2325,7 +2341,6 @@ customchecks
 customdns
 customer
 customerengagement
-customermanagedruntime
 customers
 customeventchannel
 customeventlog
@@ -2341,7 +2356,6 @@ customlocation
 customlogs
 custommodules
 customproviders
-customruntime
 customsecurityattributes
 cutehttpfileserver
 cvad
@@ -2399,14 +2413,17 @@ cyber
 cyberark
 cyberark-api
 cyberark-identity
-cyberark-sca
+cyberark-privilegecloud
+cyberark-sia
 cyberdrain
 cyberpunk
+cyberpunk2077
 cybersecurity
 cyberwatch
 cyclic
 cyclicredundancycheck
 cyclomatic
+cyclonedx
 cygwin
 cylance
 cypher
@@ -2450,6 +2467,7 @@ data_security
 data-archive
 data-backup
 data-boar
+data-decay
 data-loss-prevention
 data-protection
 data-quality
@@ -2459,6 +2477,7 @@ data-tier
 data-transfer
 data-uri
 data-uri-converter
+dataaccessgovernance
 dataadapter
 dataagent
 database
@@ -2505,6 +2524,8 @@ datalake
 datalossprevention
 datamanipulation
 datamasking
+datamatrix
+datamigration
 dataminer
 datamodel
 datanorm
@@ -2522,7 +2543,8 @@ datasetdependency
 datashare
 datasource
 datastore
-datastream
+datasubjectaccessrequest
+datasubjectrights
 datatable
 datatesting
 datatransfer
@@ -2571,12 +2593,13 @@ dcim_b324
 dcom
 dconf
 dcr
-dcu
 ddc
 ddc/ci
 ddfs
 ddns
+deals
 debian
+debloat
 debug
 debug-files
 debugger
@@ -2629,11 +2652,11 @@ defenderforstorage
 defenderxdr
 defense
 defensivesecurity
-deferrals
 definition
 deflate
 deflate-compression
 defrag
+degauss
 delegate365
 delegateaccesscontrol
 delegated
@@ -2659,7 +2682,6 @@ demonstration
 demos
 demultiplex
 demultiplexing
-departure
 dependencies
 dependency
 dependency-free
@@ -2777,7 +2799,6 @@ diary
 dice
 diceware
 dicom
-dictation
 dictionary
 dif
 diff
@@ -2811,10 +2832,8 @@ directorysearcher
 directorysecurity
 directoryservices
 directorysync
-directorysynchronization
 directrouting
 directsend
-directtocloud
 directus
 directx
 direnv
@@ -2866,6 +2885,7 @@ distributed-systems
 distributed-tracing
 distributedcache
 distributeddatabase
+distributeddatabasev26
 distributedfilesystem
 distribution
 distributiongroup
@@ -2879,6 +2899,7 @@ diving
 division
 divoom
 diy
+dj
 dk
 dkim
 dkimcheck
@@ -2888,7 +2909,6 @@ dl
 dll
 dll-injection
 dll-injector
-dll-sideload
 dlm
 dlmautomation
 dlmigration
@@ -2904,14 +2924,12 @@ dmx
 dnd
 dnf
 dns
-dns-01
 dns-administration
 dns-async
 dns-client
 dns-over-https
 dns-resolver
 dns-server
-dnsagent
 dnsbl
 dnsclient
 dnsdumpster
@@ -2949,7 +2967,6 @@ documenter
 documenting
 documentmanagement
 documents
-documentstore
 docusaurus
 docusign
 docx
@@ -2974,7 +2991,6 @@ domains
 domino
 done.land
 dongle
-donotdisturb
 donothing
 donut
 dora
@@ -3023,6 +3039,7 @@ dreamweaver
 dreary
 drift
 drift-detection
+driftdetection
 driftmonitor
 drink
 drive
@@ -3032,8 +3049,6 @@ drivemapping
 driven
 driver
 driverautomationtool
-driverautomationtoolcore
-driverpack
 driverpacks
 drivers
 drivertool
@@ -3053,7 +3068,6 @@ drupal
 drush
 dry
 drydock
-dryrun
 ds
 ds-client
 ds-utils
@@ -3085,6 +3099,7 @@ dtsx
 dtx
 du
 dual-stack
+duck
 duckdb
 duckduckgo
 ducks
@@ -3146,12 +3161,12 @@ dz
 e-mail
 e1
 e2e
+ean
 eap
 earthquakes
 easy
 easy-to-use
 easyentra
-easylife365
 easypim
 easyvista
 eaton
@@ -3163,6 +3178,8 @@ ecdsa
 echarts
 echo
 ecm
+ecma2
+ecma2host
 ecommerce
 ecovadis
 ed25519
@@ -3181,6 +3198,7 @@ ediscovery
 edit
 editor
 editorconfig
+editorial
 editorservices
 edl
 edr
@@ -3246,7 +3264,6 @@ emailnotificationcomponent
 emailsecurity
 emailserver
 embedded
-embeddeddb
 embedding
 embeddings
 emc
@@ -3259,7 +3276,6 @@ emoji
 emojis
 emotion
 empire
-employee
 employeemonitoring
 empty
 emulator
@@ -3277,22 +3293,22 @@ encoding
 encrypt
 encryption
 end-of-line
-end-to-end
 endomondo
 endpoint
 endpoint-management
 endpoint-manager
+endpointjobs
 endpointmanagement
 endpointmanager
 endpoints
 energy
 engagement
 engine
-engineering
 engineevent
 english
 enhanced-terminal
 enhancement
+enigma
 enisa
 enrichers
 enrichment
@@ -3325,7 +3341,6 @@ entraidgovernance
 entrainternetaccess
 entraops
 entraprivateaccess
-entro
 entropy
 entrust
 enum
@@ -3345,6 +3360,7 @@ envvar
 envvars
 eol
 eol-tracking
+eone
 eop
 epac
 eperl
@@ -3370,10 +3386,13 @@ esae
 esc
 escalator
 escape
+escapecodes
 escapesequences
 escaping
+esd
 ese
 esent
+esm
 esoteric
 esp
 esp-idf
@@ -3384,6 +3403,7 @@ español
 espressif
 espresso
 esri
+essay
 essbase
 essentialeight
 est
@@ -3437,6 +3457,7 @@ eventmonitor
 eventmonitoring
 eventprocessor
 events
+eventsourcing
 eventsubscription
 eventviewer
 eventwatch
@@ -3482,6 +3503,7 @@ exchangerate
 exchangeserver
 exchangewebservices
 exclusion
+exclusive
 excuse
 exe
 exec
@@ -3493,7 +3515,6 @@ execution-policy
 executionalias
 executioncontainers
 executionpolicy
-exercises
 exexml
 exif
 exiftool
@@ -3510,6 +3531,7 @@ expand-tab
 expandframework
 expect
 experience
+experimental
 experiments
 expiration
 expired
@@ -3520,6 +3542,8 @@ exploit-protection
 exploits
 exploration
 explorer
+exponential
+exponentialcms
 exponentiation
 export
 export-cmhealthreport
@@ -3609,6 +3633,7 @@ fat32
 favorite
 favorites
 favouritedirectory
+favourites
 fb-pro
 fci
 fciv
@@ -3622,7 +3647,6 @@ featureupdate
 federateddirectory
 federation
 fedex
-fedora
 feed
 feedback-provider
 fermentation
@@ -3632,6 +3656,7 @@ ffprobe
 fgpp
 fhirservice
 fiche
+fid
 fiddler
 fido
 fido2
@@ -3670,7 +3695,6 @@ fileencryption
 fileexplorer
 fileformat
 filehandle
-fileinfo
 fileintegrity
 filelist
 filelog
@@ -3681,6 +3705,7 @@ filemanager
 filematcher
 filename
 filenames
+fileoptimizer
 fileproperties
 filereplication
 files
@@ -3695,7 +3720,6 @@ fileshare
 filesharing
 filestorage
 filestream
-filesynchronization
 filesystem
 filesystementry-matcher
 filesystementry-matching
@@ -3738,7 +3762,6 @@ find-path
 finddownloadlinkfromwebsite
 findfile
 findlocation
-findobject
 findplace
 findproxyforurl
 fine-print
@@ -3760,7 +3783,9 @@ first-response
 fish
 fisher
 fissionproducts
+fit
 fitbit
+fitness
 fits
 five
 five9
@@ -3804,7 +3829,6 @@ fmp
 fms
 fnm
 focus
-focusassist
 fod
 fog
 fogapi
@@ -3826,14 +3850,12 @@ forcedomaintakeover
 foreach
 foreach-object
 forecast
-forecasting
 forefrontidentitymanager
 forem
 forensic
 forensics
 forest
 forestdiscovery
-forex
 forge
 forgit
 forgiveness
@@ -3863,13 +3885,13 @@ fortytwo
 forum
 forwardcompatibility
 forwardedevents
-forwarders
 forwarding
 fosrest
 fostry
 foudil
 foundationmodels
 foundry
+foundrylocal
 fount
 fount-pwsh
 fountassist
@@ -3882,10 +3904,10 @@ framework
 france
 frc
 frecency
-fred
 free
 free-ware
 freebsd
+freehand
 freeipa
 freenas
 freesoftwarefoundation
@@ -3941,7 +3963,6 @@ functionapp
 functionlibrary
 functions
 fundamentals
-fundation
 funds
 funnel
 funny
@@ -3971,6 +3992,9 @@ gaming
 gan
 gantt
 garage
+garmin
+garminconnect
+garminconnectcare
 gas
 gat
 gateway
@@ -3991,12 +4015,15 @@ gdpr
 gdrive
 gds
 gedit
+geiger
 gem
 gemini
 geminiprotocol
 gemlog
 gemtext
 genai
+gender
+gender-detection
 general
 generate
 generate-dockerimagevariants
@@ -4011,7 +4038,6 @@ generativeaiagent
 generativeaiagentruntime
 generativeaidata
 generativeaiinference
-generativeaisandbox
 generator
 generic
 genericartifactscontent
@@ -4031,6 +4057,7 @@ geolocation
 geosearching
 geospatial
 geotagging
+gerber
 get
 get_random_password
 get-admodernreport
@@ -4074,6 +4101,7 @@ get-random
 get-samcmassignedsite
 get-samcmcurrentmanagementpoint
 get-samplingperiod
+get-smtpcapabilities
 get-stalecomps
 get-staleusers
 get-thermalstamp
@@ -4082,7 +4110,7 @@ get-usersorgunitreport
 getfirmwareenvironmentvariable
 getfirmwaretype
 gethelp
-getpractical
+gg
 ggplot
 gh
 gh-actions
@@ -4106,6 +4134,7 @@ git-lfs
 git-open
 git-proxy
 git-rename
+git-stat
 git-worktree
 gitcmdline
 gitdesktop
@@ -4127,7 +4156,6 @@ gitlab-runner
 gitlab4
 gitlabpipeline
 gitleaks
-gitlogger
 gitops
 gitrepo
 gitrepository
@@ -4176,6 +4204,7 @@ google-fonts
 google-histogram
 google-sankey
 google-table
+google-workspace
 googleadsv2
 googlecloud
 googlecloudplatform
@@ -4253,6 +4282,7 @@ groundspeak
 group
 group-membership
 group-policy
+groupmanagement
 groupmembership
 grouppolicy
 groups
@@ -4262,19 +4292,18 @@ grpc
 grr
 grub
 gruvbox
+gs1
 gsa
 gsettings
 gsudo
 gsuite
 gtm
 gtx1080ti
-guacamole
 guard
 guardedfabric
 guardicore
 guardrails
 gubbins
-guerrilla
 guest
 guestconfiguration
 guests
@@ -4333,8 +4362,8 @@ hard
 hardblock
 harden
 harden-windows-security
+hardenbox
 hardening
-hardeningkitty
 hardensysvol
 hardlink
 hardmatch
@@ -4360,13 +4389,11 @@ hastebin
 haveibeenpwned
 hawk
 hba
-hbac
 hbase
 hci
 hcl
 hcl2
 hcm
-hcon
 hcp
 hcx
 hdd
@@ -4374,6 +4401,7 @@ hdfs
 hdhomerun
 hdinsight
 hdinsightonaks
+hdlc
 hdr
 hdr10
 header
@@ -4471,6 +4499,7 @@ hl7
 hlds
 hls
 hmac
+hmailserver
 hmpljs
 hockey
 hol
@@ -4484,6 +4513,7 @@ homeassistant
 homeautomation
 homebrew
 homebrewing
+homebridge
 homelab
 homelandsecurity
 homeschooling
@@ -4509,12 +4539,12 @@ hosts
 hosts-file
 hostsfile
 hot-water
-hotcakex
 hotfix
 hotkey
 hotkeys
 hotp
 hotpatch
+hotspot
 hougaard
 howto
 hp
@@ -4534,7 +4564,6 @@ hpeoneview
 hpeosprovisioncmdlets
 hpesmartarraycmdlets
 hpesynergy
-hpia
 hponeview
 hr
 hr-service-delivery
@@ -4549,7 +4578,6 @@ html-generator
 html-report
 html-templates
 htmlentity
-htmx
 htop
 http
 http_proxy
@@ -4577,6 +4605,7 @@ hue
 hugo
 human-friendly
 human-in-the-loop
+human-machine-cognition
 humanizer
 humanly
 humor
@@ -4585,12 +4614,15 @@ humour
 hunk
 hunter
 hunting
+huntress
 hvci
 hwid
 hwinfo64
 hybrid
+hybriddevices
 hybridrunbookworker
 hygiene
+hyper-personalization
 hyper-v
 hyperconverged
 hyperfine
@@ -4624,7 +4656,6 @@ icacl
 icam
 icann
 iceland
-icims
 icinga
 icinga2
 icinga2mssql
@@ -4649,6 +4680,7 @@ id
 id3
 idabus
 idc
+iddm
 ide
 identifier
 identities
@@ -4667,10 +4699,11 @@ identitysecuritycloud
 idf
 idfix
 idira
+idira-access
 idira-api
 idira-rest
-idira-sca
-idira-secure-cloud-access
+idira-secure-infrastructure-access
+idira-sia
 idispatch
 idle
 idm
@@ -4692,7 +4725,6 @@ ihs
 iiittttt
 iis
 iis-crypto
-iis-smtp
 iisadministration
 iiscrypto
 ikev2
@@ -4744,13 +4776,14 @@ import-modulefrompath
 import-passlist
 import-sampackagedefinitionsms
 importer
-importexcel
 importexport
 importteams
+in-house
 inactive
 inbox
 inbox_rules
 inboxrule
+inboxrules
 incident
 incident_response
 incident-response
@@ -4885,21 +4918,18 @@ interval-timer
 intigua
 intranet
 intrusion
-intrusionprevention
 intuitive
 intune
 intune-laps
 intuneadminroles
 intuneapp
 intuneappwinutil
-intunediagnostics
 intuneql
 intunestuff
 intunewin
 intunewinapputil
 inventory
 inventory360
-inverter
 investigation
 investing
 investment
@@ -4968,7 +4998,6 @@ ipv4
 ipv4ping
 ipv6
 ipynb
-iqservice
 ir
 irc
 irkit
@@ -5070,7 +5099,6 @@ jim
 jingle
 jinja2
 jira
-jiracloud
 jiraservicemanagement
 jit
 jitbit
@@ -5083,14 +5111,13 @@ jnet
 jnetps
 joat
 job
-job-search
+job-changes
 job-title
 jobboard
 jobcan
 jobfuscator
 jobs
 jobscheduler
-jobsearch
 johnshopkins
 johntheripper
 join
@@ -5116,6 +5143,7 @@ jsm.insight
 json
 json-converter
 json-ld
+json-rpc
 json-transform
 json+
 json2ps
@@ -5145,6 +5173,7 @@ juriba
 justcatit
 justenoughadministration
 justification
+justintime
 jvm
 jwe
 jwk
@@ -5158,7 +5187,6 @@ k8ssnapshots
 kafka
 kalilinux
 kaminario
-kana
 karabiner
 karabiner-elements
 karma
@@ -5171,7 +5199,6 @@ kb
 kb4
 kbarticle
 kdbx
-kdc
 kde
 kdialog
 kdl
@@ -5193,6 +5220,7 @@ kerb
 kerberoasting
 kerberos
 kerberosauthentication
+kerberospolicy
 kernel
 kernel32
 kestrel
@@ -5230,15 +5258,14 @@ kickstart
 kidrsa
 kill
 killchain
-killertools
 kindle
 kinetic
 kinopoisk
 kintone
-kite
 kittygraphicsprotocol
 klantcontroles
 kline
+kliparound
 klipper
 kms
 knapsack
@@ -5251,7 +5278,6 @@ knowledgebase
 koans
 kodi
 korn
-kostal
 kotlin
 kpi
 kql
@@ -5262,7 +5288,6 @@ krbtgt
 krick
 kritical
 kschemaplugin
-ksem
 ktpass
 kubclt
 kube
@@ -5334,11 +5359,10 @@ last
 last-activity
 last.fm
 lastfm
-lastlog
 lastlogon
 lastpass
-lastresult
 latency
+lateralmovement
 latest_powershell_version
 latestupdate
 latex
@@ -5346,7 +5370,6 @@ latin
 latitude
 launch
 launcher
-launchlibrary
 launchpad
 laws
 layer
@@ -5363,6 +5386,7 @@ lcminternals
 lcov
 lcs
 ldap
+ldaps
 ldif
 leadforge
 leaflet
@@ -5396,13 +5420,12 @@ less
 lesspass
 letsencrypt
 letter
-leuchter
-lever
 lf
 lgpo
 libgit2
 libmagic
 libphonenumber
+libracyber
 libraries
 library
 libsecret
@@ -5423,6 +5446,7 @@ lifequotes
 lifestyle
 light
 light-theme
+lightbox
 lighthouse
 lights
 lightweight
@@ -5504,6 +5528,7 @@ loader
 loadtesting
 loanddepot
 loandepot
+loc
 local
 local-account
 local-admin
@@ -5512,7 +5537,6 @@ local-caching
 local-gpo
 local-policy
 local-users
-localaccount
 localaccounts
 localadmin
 localai
@@ -5556,6 +5580,7 @@ log-files
 log-mail
 log-mails
 log-management
+log-parser
 log-rotation
 log4net
 loganalytics
@@ -5594,7 +5619,6 @@ logman
 logo
 logoff
 logon
-logonasbatch
 logonright
 logonscript
 logontask
@@ -5608,6 +5632,7 @@ logshipping
 logsingestionapi
 logstash
 logtools
+logviewer
 logz
 loki
 lol
@@ -5624,6 +5649,7 @@ lookupaccountname
 lookupaccountsid
 loop
 loopback
+looper
 lorcana
 loremipsum
 lossless
@@ -5636,7 +5662,6 @@ ls_colors
 ls_icons
 lsa
 lsasecrets
-lsass
 lsblk
 lsd
 lsmod
@@ -5658,7 +5683,7 @@ lunisolar
 lustrefilestorage
 lvm
 lwa
-lxc
+lwc
 lxca
 lxcapstool
 lxco
@@ -5681,12 +5706,14 @@ mac-address
 macaddress
 macadmins
 machine
+machine-as-code
 machine-learning
 machinecatalog
 machinelearning
 machinelearningcompute
 machinelearningmodels
 machinelearningservices
+machinereport
 machines
 macmon
 macos
@@ -5704,7 +5731,6 @@ magicknet
 magicpacket
 magicthegathering
 magnet
-mai
 mail
 mailbox
 mailboxes
@@ -5733,6 +5759,7 @@ mak
 make
 maker
 malware
+malwareanalysis
 malwarescan
 maml
 man-highlighting
@@ -5742,7 +5769,6 @@ manageability
 managed
 managed-identity
 manageddevices
-manageddisk
 manageddisks
 managedidentities
 managedidentity
@@ -5791,6 +5817,7 @@ marketplacepublisher
 marking
 marklogic
 markoftheweb
+marli
 marquee
 marvel
 marvell
@@ -5858,6 +5885,7 @@ mdt
 mdx
 mean
 measure
+measure-loc
 measure-process
 mecm
 medhacloud
@@ -5888,12 +5916,10 @@ memcm
 meme
 memory
 memory-efficient
-memory-protection
 memorydump
 memorymanagement
 memorystream
 mention
-mentions
 menu
 menus
 meraki
@@ -5901,12 +5927,14 @@ merakiapi
 mercurial
 merge
 merge-driver
+merge-tags
 mermaid
 message
 message-emoji
 message-emojis
 messagebox
 messages
+messagetrace
 messaging
 messaging-emoji
 messaging-emojis
@@ -5918,9 +5946,6 @@ metadatapolicy
 metadataservice
 metal
 metaprogramming
-metatrader
-metatrader4
-metatrader5
 metering
 method
 methodinfo
@@ -5996,7 +6021,6 @@ microsoftoffice
 microsoftonline
 microsoftpurview
 microsoftsecurity
-microsoftsecuritycompliancetoolkit
 microsoftsentinel
 microsoftstaffhub
 microsoftstore
@@ -6076,7 +6100,6 @@ mocking
 mod
 modal
 modbus
-modbustcp
 modding
 model
 model-management
@@ -6181,7 +6204,6 @@ msauth
 msband
 msbi
 msbuild
-msc
 msc365
 msc365.eu
 msdeploy
@@ -6232,8 +6254,6 @@ mstsc
 msu
 msvc
 msword
-mt4
-mt5
 mta
 mta-sts
 mtls
@@ -6255,6 +6275,7 @@ multi-thread
 multi-threading
 multi-touch-attribution
 multi-zone
+multiaccount
 multiadminapproval
 multiagent
 multicast
@@ -6269,9 +6290,9 @@ multios
 multipart
 multipass
 multiple
+multiregion
 multirepo
 multiserver
-multiservice
 multistring
 multitenant
 multithread
@@ -6300,6 +6321,7 @@ mxgraph
 mxlookup
 mycloudrevolution
 mycorp
+myers
 myhub
 myip
 myitprocess
@@ -6317,7 +6339,6 @@ n-able
 n-central
 nabu
 nac
-nack
 nagios
 nakivo
 name
@@ -6325,6 +6346,7 @@ name-of-dogs
 name-resolution
 namedpipe
 namedproperties
+namegender
 nameit
 nameresolution
 names
@@ -6338,9 +6360,7 @@ nanoleaf
 nanoserver
 napster
 nartac
-nas
 nasdaq
-nat
 nat64
 nationalinstruments
 nationalweatherservice
@@ -6364,7 +6384,6 @@ nbx
 ncal
 ncdu
 ncrestapi
-ncsc
 ndes
 ndjson
 ndt
@@ -6374,16 +6393,15 @@ nec-infrared-transmission-protocol
 necli
 nederland
 nedyalkov
+nef
 nemovote
 neo4j
-neocities
 neofetch
 neonpostgres
 neovim
 neowin
 neptune
 nerd-fonts
-nerdfont
 nerdfonts
 nerdio
 nerdioapi
@@ -6429,7 +6447,6 @@ netsuite
 network
 network adapter configuration operating os optical sensor physical pointing portable printer processor cpu refrigaration cooling cooler removable usb sd ram dimm scsi sound audio card enclosure tape temperature touchpad touch pad touchscreen screen trackball trackpoint video graphics voltage psmodule
 network-credentials
-network-diagnostics
 network-filesystem
 network-info
 network-policy
@@ -6442,10 +6459,10 @@ networkautomation
 networkcategory
 networkcloud
 networkcontroller
+networkdiagnostics
 networkdiscovery
 networkdrive
 networkdrives
-networkengineering
 networkfirewall
 networkfunction
 networkinfo
@@ -6453,14 +6470,12 @@ networking
 networkinterfaces
 networkloadbalancer
 networklocal
-networkmapping
 networkpolicyserver
 networkprofile
 networkscan
 networksecurity
 networksecuritygroup
 networkshares
-networktools
 netwrix
 neuralnetwork
 nevaris
@@ -6495,7 +6510,6 @@ nexenta
 nexentastor
 nextcloud
 nexthink
-nextjs
 nexus
 nexusiq
 nfc
@@ -6511,12 +6525,13 @@ ni
 nic
 nic-teaming
 nic.ru
+nightcoop
 nightmare
+nikon
 ninite
 ninja
 ninjaone
 ninjarmm
-ninmonkey
 nios
 nipkg
 nis2
@@ -6535,7 +6550,6 @@ nmap
 nmbell
 nmm
 nntp
-nocloud
 node
 node.js
 nodejs
@@ -6618,12 +6632,8 @@ numlock
 nummapper
 nunit
 nupkg
-nursing
 nuspec
 nutanix
-nutanix.clustermgmt
-nutanix.datapolicies
-nutanix.dataprotection
 nutanix.licensing
 nutanix.lifecycle
 nutanix.microseg
@@ -6632,8 +6642,6 @@ nutanix.networking
 nutanix.objects
 nutanix.prism
 nutanix.security
-nutanix.vmm
-nutanix.volumes
 nuwave
 nva
 nvd
@@ -6702,12 +6710,12 @@ odfb
 odin
 odoo
 odsp
-oem
 oem-charset
 oembed
 offboarding
 offence
 offense
+offensivesecurity
 office
 office_365
 office-365
@@ -6725,9 +6733,8 @@ officemessageencryption
 officeopenxml
 officertool
 offline
-offlinecache
-offlineservicing
 offlinewimservicing
+offsetanalysis
 ofx
 ogg
 oh-my-posh
@@ -6746,7 +6753,6 @@ omada
 omaha
 ome
 omg
-omniframework
 omnisphere
 omnissa
 omnistack
@@ -6763,7 +6769,6 @@ oncommand-insight
 ondemand
 one
 one-liner
-one-time
 onedrive
 onedriveforbusiness
 oneget
@@ -6820,7 +6825,6 @@ opencode
 opendata
 opendocument
 openedge
-openendpointevents
 openfiles
 openforem
 opengl
@@ -6833,6 +6837,7 @@ openidconnect
 openinghours
 openldap
 openpackage
+openpackagemanifest
 openpgp
 openplatform
 openport
@@ -6901,7 +6906,6 @@ orders
 organization
 organizational-unit
 organizationally
-organize
 organizer
 orgnetwork
 oriflame
@@ -6922,11 +6926,9 @@ osd
 osdbuilder
 osdcloud
 osdcloud.michael
-osdcloudv2
+osdcloudboot
 osdeploy
 osdeployment
-osdetect
-osdi
 osdprogress
 osdsus
 osdworkspace
@@ -7052,7 +7054,6 @@ papis
 paradox
 parallel
 parallel-processing
-parallelprocessing
 parameter
 parameterinfo
 parameters
@@ -7140,6 +7141,7 @@ paypal
 pays
 pbench
 pbip
+pbirs
 pbixtopbip
 pbixtopbit
 pc
@@ -7174,11 +7176,11 @@ pemfile
 pendingreboot
 penetration
 penetrationtesting
+pentest
 pentesting
 pentia
 people
 peopledoc
-peoplestage
 perceptual-hash
 perfmon
 perforce
@@ -7204,8 +7206,6 @@ personalisation
 personalization
 personalvault
 personio
-personnel
-perspective
 pester
 pesterassertion
 pf
@@ -7215,7 +7215,6 @@ pfx
 pfy
 pgp
 phabricator
-phantom
 phi
 philips
 philosophical
@@ -7230,7 +7229,6 @@ phonenumber
 photo
 photograph
 photos
-photovoltaic
 php
 phpapam
 pi
@@ -7243,7 +7241,6 @@ pid
 pie
 pihole
 pii
-piko
 pilot
 pim
 pim-as-code
@@ -7254,7 +7251,6 @@ ping-async
 ping-sweep
 pinget
 pinging
-pingone
 pingsweep
 pinneditem
 pinterest
@@ -7270,6 +7266,7 @@ pipelines
 pipenv
 pipescript
 piraeus
+pitchshift
 piv
 pivot
 pivotal
@@ -7292,6 +7289,7 @@ plainenglish
 plaintext
 plan
 planetarycomputer
+planetcrafter
 planner
 planning
 plantuml
@@ -7312,7 +7310,7 @@ plconnet
 plconnetps
 pleasant
 pleasantpasswordserver
-plenticore
+plesk
 plex
 plist
 plog
@@ -7329,6 +7327,7 @@ pmp
 pncit
 png
 pnp
+pnp-powershell
 pnp.powershell
 pnpm
 poa
@@ -7349,7 +7348,6 @@ pokeapi
 pokedex
 pokemon
 poker
-poland
 policies
 policy
 policy-engine
@@ -7364,6 +7362,7 @@ pollinations.ai
 pollinationsai
 polly
 poly1305
+polybase
 polycom
 polyglot
 polymarket
@@ -7418,6 +7417,8 @@ poshproject
 poshprtg
 poshrest
 poshrsjob
+poshspec
+poshspec-plugin
 poshtemplate
 poshweb
 poshwsus
@@ -7430,6 +7431,7 @@ poshy-env-proxy
 poshy-env-var
 poshy-ls-isms
 poshy-lucidity
+poshy-multimedia
 poshy-net
 poshy-notify-send
 poshy-sh-isms
@@ -7494,7 +7496,6 @@ powdrgit
 power
 power-apps
 power-cbr
-power-management
 power-plan
 power-platform
 power-shell
@@ -7561,6 +7562,7 @@ powershell-terminal
 powershell-terminal-copilot
 powershell-tool
 powershell-training
+powershell.mcp
 powershell.one
 powershell5
 powershell7
@@ -7614,7 +7616,6 @@ pptx
 pq
 pqc
 pr
-practice
 pranks
 praxo
 praxo-core
@@ -7665,7 +7666,6 @@ printer-cleanup
 printers
 printershare
 printing
-printix
 printnightmare
 printserver
 prism
@@ -7691,7 +7691,6 @@ privilegedidentitymanagement
 privileges
 pro
 proactive
-proactive-remediations
 probability
 probe
 problem
@@ -7735,6 +7734,7 @@ progress
 progress-bar
 progressbar
 progressbars
+progressiverobot
 project
 project-management
 project-manager
@@ -7754,7 +7754,6 @@ properties
 property
 property-list
 prose
-prospecting
 protect
 protect-blob
 protect-string
@@ -7776,7 +7775,6 @@ provisonedpackage
 prowl
 prowl-notifications
 prowlapp
-prowlarr
 proxcard
 proxmox
 proxmoxve
@@ -7906,6 +7904,7 @@ pscommand_bubu
 pscommand_bubug
 pscommand_bugbc
 pscommand_buz
+pscommand_catimg
 pscommand_cd-
 pscommand_cd..
 pscommand_cd+
@@ -7922,6 +7921,7 @@ pscommand_connect-cwc
 pscommand_convertto-nixmode
 pscommand_convertto-rgb
 pscommand_d
+pscommand_d64
 pscommand_dbl
 pscommand_dcb
 pscommand_dcdn
@@ -7948,6 +7948,9 @@ pscommand_dcup
 pscommand_dcupb
 pscommand_dcupbd
 pscommand_dcupd
+pscommand_decode64
+pscommand_decodefile64
+pscommand_df64
 pscommand_dib
 pscommand_dii
 pscommand_dils
@@ -8082,9 +8085,14 @@ pscommand_dvls
 pscommand_dvprune
 pscommand_dxc
 pscommand_dxcit
+pscommand_e64
+pscommand_ef64
 pscommand_enable-proxy
+pscommand_encode64
+pscommand_encodefile64
 pscommand_enter-cwcsession
 pscommand_export-gitrepositoryzip
+pscommand_extract
 pscommand_fgblack
 pscommand_fgblue
 pscommand_fgbrightblack
@@ -9253,6 +9261,7 @@ pscommand_new-cwcuser
 pscommand_new-gitbranchfromstash
 pscommand_new-gitbranchtracked
 pscommand_new-gitpatchfile
+pscommand_new-isofile
 pscommand_new-viewerinvocationfunction
 pscommand_new-windowsterminalpane
 pscommand_new-windowsterminaltab
@@ -9298,8 +9307,10 @@ pscommand_npmst
 pscommand_npmt
 pscommand_npmu
 pscommand_npmv
+pscommand_open_command
 pscommand_pch
 pscommand_pcl
+pscommand_peek
 pscommand_pgr
 pscommand_pi
 pscommand_pidev
@@ -9479,6 +9490,7 @@ pscommand_ts
 pscommand_txa
 pscommand_txl
 pscommand_txn
+pscommand_universalarchive
 pscommand_update-cwccustomproperty
 pscommand_update-cwcsessionname
 pscommand_update-cwcuser
@@ -9506,6 +9518,8 @@ pscommand_update-gitrepositoryfromsvn
 pscommand_update-gitsubmodulefromremotemerge
 pscommand_update-gitsubmoduleinit
 pscommand_update-gitsubmoduleinitrecursive
+pscommand_urldecode
+pscommand_urlencode
 pscommand_use-gitbranch
 pscommand_use-gitbranchdevelop
 pscommand_use-gitbranchmain
@@ -9516,6 +9530,8 @@ pscommand_use-gitflowbranchdevelop
 pscommand_use-gitflowbranchhotfix
 pscommand_use-gitflowbranchrelease
 pscommand_use-gitstashentry
+pscommand_uuid
+pscommand_uuidgen
 pscommand_vad
 pscommand_vag
 pscommand_val
@@ -9651,7 +9667,6 @@ psdrawio
 psdrive
 psdrives
 psdsc
-psdscresource
 psdscresource_vscomponents
 psdshook
 pse
@@ -9683,6 +9698,7 @@ psfive9
 psfive9admin
 psflurl
 psfoldersize
+psfoundation
 psframework
 psfunction__python3
 psfunction_aar
@@ -9725,12 +9741,15 @@ psfunction_bgred
 psfunction_bgrgb
 psfunction_bgwhite
 psfunction_bgyellow
+psfunction_catimg
 psfunction_confirm-gitbisectcommitbad
 psfunction_confirm-gitbisectcommitgood
 psfunction_connect-cwc
 psfunction_convertto-nixmode
 psfunction_convertto-rgb
 psfunction_d
+psfunction_decode64
+psfunction_decodefile64
 psfunction_dirname
 psfunction_disable-proxy
 psfunction_docker-archive-content
@@ -9799,8 +9818,11 @@ psfunction_dotnet-watch
 psfunction_dotnet-watch-run
 psfunction_dotnet-watch-test
 psfunction_enable-proxy
+psfunction_encode64
+psfunction_encodefile64
 psfunction_enter-cwcsession
 psfunction_export-gitrepositoryzip
+psfunction_extract
 psfunction_fgblack
 psfunction_fgblue
 psfunction_fgbrightblack
@@ -10548,6 +10570,7 @@ psfunction_new-cwcuser
 psfunction_new-gitbranchfromstash
 psfunction_new-gitbranchtracked
 psfunction_new-gitpatchfile
+psfunction_new-isofile
 psfunction_new-viewerinvocationfunction
 psfunction_new-windowsterminalpane
 psfunction_new-windowsterminaltab
@@ -10575,6 +10598,8 @@ psfunction_notify-send-terminalnotifier
 psfunction_npm-disable-proxy
 psfunction_npm-enable-proxy
 psfunction_npm-show-proxy
+psfunction_open_command
+psfunction_peek
 psfunction_pipig
 psfunction_pipigb
 psfunction_pipigp
@@ -10687,6 +10712,7 @@ psfunction_test-o
 psfunction_test-reparsepoint
 psfunction_test-sessioninteractivity
 psfunction_test-x
+psfunction_universalarchive
 psfunction_update-cwccustomproperty
 psfunction_update-cwcsessionname
 psfunction_update-cwcuser
@@ -10714,6 +10740,8 @@ psfunction_update-gitrepositoryfromsvn
 psfunction_update-gitsubmodulefromremotemerge
 psfunction_update-gitsubmoduleinit
 psfunction_update-gitsubmoduleinitrecursive
+psfunction_urldecode
+psfunction_urlencode
 psfunction_use-gitbranch
 psfunction_use-gitbranchdevelop
 psfunction_use-gitbranchmain
@@ -10775,7 +10803,6 @@ psm1
 psmodule
 psmodule psedition_desktop
 psmodulebase
-psmoduledocgen
 psmodulepath
 psmodules
 psmp
@@ -10822,7 +10849,6 @@ pssearchgithub
 pssec
 pssendgrid
 pssession
-pssharedgoods
 pssharper
 psslack
 pssnowflake
@@ -10837,7 +10863,6 @@ pssqlserverbynarymodule
 pssqlservermodule
 psst
 psstgenerator
-psstyle
 pst
 pstablacus
 pstanss
@@ -10856,14 +10881,14 @@ pswindowsupdate
 pswinreporting
 pswinreportingv2
 psword
-pswritehtml
-pswriteoffice
+pswritecolorex
 pswriteword
 psyaml
 pszabbix
 ptc
 ptcintegrity
 ptr
+pubapi
 pubg
 public
 public-key
@@ -10908,7 +10933,6 @@ purfew
 purge
 purple
 purpleteam
-purrge
 purview
 push
 push-location
@@ -10921,9 +10945,7 @@ putty
 pve
 pvr
 pvs
-pvwa
 pwa
-pwgen
 pwned
 pwpush
 pwpush.com
@@ -10932,7 +10954,6 @@ pwsafe
 pwsh
 pwsh-module
 pwsh.fw
-pwsh7
 pwshake
 pwshrc
 pwshspectreconsole
@@ -10958,6 +10979,7 @@ qlik
 qlik-api
 qlik-sense
 qlik-view
+qlikcloud
 qliksesne
 qlikview
 qlikview-cli
@@ -10967,7 +10989,6 @@ qlogicfcpowerkit
 qlogicfcprovider
 qna
 qol
-qos
 qq
 qr
 qr-code
@@ -10996,7 +11017,6 @@ quickaccess
 quickbase
 quickbooks
 quicksetup
-quiethours
 quill
 quillmark
 quiz
@@ -11006,7 +11026,6 @@ quota
 quotas
 quote
 quotedprintable
-quotemanager
 quoteoftheday
 quotes
 quotestoliveby
@@ -11023,6 +11042,10 @@ rackspace
 rackstack
 radarr
 radeon
+radiant-logic
+radiantlogic
+radiantone
+radiation
 radio
 radioarchive
 radius
@@ -11099,7 +11122,6 @@ rdsgw
 rdsh
 react
 react-stockcharts
-reactive
 read
 read-slog
 readable
@@ -11123,6 +11145,7 @@ recall
 recast
 recastsoftware
 recent
+recipe
 reckon
 recognition
 recommendation
@@ -11142,6 +11165,7 @@ recreation
 recruiter
 recruiting
 recrutch
+recurrence
 recurse
 recursion
 recursive
@@ -11157,7 +11181,7 @@ redfield
 redfish
 redforest
 redgate
-redhatopenshifthcp
+redhat
 redirect
 redirecting
 redirects
@@ -11219,6 +11243,7 @@ relativity
 relaxedit
 relay
 release
+releaseautomation
 releasedefinition
 releasehealth
 releasemanagement
@@ -11321,6 +11346,7 @@ request
 requestfiltering
 requests
 requesttracker
+requiredmodules
 requirements
 res
 rescene
@@ -11355,7 +11381,6 @@ resourcehealth
 resourceid
 resourceinventory
 resourcekit
-resourcelocation
 resourcemanagement
 resourcemanager
 resourcemover
@@ -11367,20 +11392,16 @@ response-time
 rest
 rest_cherrypy
 rest-api
-rest-client
 restapi
 restart
 restaurant
 restful
 restore
-restore-point
 restore-points
-restorepoint
 restrictive
 restructure
 results
 resume
-resurrect
 retail
 retention
 retirement
@@ -11390,7 +11411,6 @@ retryafter
 returnuserprofile
 retype
 reuse
-reve
 reverse-dns
 reverse-engineer
 reverse-engineering
@@ -11416,7 +11436,6 @@ rfc4266
 rfc4291
 rfc5424
 rfc5880
-rfc5905
 rfc5952
 rfc8009
 rfc826
@@ -11425,6 +11444,8 @@ rfid
 rg
 rgb
 rhapsody
+rhel
+rhsm
 ribbon
 ribcl
 rich
@@ -11473,6 +11494,7 @@ roco
 rocolatey
 roi
 role
+roleactivation
 roleassignments
 rolebasedaccesscontrol_model
 rolemanagement
@@ -11480,6 +11502,7 @@ roles
 rollback
 rollingfile
 rollout
+rollover
 rollup
 romaji
 ron
@@ -11521,11 +11544,11 @@ rsop
 rss
 rssfeed
 rstudio
-rsync
 rt
 rtm
 rtsp
 rtu
+rubber
 rubrik
 rubriksecuritycloud
 ruby
@@ -11538,9 +11561,7 @@ ruleset
 run
 run-as-user
 run-key
-run-keys
 runas
-runas-ppl
 runasuser
 runbook
 runbooks
@@ -11568,7 +11589,6 @@ s2d
 s3
 s4b
 saas
-saasprotection
 sabnzbd
 sabnzbd+
 sacd
@@ -11582,6 +11602,7 @@ saggiehaim
 sailpoint
 sale
 sales
+sales-engagement
 salesforce
 salesforcedx
 salesloft
@@ -11671,6 +11692,7 @@ school-information-system
 schoolholidays
 schulverwaltung
 science
+scim
 scissors
 scm
 scmanager
@@ -11679,7 +11701,6 @@ sconfig
 scoop
 scope
 scopes
-scopetags
 scoping
 score
 scottplot
@@ -11709,6 +11730,7 @@ script-signing
 script-to-assembly
 script-to-executable
 scriptanalyzer
+scriptbeacon
 scriptblock
 scriptblocklogging
 scriptbook
@@ -11716,7 +11738,6 @@ scriptconversion
 scriptcop
 scriptcreation
 scriptcs
-scriptdeployment
 scriptedui
 scripting
 scriptlog
@@ -11724,7 +11745,6 @@ scriptlogging
 scriptmanagement
 scriptmodule
 scriptoform
-scriptpreflight
 scriptrunner
 scripts
 scriptsigning
@@ -11764,20 +11784,23 @@ secretbox
 secretmanagement
 secretmanagementextension
 secrets
-secrets-hub
+secrets-manager
 secretsanta
 secretscanner
 secretserver
 secretshub
+secretsmanagement
 secretsmanager
 secretstore
 secretvault
 section
 secur32
 secure
+secure-ai
 secure-boot
 secure-browsing
-secure-cloud-access
+secure-infrastructure-access
+secure-workload-access
 secureapplicationmodel
 secureboot
 securechannel
@@ -11824,7 +11847,6 @@ securitytxt
 securityupdate
 sed
 seed
-seeddata
 seek
 seekatar
 seeshell
@@ -11850,6 +11872,7 @@ selfregistration
 selfsigned
 semantic
 semantic-versioning
+semanticrelease
 semanticversioning
 semaphore
 semver
@@ -11859,6 +11882,7 @@ send
 send-logtologanalytics
 send-mail
 send-mailmessage
+send-mailmessage2
 send-message
 send-mgusermail
 sendas
@@ -11869,7 +11893,6 @@ sendgridapi
 sendkeys
 sendmail
 sense
-sensenova
 sensitive
 sensitive-data
 sensitivity
@@ -11976,12 +11999,12 @@ setthreadexecutionstate
 setting
 settings
 setup
-setupcomplete
 setupdiag
 sevenzip
 sf
 sfb
 sfc
+sfdx
 sfos
 sftp
 sfx
@@ -12011,9 +12034,7 @@ share-permission
 share-stat
 shared
 shared-memory
-sharedkey
 sharefile
-sharegate
 sharepoint
 sharepoint_online
 sharepoint-embedded
@@ -12033,6 +12054,7 @@ sheets
 shell
 shell-art
 shell-integration
+shellpilot
 shells
 sherweb
 shielded-vm
@@ -12064,8 +12086,10 @@ showoncommand
 shred
 shuf
 shutdown
+shuttercount
 sia
 sid
+sidebyside
 sidechannel
 siem
 sif
@@ -12079,7 +12103,6 @@ signature
 signed
 signing
 signinlogs
-signoff
 signtool
 silicondust
 silk
@@ -12128,6 +12151,7 @@ sku
 skunklab
 sky
 skyapi
+skykick
 skype
 skype_for_business
 skype4b
@@ -12143,7 +12167,7 @@ slash
 slashcommands
 sleep
 sleeper
-slides
+slider
 slideshow
 slip-0039
 slmgr
@@ -12161,8 +12185,7 @@ smart-app-control
 smart-contracts
 smartarray
 smartarraycmdlets
-smartcard
-smartenergymeter
+smartconnect
 smarthome
 smartm365
 smartsheet
@@ -12187,9 +12210,6 @@ smoketest
 smorgasbord
 smp
 sms
-smsapigateway
-smsgateway
-smsgora
 smtp
 smtpaddressupdate psmodule
 smtpauth
@@ -12231,7 +12251,6 @@ soc
 soc2
 soccer
 social
-social-listening
 social-media
 socialmedia
 socketlabs
@@ -12258,6 +12277,7 @@ solr
 soltra
 solution
 solutioncolors
+solutionlayers
 solutions
 sonarcloud
 sonarqube
@@ -12273,6 +12293,7 @@ soon
 soonr
 soonragent
 sophos
+sophoscentral
 sort
 sort-json
 sorting
@@ -12291,10 +12312,9 @@ sourcepawn
 sourcequery
 southcarolina
 sovcloud
-sovereign
-sovereigntrust
+sovereigncloud
+sox
 space
-spaceflight
 spaces
 spacex
 spam
@@ -12339,7 +12359,6 @@ spfx
 sphere
 spi
 spicetify
-spike
 spinnaker
 spinner
 splash
@@ -12352,7 +12371,6 @@ spmt
 spn
 spo
 spoofing
-spoofprevention
 spooler
 sport
 sports
@@ -12362,7 +12380,6 @@ spotify-api
 spotlight
 spotlightimages
 spp
-sprawdzoneit
 spread
 spreadsheet
 spreadsheets
@@ -12411,7 +12428,6 @@ sqlservermodule
 sqlspnmanager
 sqlvirtualmachine
 sqlvm
-sqm
 sqr
 sqrt
 squad
@@ -12429,7 +12445,6 @@ srrdb
 srs
 srt
 srum
-srylius-write
 ss
 ssa
 ssas
@@ -12439,7 +12454,9 @@ ssd1306
 ssdt
 sse
 ssh
+ssh-agent
 ssh-config
+ssh-copy-id
 ssh-import-id
 ssh-keygen
 ssh-keys
@@ -12479,6 +12496,7 @@ staffhub
 stagecoach
 staging
 stale
+staleaccounts
 stan
 stanc
 standard
@@ -12502,6 +12520,7 @@ starwars
 stash
 stat
 state
+stateless
 static
 static-analysis
 static-site
@@ -12510,6 +12529,7 @@ statichtmlsites
 staticip
 staticsite
 staticwebsite
+statistic
 statistical
 statisticmaintenance
 statistics
@@ -12566,14 +12586,13 @@ storagespaces
 storagespacesdirect
 storagesync
 store
-storeapps
 stored
 storedcredentials
 storefront
 storeonce
 storeserv
+stories
 strangeloop
-strasbourg
 stratacloudmanager
 stratum
 strava
@@ -12585,7 +12604,6 @@ streaming
 streamreader
 streams
 streamwriter
-stresstest
 stretch
 strict
 strictmode
@@ -12594,9 +12612,7 @@ string
 string-converter
 string-manipulation
 string-template
-stringbuilder
 stringcasing
-stringencrypt
 stringmanager
 stringmanagertool
 strings
@@ -12609,7 +12625,6 @@ structmatcher
 structure
 structured
 structured-logging
-structuredlog
 sts
 stt
 stub
@@ -12646,6 +12661,7 @@ subscriptions
 subset
 substack
 substation
+substrate
 subsystem
 subtitle
 subtitles
@@ -12667,7 +12683,6 @@ supercell
 superheros
 supermarket
 supermicro
-supernet
 superseded
 supervisor
 supplychain
@@ -12675,6 +12690,7 @@ support
 support-tool
 support-tools
 supportability
+supportaccess
 supporttools
 suppress
 supress-reboot
@@ -12697,6 +12713,7 @@ svg
 svgl
 svn
 svt
+swa
 swagger
 swamid
 swap
@@ -12707,7 +12724,6 @@ swis
 switch
 switcher
 swsd
-sxl
 sxs
 sybase
 sybaseiq
@@ -12776,7 +12792,6 @@ systemhealth
 systeminfo
 systeminformation
 systemlocale
-systemlog
 systemplatform
 systems
 systemsplash
@@ -12833,7 +12848,6 @@ task
 task_automation
 task-runner
 task-scheduler
-task-selector
 taskautomation
 taskbar
 tasker
@@ -12850,7 +12864,9 @@ tauricraft
 tax
 taxjar
 taxonomy
+taxvett
 tcg
+tcgdex
 tcm
 tcp
 tcp/ip
@@ -12864,6 +12880,7 @@ tcs
 tcx
 tcxaemgmt
 tdd
+tde
 tea
 teable
 teaching
@@ -12890,7 +12907,6 @@ technology
 technology1
 technologyone
 techsmith
-tekservix
 tel
 telefonia
 telegram
@@ -12919,7 +12935,6 @@ tenable.sc
 tenant
 tenantconfig
 tenantconfiguration
-tenanthealth
 tenantmanagement
 tenantmanagercontrolplane
 tenanttoolbox
@@ -12930,6 +12945,7 @@ terminal
 terminal-art
 terminal-colors
 terminal-enhancement
+terminal-gui
 terminal-icons
 terminal-interface
 terminal-services
@@ -12972,7 +12988,6 @@ testabledata
 testaccount
 testautomation
 testdata
-testenvironment
 tester
 testimonial
 testing
@@ -13025,6 +13040,7 @@ tftp
 tfvars
 tfvc
 tgz
+thecodesaiyan
 thecrushingemptinessofquotidianexistence
 theme
 themes
@@ -13035,6 +13051,7 @@ thermal
 thermostat
 theverge
 thinprint
+third-party-data
 third-party-libraries
 third-party-notice
 thispc
@@ -13051,7 +13068,6 @@ threat-hunting
 threat-protection
 threatdefense
 threatdetection
-threatfeed
 threathunting
 threatintelligence
 threatintelligenceindicators
@@ -13110,7 +13126,6 @@ tlsa
 tlsprotocol
 tlsrpt
 tmconsole.provider.nutanix.move
-tmconsole.provider.nutanix.prism
 tmdb
 tmurgent
 tmux
@@ -13141,7 +13156,6 @@ tonoref
 tookit
 tool
 tool-calling
-tool-directory
 toolbox
 toolchain
 toolchains
@@ -13158,7 +13172,6 @@ toon
 top
 topdesk
 topgrade
-topic
 topics
 topleveldomain
 topologicalsort
@@ -13169,6 +13182,7 @@ torizon
 torrent
 torrents
 toshiba
+totalcommander
 totp
 touch
 touch-recency
@@ -13178,6 +13192,7 @@ tower
 tphubps
 tpm
 tr-064
+tr-100
 tr064
 trace
 traceevent
@@ -13190,8 +13205,8 @@ tracker
 tracking
 trackstash
 trading
+tradingcardgame
 tradingcards
-tradingplatform
 traffic
 trafficfiltering
 trafficmanager
@@ -13264,14 +13279,12 @@ true-color
 truecolor
 truecrypt
 truenas
-trumethods
 truportal
 trusted
 trusted-host
 trusted-platform
 trustedhosts
 trustedinstaller
-trustedmac
 trustedrootcertificate
 trustedsigning
 truth
@@ -13335,6 +13348,7 @@ typst
 tzutil
 uac
 uag
+uap
 uart
 uberagent
 ubiquiti
@@ -13415,6 +13429,7 @@ ui7
 uipath
 uk
 ukg
+ukgdpr
 ukgpro
 ulid
 ultimatetool
@@ -13456,6 +13471,7 @@ unitypackage
 universal
 universal-automation
 universal-dashboard
+universalarchive
 universaldashboard
 universalddi
 universe
@@ -13465,7 +13481,7 @@ unix
 unlinked
 unlock
 unmanaged
-unofficial
+unmanagedlayers
 unprotect
 unraid
 unsigned
@@ -13494,16 +13510,17 @@ upgrade
 uplift
 uplink
 upload
-uploader
 uploadindicators
 uploadindicatorsapi
 ups
+upsert
 upsource
 upstream
 uptime
 uptimerobot
 uptobox
 uqword
+uradmonitor
 urbac
 uri
 uri-scheme
@@ -13529,6 +13546,7 @@ user
 user_interface
 user-environment
 user-management
+user-portal
 user-rights
 useractivitymonitoring
 useradminmodule
@@ -13554,6 +13572,7 @@ users-management
 userservices
 userworkstations
 usg
+usgc
 usgs
 usps
 utc
@@ -13601,6 +13620,7 @@ variables
 variance
 variants
 vastlimits
+vat
 vault
 vaultextension
 vaults
@@ -13638,12 +13658,14 @@ vcf.networkmanager
 vcf.performanceprofiler
 vcf.resourceaudit
 vcf.sddcmanager
+vcf.securityadvanced
+vcf.securitybaseline
 vcf.snapshotmanager
 vcf.storageadvanced
 vcf.storageaudit
 vcf.tagmanager
 vcfcheck
-vcio
+vcfupgradeprecheck
 vcloud
 vclouddirector
 vcm
@@ -13671,6 +13693,7 @@ venafi
 vencord
 vendir
 vendor
+vendor-comparison
 vendorpam
 venue
 venv
@@ -13698,6 +13721,7 @@ versionpinning
 versions
 vertical
 vester
+vga
 vgpu
 vhd
 vhdx
@@ -13717,6 +13741,7 @@ viewsonic
 vigenere
 vim
 vimode
+vintage
 vip
 virginia
 virole
@@ -13735,13 +13760,11 @@ virtualenv
 virtualenv-manager
 virtualenvironment
 virtualenvwrapper
-virtualisation
 virtualization
 virtualizer
 virtualmachine
 virtualmachines
 virtualmachne
-virtualmetric
 virtualnetwork
 virtualnetworking
 virtualportgroup
@@ -13763,6 +13786,7 @@ visualstudio
 visualstudiocode
 visualstudioonline
 visualstudioteamservices
+vivid-life
 vks
 vlan
 vlookup
@@ -13806,6 +13830,7 @@ voiceservices
 voidtools
 voip
 volkskrant
+volta
 volume
 volumelicense
 volumelicenseagreement
@@ -13864,6 +13889,7 @@ vsteams
 vstest
 vsts
 vsts-cli
+vt
 vtpm
 vtt
 vue
@@ -13897,7 +13923,6 @@ wannacry
 wansi
 wap
 wapack
-wapenda
 wapi
 wara
 warning
@@ -13908,7 +13933,6 @@ warranty
 warraty
 warrenty
 wasabi
-waservix
 wasm
 watch
 watchdog
@@ -13957,7 +13981,6 @@ webhdfs
 webhelpdesk
 webhistory
 webhook
-webhooks
 webinspect
 webjea
 webm
@@ -14011,8 +14034,6 @@ what3words
 whatif
 whatismyip
 whatsapp
-whatsappapi
-whatsappapigateway
 whatsupgold
 whd
 where
@@ -14074,7 +14095,6 @@ win32
 win32_installedwin32program
 win32_operatingsystem
 win32-api
-win32-app
 win32app
 win32appmigrationtool
 win32shutdown
@@ -14116,6 +14136,7 @@ windowsai
 windowsapps
 windowsaudit
 windowsauthentication
+windowsautopatch
 windowsautopilot
 windowsbuilds
 windowscontainers
@@ -14125,7 +14146,6 @@ windowscredentials
 windowscredentialsmanager
 windowsdataprotectionapi
 windowsdefender
-windowsdeployment
 windowsdesktop
 windowsdesktopsearch
 windowsdirectories
@@ -14198,7 +14218,6 @@ winrt
 wins
 winsat
 winscp
-winsqlite3
 wintellect
 winterminal
 wintop
@@ -14243,7 +14262,6 @@ wordcloud
 wordlist
 wordpress
 workbook
-workbuddy
 workday
 workdays
 worker
@@ -14261,7 +14279,6 @@ workloadidentity
 workloads
 workloadssessionhost
 workmux
-workplacecloudhub
 workpoint
 workrequests
 worksheet
@@ -14321,7 +14338,6 @@ wsmanlistener
 wso2
 wsus
 wt
-wtmp
 wts
 wtsapi32
 wttr
@@ -14393,10 +14409,12 @@ xpath
 xpendingreboot
 xpertdoc
 xpo
+xproc
 xprotect
 xpt
 xql
 xrm
+xrmtoolbox
 xsa
 xsalsa20
 xsiam
@@ -14415,7 +14433,6 @@ yahw
 yamaha
 yaml
 yamlscript
-yamlstar
 yandex
 yandexdisk
 yapg
@@ -14437,7 +14454,6 @@ yt-dlp
 ytdlp
 yts
 yubaba
-yubico
 yubikey
 yugioh
 yum
@@ -14453,11 +14469,12 @@ zebraprinter
 zendesk
 zep
 zero-knowledge
-zero-touch
+zerodayprotection
 zerofailed
 zerossl
 zerotrust
 zerto
+zharp
 zigbee
 zip
 zip-compression
@@ -14466,6 +14483,7 @@ zipcode
 zipfile-transform
 zipjoin
 zisson
+zivver
 zlib
 zlib-compression
 zodiac
@@ -14476,7 +14494,6 @@ zoicware
 zombie
 zone
 zoneidentifier
-zones
 zoom
 zoomapi
 zoommeeting
@@ -14486,12 +14503,10 @@ zoxide
 zpr
 zsh
 zsp
-zstandard
 zstd
 zstd-compression
 zsvirt
 ztac
-ztassess
 ztna
 ztreewin
 zuora
@@ -14503,16 +14518,16 @@ zypper
 ひらがな
 ローマ字
 中国
-中文
 串口
 二次编码
 代理
+免密登录
 全角半角変換
+公钥
 加速
 占用
 压缩
 句柄
-图像生成
 字幕
 寿司
 拉取
